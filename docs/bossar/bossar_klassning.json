@@ -1,0 +1,2970 @@
+{
+ "16-bit horned spectral queen sprite sheet-5.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "horned_spectral_queen",
+  "namn": "Horned Spectral Queen of Shadows",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "79dd194c4bceb3e5bac5f189bbb8c9c7b22f62359dd40cfa7c574d120e7fc0f0"
+ },
+ "Ashen Samurai Ember Warlord-5.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "ashen_samurai",
+  "namn": "Ashen Samurai Ember Warlord",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "f0db47ace05a465001401b749b530b48ae6a62acefcdce6e9bac4af0fc5da0e2"
+ },
+ "Asksamurajens pixelanimationer-6.png": {
+  "storlek": [
+   1312,
+   1199
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   328,
+   656,
+   984,
+   1312
+  ],
+  "rutnat_y": [
+   0,
+   300,
+   600,
+   899,
+   1199
+  ],
+  "rutstorlek_ca": [
+   328,
+   300
+  ],
+  "boss": "ashen_samurai",
+  "namn": "Ashen Samurai Ember Warlord",
+  "kvalitet": "ok, men hjälmen (hjorthorn) och kappan skiljer sig från enskilda bilden (månskärehjälm)",
+  "dubblett_av": null,
+  "sha256": "afa05cf518ff2d3ba100f6c79a46d6ddde4a7fb2f5eadc013f4756e584ec0c52"
+ },
+ "Bone Harvester Scorpion Sprite Sheet-8.png": {
+  "storlek": [
+   1312,
+   1199
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   328,
+   656,
+   984,
+   1312
+  ],
+  "rutnat_y": [
+   0,
+   300,
+   600,
+   899,
+   1199
+  ],
+  "rutstorlek_ca": [
+   328,
+   300
+  ],
+  "boss": "bone_harvester",
+  "namn": "Bone Harvester (Emerald Lantern Scorpion)",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "cfd219678fd43a0c86b3accd463db72c622bdd31198674f28d3f2baff8014a8a"
+ },
+ "Bone Harvester_ Emerald Lantern Scorpion-4.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "bone_harvester",
+  "namn": "Bone Harvester (Emerald Lantern Scorpion)",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "18a45d1b27fe9553890921ca852ece876fe721ea222e32e14ae237f100367dd4"
+ },
+ "Celestial Goddess Boss Sprite Sheet-6.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "celestial_goddess",
+  "namn": "Radiant Celestial Goddess",
+  "kvalitet": "ok (mycket halvgenomskinligt glöd/sken i death-raden)",
+  "dubblett_av": null,
+  "sha256": "831da7876c35a9e4ea1904e9ad56cb93050c53875602a692bf6c0630f7388d94"
+ },
+ "Clock-Eater Boss Animation Sheet-1.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "clock_eater",
+  "namn": "Clock-Eater",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "8a8867add1a95e15c116789bd72c45db9fb28243d9843f3dfb88c4bb601422c7"
+ },
+ "Coral Sovereign 16-Bit Boss Sprite Sheet-1.png": {
+  "storlek": [
+   1310,
+   1200
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   328,
+   655,
+   982,
+   1310
+  ],
+  "rutnat_y": [
+   0,
+   300,
+   600,
+   900,
+   1200
+  ],
+  "rutstorlek_ca": [
+   328,
+   300
+  ],
+  "boss": "coral_sovereign",
+  "namn": "The Coral Sovereign",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "877f0d2c593b7501a83dbe68181c39892de954421f036a06d7e841e2ba013954"
+ },
+ "Crimson Puppeteer Boss Sprite-4.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "crimson_puppeteer",
+  "namn": "Crimson Puppeteer",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "09457af597fc1edd2f9ffe13a1d4439aea7c6b614b74d70ceaf12bf8ac8d2583"
+ },
+ "Crooked Grin Boss Animation Sheet-2.png": {
+  "storlek": [
+   1247,
+   1261
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutnat_y": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutstorlek_ca": [
+   312,
+   315
+  ],
+  "rutnat_x_per_rad": [
+   [
+    0,
+    312,
+    624,
+    935,
+    1247
+   ],
+   [
+    0,
+    312,
+    624,
+    935,
+    1247
+   ],
+   [
+    0,
+    312,
+    624,
+    935,
+    1247
+   ],
+   [
+    0,
+    312,
+    621,
+    913,
+    1247
+   ]
+  ],
+  "boss": "crooked_grin",
+  "namn": "Crooked Grin",
+  "kvalitet": "ok (stående format 1247x1261, dvs bredd<höjd)",
+  "dubblett_av": null,
+  "sha256": "d535bb53d3deb076a3be5e3f204b4998b26440169d24cb57807233332f1bbf2d"
+ },
+ "Crooked Grin Pixel Boss-5.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "crooked_grin",
+  "namn": "Crooked Grin",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "441f7bec62cee230a8d6728d5c90528361e4c67a340ed58a9cc6b2c33d9f85a0"
+ },
+ "Den bleka malempressens animationsark-1.png": {
+  "storlek": [
+   1312,
+   1199
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   328,
+   656,
+   984,
+   1312
+  ],
+  "rutnat_y": [
+   0,
+   300,
+   600,
+   899,
+   1199
+  ],
+  "rutstorlek_ca": [
+   328,
+   300
+  ],
+  "boss": "pale_moth_empress",
+  "namn": "Pale Moth Empress",
+  "kvalitet": "ok (figuren krymper något i hurt-raden)",
+  "dubblett_av": null,
+  "sha256": "8181b7252d7a58ade73d331caa460db9a4c2044087aaea8d06b098cf1a72070d"
+ },
+ "Den gotiska skatteindrivaren-4.png": {
+  "storlek": [
+   1175,
+   1338
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "brass_tax_collector",
+  "namn": "Six-Armed Brass Tax Collector",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "d3e4b38145f7f56a306cc60872947bafacbc817420e9c5abcba09abb11881d17"
+ },
+ "Den ihåliga maskkören-8.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "hollow_choir",
+  "namn": "The Hollow Choir",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "85a377e044645690bf5eb0fe6a055c8974b8af7beac71e8324e60006df377b6a"
+ },
+ "Den ofullbordade guden-3.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "unfinished_god",
+  "namn": "The Unfinished God",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "2ccd54ca873b7b52d17fdf1bc3f543977bb63adb6ac25567814ae0a9d5e9134a"
+ },
+ "Den spöklika lyktkronhjorten-6.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "lantern_stag",
+  "namn": "Spectral Lantern Stag",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "4786c4cff128fcedbefaa83f323d73e8e11cd7f69b6c7237ae5308a1c4c303d4"
+ },
+ "Det inverterade helgonet-5.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "inverted_saint",
+  "namn": "The Inverted Saint",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "4319a342ce097b8b4adba329d2723e7af33e643b0a251d8ec26bc727db77b2e1"
+ },
+ "Divine Cosmic Phoenix Boss-3.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "divine_phoenix",
+  "namn": "Divine Cosmic Rainbow Phoenix",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "335b61a54388e12196230f07acf50f6d9f58d074257d40031cbd34b636dcc950"
+ },
+ "Divine Rainbow Phoenix Sprite Sheet-4.png": {
+  "storlek": [
+   1278,
+   1230
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   320,
+   639,
+   958,
+   1278
+  ],
+  "rutnat_y": [
+   0,
+   308,
+   615,
+   922,
+   1230
+  ],
+  "rutstorlek_ca": [
+   320,
+   308
+  ],
+  "boss": "divine_phoenix",
+  "namn": "Divine Cosmic Rainbow Phoenix",
+  "kvalitet": "ok (mycket halvgenomskinligt sken)",
+  "dubblett_av": null,
+  "sha256": "3663d61b3fec2d1cb52b4997220809c052e3183323d891910b200381e58587c5"
+ },
+ "Dream Eater boss sprite sheet-7.png": {
+  "storlek": [
+   1312,
+   1199
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   328,
+   656,
+   984,
+   1312
+  ],
+  "rutnat_y": [
+   0,
+   300,
+   600,
+   890,
+   1199
+  ],
+  "rutstorlek_ca": [
+   328,
+   300
+  ],
+  "boss": "dream_eater",
+  "namn": "The Dream Eater (Jellyfish)",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "15249ec5caf59f1fb5298bad2abe0f7ed755e9a6e13da25b0b9ff32d9a0ff926"
+ },
+ "Endless Archive-boss i 16-bitarsstil-3.png": {
+  "storlek": [
+   1312,
+   1199
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   328,
+   656,
+   984,
+   1312
+  ],
+  "rutnat_y": [
+   0,
+   300,
+   600,
+   899,
+   1199
+  ],
+  "rutstorlek_ca": [
+   328,
+   300
+  ],
+  "boss": "endless_archive",
+  "namn": "The Endless Archive (Golden-Eyed Tome)",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "7ff06a4066c6e0776bb0ac01714ff2df8b5d8bcf21f3493c30ab9c05e293d229"
+ },
+ "Eternal Decay Boss Sprite Sheet-2.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "eternal_decay",
+  "namn": "Eternal Decay",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "de450bb22f1f3676f296301ffdfbb427a7d26624b488f352fe928b7a9e82d858"
+ },
+ "Eternal Decay Cosmic Boss-3.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "eternal_decay",
+  "namn": "Eternal Decay",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "12f53ceb98f4ad451dda78b5baebd79d16f356561251fe3a30bee6131459a8ef"
+ },
+ "False Sun Boss Sprite Sheet-2.png": {
+  "storlek": [
+   1312,
+   1199
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   328,
+   656,
+   984,
+   1312
+  ],
+  "rutnat_y": [
+   0,
+   300,
+   600,
+   893,
+   1199
+  ],
+  "rutstorlek_ca": [
+   328,
+   300
+  ],
+  "boss": "false_sun",
+  "namn": "The False Sun",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "869c633d855bd9a3c77739c2b404ebb30a9a3a3ffcc8111aabe22a32cb06f682"
+ },
+ "Flesh Cathedral 16-Bit Boss Sprite Sheet-5.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "flesh_cathedral",
+  "namn": "Flesh Cathedral",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "fc655f2176aaa07ae962bb37697a410f013baccb5f131f29cf9a395818b9c869"
+ },
+ "Flesh Cathedral Boss Sprite-2.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "flesh_cathedral",
+  "namn": "Flesh Cathedral",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "122eb50ed95a7c2a773fd92b0c71f03736c20653f31a2434acbc70acf09008ea"
+ },
+ "Forgotten Astronaut Boss Sprite Sheet-3.png": {
+  "storlek": [
+   1275,
+   1234
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   319,
+   638,
+   956,
+   1275
+  ],
+  "rutnat_y": [
+   0,
+   308,
+   617,
+   926,
+   1234
+  ],
+  "rutstorlek_ca": [
+   319,
+   308
+  ],
+  "boss": "forgotten_astronaut",
+  "namn": "The Forgotten Astronaut",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "36b14fc1f13253ae710f2d462d20a57fd824f72ca37011d802132a76d7e614d1"
+ },
+ "Frostwing Dragon Pixel Sprite Sheet-4.png": {
+  "storlek": [
+   1278,
+   1230
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   320,
+   639,
+   958,
+   1278
+  ],
+  "rutnat_y": [
+   0,
+   308,
+   615,
+   922,
+   1230
+  ],
+  "rutstorlek_ca": [
+   320,
+   308
+  ],
+  "rutnat_x_per_rad": [
+   [
+    0,
+    320,
+    639,
+    958,
+    1278
+   ],
+   [
+    0,
+    319,
+    634,
+    937,
+    1278
+   ],
+   [
+    0,
+    320,
+    639,
+    958,
+    1278
+   ],
+   [
+    0,
+    320,
+    639,
+    958,
+    1278
+   ]
+  ],
+  "boss": "frostwing_dragon",
+  "namn": "Frostwing Insect Dragon",
+  "kvalitet": "figuren skiljer sig från enskilda bilden (sidovy, mindre insektskropp, andra horn); attack-rutorna 3-4 (isandedräkt) går nästan ihop över rutgränsen",
+  "dubblett_av": null,
+  "sha256": "9ccc1c1c70cc516b7aa3c89815f90a8e107ec1b6e6ae43827698eaeb2d06ebca"
+ },
+ "Frostwing Insect Dragon Boss-6.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "frostwing_dragon",
+  "namn": "Frostwing Insect Dragon",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "cc32252e60eb43e7a6c63a57a63e8806ed0c66d5ff0ae1f84ea5e2d840932286"
+ },
+ "Gemini_Generated_Image_3s1vrp3s1vrp3s1v.jpg": {
+  "storlek": [
+   2752,
+   1536
+  ],
+  "lage": "RGB",
+  "alfa": false,
+  "bakgrund": "inbränt schackmönster (grå/mörkgrå rutor), ingen alfa",
+  "typ": "ark",
+  "arktyp": "ikon-/utrustningsark, ej animation",
+  "rader": 4,
+  "kolumner": [
+   3,
+   "3 grupper med 1-3 föremål vardera"
+  ],
+  "etiketter": true,
+  "etikett_text": [
+   "ELITE / OP (OVERPOWERED) GEAR SETS",
+   "MAGE ARCHMAGE SET",
+   "RANGER SKYSTRIKER SET",
+   "WARRIOR OVERLORD SET",
+   "AXELSTYCKEN",
+   "HUVA",
+   "VAPEN",
+   "KÅPA",
+   "SKÖLD",
+   "OFF-HAND",
+   "KOGER"
+  ],
+  "ramar_rutnat": false,
+  "boss": "ingen_boss_utrustning",
+  "namn": "Utrustningsset (ej boss)",
+  "kvalitet": "INTE EN BOSS: ikonark med utrustning (Warrior Overlord, Mage Archmage, Ranger Skystriker; rubriker på engelska/svenska); JPG utan alfa med inbränt schackmönster",
+  "dubblett_av": null,
+  "sha256": "6c2777783a87aa485895ebf8988d5915a2f662764edc27920bc7eedbab8b18f5"
+ },
+ "Glass Leviathan Crystal Animation Sheet-2.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "rutnat_x_per_rad": [
+   [
+    0,
+    315,
+    630,
+    946,
+    1261
+   ],
+   [
+    0,
+    315,
+    621,
+    948,
+    1261
+   ],
+   [
+    0,
+    315,
+    630,
+    946,
+    1261
+   ],
+   [
+    0,
+    315,
+    630,
+    946,
+    1261
+   ]
+  ],
+  "boss": "glass_leviathan",
+  "namn": "Glass/Crystal Leviathan",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "fd5ee6d36c5c09e60ef09eb5e93c424c8888cd08bf0d2e52bfe72f1fc5bbd00d"
+ },
+ "Haunted CRT Skull Boss Sprite Sheet-4.png": {
+  "storlek": [
+   1266,
+   1242
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   316,
+   633,
+   950,
+   1266
+  ],
+  "rutnat_y": [
+   0,
+   310,
+   621,
+   932,
+   1242
+  ],
+  "rutstorlek_ca": [
+   316,
+   310
+  ],
+  "boss": "haunted_crt_skull",
+  "namn": "Haunted Network CRT Skull",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "3a3c45892c87ba6f42e865044a391b5761db95c7f8258823c8469562585ed439"
+ },
+ "Haunted Network CRT Skull Boss-5.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "haunted_crt_skull",
+  "namn": "Haunted Network CRT Skull",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "d04ccfae3100d54d53e8c9d92d9aefb58ccf1e6c429e1f311f8ba5941ee5dfc6"
+ },
+ "Hollow Choir boss animation sheet-8.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   309,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "rutnat_x_per_rad": [
+   [
+    0,
+    315,
+    630,
+    946,
+    1261
+   ],
+   [
+    0,
+    315,
+    626,
+    946,
+    1261
+   ],
+   [
+    0,
+    315,
+    630,
+    946,
+    1261
+   ],
+   [
+    0,
+    315,
+    630,
+    946,
+    1261
+   ]
+  ],
+  "boss": "hollow_choir",
+  "namn": "The Hollow Choir",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "ed92c1d8a6960718d5e1b2f94f094d0cdb4cdf5b0a3461e126aae2bf9b379ca3"
+ },
+ "Horned Ember Mountain Titan-5.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "horned_ember_titan",
+  "namn": "Horned Ember Mountain Titan",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "4ef8dffde26901b02bed99c054a19259eae8a067f63697c239922ace25ccc7d1"
+ },
+ "Horned Ember Titan Animation Sheet-1.png": {
+  "storlek": [
+   1278,
+   1230
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   320,
+   639,
+   958,
+   1278
+  ],
+  "rutnat_y": [
+   0,
+   308,
+   615,
+   922,
+   1230
+  ],
+  "rutstorlek_ca": [
+   320,
+   308
+  ],
+  "boss": "horned_ember_titan",
+  "namn": "Horned Ember Mountain Titan",
+  "kvalitet": "figuren skiljer sig tydligt från enskilda bilden (svart/röd magma-minotaur med lava-sprickor i stället för blåsvart pälsjätte)",
+  "dubblett_av": null,
+  "sha256": "39c79da1ff544a985f797b6dedec656f7224fe716978b62ee0ae6c8cd96477b5"
+ },
+ "Horned Spectral Queen of Shadows-6.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "horned_spectral_queen",
+  "namn": "Horned Spectral Queen of Shadows",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "718c455544aa8580cfd5534c1570213b3f1f9272d3d3cbe93b622503e6485c08"
+ },
+ "Inverted Saint Boss Animation Sheet-3.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "inverted_saint",
+  "namn": "The Inverted Saint",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "c84b13c7ac33d00462a807efae26571b845683a27dcd3ff8e793f9a619623ad9"
+ },
+ "Järnlokets animerade 16-bitars spriteark-4.png": {
+  "storlek": [
+   1312,
+   1199
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa (med svaga rutnätslinjer kvar)",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": "svaga rutnätslinjer",
+  "rutnat_x": [
+   0,
+   328,
+   656,
+   984,
+   1312
+  ],
+  "rutnat_y": [
+   0,
+   300,
+   600,
+   899,
+   1199
+  ],
+  "rutstorlek_ca": [
+   328,
+   300
+  ],
+  "boss": "iron_locomotive",
+  "namn": "The Iron Locomotive",
+  "kvalitet": "svaga halvgenomskinliga rutnätslinjer kvar mellan rutorna (alfa ~10-60 längs x=328/656/984)",
+  "dubblett_av": null,
+  "sha256": "7d804280ed8bb01afec6ebc3208620ad14723bb4961d635b413b427a379ff8f4"
+ },
+ "Katedralssköldpaddan i 16-bitars spriteanimation-8.png": {
+  "storlek": [
+   1312,
+   1199
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   328,
+   656,
+   984,
+   1312
+  ],
+  "rutnat_y": [
+   0,
+   300,
+   600,
+   899,
+   1199
+  ],
+  "rutstorlek_ca": [
+   328,
+   300
+  ],
+  "boss": "cathedral_tortoise",
+  "namn": "The Cathedral Tortoise",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "b8fbd8a7f877221af08ec13d8cd726a623616e56c585839205526db3785cec7c"
+ },
+ "Klockätaren_ bronsinsekten med violett kärna-2.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "clock_eater",
+  "namn": "Clock-Eater",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "b6b7ca75c20e9b642a45ae9dfd1848c570452feef37bbb3fe1f6e429aaf1f3b1"
+ },
+ "Kneeling Fallen Angel Boss Sprite-1.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "violet_fallen_angel",
+  "namn": "Kneeling Violet Fallen Angel",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "087a5546d28ba28be16b061adde51ddca04c351b5b3b72593d5ff6927a9950c5"
+ },
+ "Kristallleviatanen i smaragd och safir-1.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "glass_leviathan",
+  "namn": "Glass/Crystal Leviathan",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "0b8a52f5e32073af93b35ae50ec03c3f841604017ca76d1410971787f72a56b5"
+ },
+ "Lantern Stag Boss Animation Sheet-5.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "lantern_stag",
+  "namn": "Spectral Lantern Stag",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "af8a10291bc7c109489157ab09e9dfa383992488c47f69b96c08249969cd2fb7"
+ },
+ "Marble Gargoyle Boss Animation Sheet-5.png": {
+  "storlek": [
+   1305,
+   1206
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   326,
+   652,
+   979,
+   1305
+  ],
+  "rutnat_y": [
+   0,
+   302,
+   603,
+   904,
+   1206
+  ],
+  "rutstorlek_ca": [
+   326,
+   302
+  ],
+  "boss": "marble_gargoyle",
+  "namn": "Marble Gargoyle Executioner",
+  "kvalitet": "ok, men vingarna är fjädervingar i arket och fladdermusvingar i enskilda bilden",
+  "dubblett_av": null,
+  "sha256": "ab2380f94e0f0ef8faf168d08023be738ed9bbaf2885e6d892e3b65e63ee1c56"
+ },
+ "Marble executioner_ teal-glowing gargoyle knight-3.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "marble_gargoyle",
+  "namn": "Marble Gargoyle Executioner",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "2b148b0090ecd85b82142d24001555d54e8dfe3553c4339881739c92882659f1"
+ },
+ "Midnight Abyssal Scream 16-Bit Sprite Sheet-1.png": {
+  "storlek": [
+   1275,
+   1234
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   319,
+   638,
+   956,
+   1275
+  ],
+  "rutnat_y": [
+   0,
+   308,
+   617,
+   926,
+   1234
+  ],
+  "rutstorlek_ca": [
+   319,
+   308
+  ],
+  "boss": "midnight_abyssal_scream",
+  "namn": "Midnight Abyssal Scream",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "21c84832dab9a21cbdd451b7af7fd8a0d5c9fd2dfe4c38161ea14a3cbf8ff457"
+ },
+ "Midnight abyssal scream boss-3.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "midnight_abyssal_scream",
+  "namn": "Midnight Abyssal Scream",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "ae05eaa592d891a7b9fe021321ec1ed1776125b4a3f367bc4690a5f79ee1e638"
+ },
+ "Milk Monarch Pixel Art Animation Sheet-6.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   309,
+   620,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "milk_monarch",
+  "namn": "The Milk Monarch (Undead Bull King)",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "3f527dacb455b278a2389c8293cd7cac33ddbdcb81d4af10f30212901c71e9b1"
+ },
+ "Mjölkmonarken, den odöde tjurkonungen-7.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "milk_monarch",
+  "namn": "The Milk Monarch (Undead Bull King)",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "ea62754fc164c3ffdc6067eb7cd2db888fe3bf9350194e2527c5c3338d7bf51a"
+ },
+ "Pale Moth Empress Pixel Sprite-3.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "pale_moth_empress",
+  "namn": "Pale Moth Empress",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "d1e7fcbb33aed2ebc9392bb89fb42939355965d03cf7546daed039bb111bee10"
+ },
+ "Paradox Hydra 16-bit animation sprite sheet-4.png": {
+  "storlek": [
+   1321,
+   1191
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   330,
+   660,
+   991,
+   1321
+  ],
+  "rutnat_y": [
+   0,
+   298,
+   596,
+   893,
+   1191
+  ],
+  "rutstorlek_ca": [
+   330,
+   298
+  ],
+  "boss": "paradox_hydra",
+  "namn": "Paradox Hydra",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "2797695d1a51a10a28deacdb7faf0beb5e78a6cf84218e49b098c03c6fbaab7b"
+ },
+ "Paradox Hydra_ Threefold Dark Fantasy Boss-1.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "paradox_hydra",
+  "namn": "Paradox Hydra",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "e71ab81e421d23eaf31640b8907999af5db1d4677c9ad316268fa55bca4321f8"
+ },
+ "Radiant Celestial Goddess Boss Sprite-3.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "celestial_goddess",
+  "namn": "Radiant Celestial Goddess",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "9429d1073c6165440b6edd97be4b18f0cbc45c816249c3581c654e89daf4aaeb"
+ },
+ "Ragged Fallen Angel Sprite Sheet-2.png": {
+  "storlek": [
+   1265,
+   1244
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   316,
+   632,
+   949,
+   1265
+  ],
+  "rutnat_y": [
+   0,
+   311,
+   622,
+   933,
+   1244
+  ],
+  "rutstorlek_ca": [
+   316,
+   311
+  ],
+  "rutnat_x_per_rad": [
+   [
+    0,
+    316,
+    632,
+    949,
+    1265
+   ],
+   [
+    0,
+    316,
+    608,
+    949,
+    1265
+   ],
+   [
+    0,
+    316,
+    632,
+    949,
+    1265
+   ],
+   [
+    0,
+    316,
+    632,
+    949,
+    1265
+   ]
+  ],
+  "boss": "ragged_fallen_angel",
+  "namn": "Ragged-Winged Fallen Angel",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "a45c40bc3f97472a3ab313c2188d4d306a312ae54e8aec9ca0b223965e35cfec"
+ },
+ "Ragged-winged fallen angel boss-4.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "ragged_fallen_angel",
+  "namn": "Ragged-Winged Fallen Angel",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "dff80c8f0e90ed50f1d3b8170a84fe1dd072e8425b8cde76aab30fe77b83eb24"
+ },
+ "Root tangled nightmare demon animation sheet-2.png": {
+  "storlek": [
+   1265,
+   1243
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   316,
+   632,
+   949,
+   1265
+  ],
+  "rutnat_y": [
+   0,
+   311,
+   622,
+   932,
+   1243
+  ],
+  "rutstorlek_ca": [
+   316,
+   311
+  ],
+  "boss": "root_tangled_demon",
+  "namn": "Root-Tangled Nightmare Demon",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "d45e4b28a088cb3ec1fea99810fc8e1393cc51d6a92a87cd1b9d5d21c2682efe"
+ },
+ "Root-Tangled Nightmare Demon Boss-1.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "root_tangled_demon",
+  "namn": "Root-Tangled Nightmare Demon",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "817393a2557a23e3a74e9e738d6d4bb101f1c87a41e1f803960bba882bc1def8"
+ },
+ "Rustclaw Boss Animation Sprite Sheet-3.png": {
+  "storlek": [
+   1266,
+   1242
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   316,
+   633,
+   950,
+   1266
+  ],
+  "rutnat_y": [
+   0,
+   310,
+   621,
+   929,
+   1242
+  ],
+  "rutstorlek_ca": [
+   316,
+   310
+  ],
+  "boss": "rustclaw",
+  "namn": "Rustclaw (Uravfalls-besten)",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "c2a6d006f78b7484f0aeed60b83285a3e0872ff349a143efa7fd70695232dd75"
+ },
+ "Röda marionettmästaren i 16-bitars pixelgrafik-7.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "crimson_puppeteer",
+  "namn": "Crimson Puppeteer",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "9a74856782e90dfda9d6d42970646ebb1f65101361651b8c9de9506fc66ecf04"
+ },
+ "Scarlet Grinning Nightmare Boss Sprite Sheet-4.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "crooked_grin",
+  "namn": "Crooked Grin (röd omfärgning)",
+  "kvalitet": "FELMÄRKT: filnamnet säger Scarlet Grinning Nightmare men figuren är Crooked Grin-varelsen omfärgad röd, med samma poser som Crooked Grin-arket; matchar inte 'Scarlet Grinning Nightmare-1.png'",
+  "dubblett_av": "Crooked Grin Boss Animation Sheet-2.png (visuell nära-dubblett: samma komposition/poser, omfärgad röd, annan bildstorlek)",
+  "sha256": "beb3c8df5fbda45184d6b82dbf68f939434086571b2961fedcba59ab82d45dc8"
+ },
+ "Scarlet Grinning Nightmare-1.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "scarlet_grinning_nightmare",
+  "namn": "Scarlet Grinning Nightmare",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "9f11f90a68c99893d403857b98db28211112c8fb94b1b62e462925b15b543c94"
+ },
+ "Scarlet Nightmare Demon Sprite Sheet-6.png": {
+  "storlek": [
+   1302,
+   1208
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   326,
+   651,
+   976,
+   1302
+  ],
+  "rutnat_y": [
+   0,
+   302,
+   604,
+   906,
+   1208
+  ],
+  "rutstorlek_ca": [
+   326,
+   302
+  ],
+  "rutnat_x_per_rad": [
+   [
+    0,
+    326,
+    651,
+    976,
+    1302
+   ],
+   [
+    0,
+    326,
+    643,
+    975,
+    1302
+   ],
+   [
+    0,
+    326,
+    651,
+    976,
+    1302
+   ],
+   [
+    0,
+    326,
+    651,
+    976,
+    1302
+   ]
+  ],
+  "boss": "scarlet_grinning_nightmare",
+  "namn": "Scarlet Grinning Nightmare",
+  "kvalitet": "ok, men kroppen/ansiktet är förenklat jämfört med enskilda bilden; klorna i attack-raden når nära rutgränsen",
+  "dubblett_av": null,
+  "sha256": "74bf15e8e0f36b2fe4c7f13a11ace244b644c86c99a5ffa571be73486ef60532"
+ },
+ "Six-Armed Brass Tax Collector Animation Sheet-7.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "brass_tax_collector",
+  "namn": "Six-Armed Brass Tax Collector",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "dc1715516a06bc914ab44431acb87e8b8a623ecaa8afb936224109733e4f2c98"
+ },
+ "Six-Winged Silver Seraph Boss-5.png": {
+  "storlek": [
+   1174,
+   1339
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "silver_seraph",
+  "namn": "Six-Winged Silver Seraph",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "4a69d5bb7394409d6cb494d3f97397e742ab1d4e3bf8002dfede1dbb69af6ca1"
+ },
+ "Six-winged silver seraph sprite sheet-1.png": {
+  "storlek": [
+   1246,
+   1263
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa (mycket halvgenomskinligt sken)",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   312,
+   623,
+   934,
+   1246
+  ],
+  "rutnat_y": [
+   0,
+   316,
+   632,
+   947,
+   1263
+  ],
+  "rutstorlek_ca": [
+   312,
+   316
+  ],
+  "boss": "silver_seraph",
+  "namn": "Six-Winged Silver Seraph",
+  "kvalitet": "mycket halvgenomskinligt vitt sken runt figurerna (40 % halvalfa-pixlar), stående format 1246x1263",
+  "dubblett_av": null,
+  "sha256": "8d054e4b1681c775824eb4d001137eca0f9ca051db7181a7aba1685494805ec5"
+ },
+ "Sjunkna admiralens 16-bitars spriteark-2.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": false,
+  "bakgrund": "enfärgad vit/ljusgrå dimma, halvopak (alfa 115-246) – ingen riktig genomskinlighet",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "sunken_admiral",
+  "namn": "The Sunken Admiral",
+  "kvalitet": "BAKGRUND EJ BORTTAGEN: halvopak vit/ljusgrå dimbakgrund (alfa 115-246) över hela bilden; figuren förenklad jämfört med enskilda bilden",
+  "dubblett_av": null,
+  "sha256": "ebd5b9325c776f58fdb243965ec6ea6e53229a2acb6408ff22f936b475844fbe"
+ },
+ "Stained Glass Angel Knight Sprite Sheet-5.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "stained_glass_angel_knight",
+  "namn": "Stained-Glass Angel Knight",
+  "kvalitet": "ok (mer chibi-proportioner än enskilda bilden)",
+  "dubblett_av": null,
+  "sha256": "190769ea90c5ade1fe6d62fff72836d5d64cea1096b01c9474b53afd32c36648"
+ },
+ "Stained-Glass Angel Knight Boss-2.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "stained_glass_angel_knight",
+  "namn": "Stained-Glass Angel Knight",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "4e56acf2822f28b600a707661267a9c2718cc733a821eac518a5efbc39616268"
+ },
+ "Starved Moon_ 16-bit boss-spriteark-5.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa (med ljus halvgenomskinlig halo-rest)",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "starved_moon",
+  "namn": "The Starved Moon",
+  "kvalitet": "ljus halvgenomskinlig dis/halo kvar runt varje figur (rest av bakgrund); månen är rundare än i enskilda bilden",
+  "dubblett_av": null,
+  "sha256": "60040b170413a512bcdc893f1c79cc6dadb6874e5a2746eadbc584c13bcad689"
+ },
+ "Swallowing Maw boss animation sheet-3.png": {
+  "storlek": [
+   1182,
+   1330
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   296,
+   591,
+   886,
+   1182
+  ],
+  "rutnat_y": [
+   0,
+   332,
+   665,
+   998,
+   1330
+  ],
+  "rutstorlek_ca": [
+   296,
+   332
+  ],
+  "rutnat_x_per_rad": [
+   [
+    0,
+    296,
+    591,
+    886,
+    1182
+   ],
+   [
+    0,
+    296,
+    583,
+    886,
+    1182
+   ],
+   [
+    0,
+    296,
+    591,
+    886,
+    1182
+   ],
+   [
+    0,
+    296,
+    587,
+    881,
+    1182
+   ]
+  ],
+  "boss": "swallowing_maw",
+  "namn": "Swallowing Maw",
+  "kvalitet": "ok (stående format 1182x1330)",
+  "dubblett_av": null,
+  "sha256": "8f6a03dbc1d18d53037e4132df24201affff6beba429d8f2bde34a17df203b54"
+ },
+ "Swedish Gamer Pixel Portrait-2.png": {
+  "storlek": [
+   1312,
+   1199
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "ingen_boss_spelarportratt",
+  "namn": "Svensk gamer-porträtt (ej boss)",
+  "kvalitet": "INTE EN BOSS: pixelporträtt av en ung man med headset vid dator; hör inte hemma i mappen",
+  "dubblett_av": null,
+  "sha256": "4ece76825390be5dc54b760845742fb5205358615d9451a7146dd29c3974cc9c"
+ },
+ "The Cathedral Tortoise-6.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "cathedral_tortoise",
+  "namn": "The Cathedral Tortoise",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "6510033977c279dcb687eb57402b04d9fd95d0965f2afd38109d4e2e34c53fc2"
+ },
+ "The Coral Sovereign-7.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "coral_sovereign",
+  "namn": "The Coral Sovereign",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "b591fbd4199529c654e6bcadcd670d2bb28ca964fa782cd05e9e8dd6373d3649"
+ },
+ "The Dream Eater Jellyfish Boss-6.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "dream_eater",
+  "namn": "The Dream Eater (Jellyfish)",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "4e9d173de6b7fd24a905dbef02a41e48b05da77ab9d7dc66d0408b0effe5dd20"
+ },
+ "The Endless Archive_ Golden-Eyed Tome-8.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "endless_archive",
+  "namn": "The Endless Archive (Golden-Eyed Tome)",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "18c9865a8b6b801162d401c36214bc5c7d68d5dd0c52aed1ccae3161133d48d0"
+ },
+ "The False Sun Boss Sprite-8.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "false_sun",
+  "namn": "The False Sun",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "5c1a25768f5721804a7d275f096a336a1eace63be85238090b6f3458f18e1736"
+ },
+ "The Forgotten Astronaut Boss-2.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "forgotten_astronaut",
+  "namn": "The Forgotten Astronaut",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "02a15fe1f8780bf57bc1a9e5b715d7715ca6f027169d352b8043c4d49e38caf6"
+ },
+ "The Iron Locomotive Boss-7.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "iron_locomotive",
+  "namn": "The Iron Locomotive",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "4e875985a7ad47bf2c8c4805127a4b443a4d0104b1ab431c82638d1dbac30fa9"
+ },
+ "The Starved Moon-2.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "starved_moon",
+  "namn": "The Starved Moon",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "618cb0dacdb014ac5a76c92441279404348e33c63a710126eddfd9831d233a8c"
+ },
+ "The Sunken Admiral-1.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "sunken_admiral",
+  "namn": "The Sunken Admiral",
+  "kvalitet": "vit fläck (artefakt) vid ca x=290-300, y=1140-1160 nere till vänster",
+  "dubblett_av": null,
+  "sha256": "3e0148908ea9ae3d4c557d7497b4b451f83ffa3a1543d67460c5f6a32a1ba37e"
+ },
+ "Thunder Mammoth Boss Sprite Sheet-6.png": {
+  "storlek": [
+   1312,
+   1199
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   328,
+   656,
+   984,
+   1312
+  ],
+  "rutnat_y": [
+   0,
+   300,
+   600,
+   899,
+   1199
+  ],
+  "rutstorlek_ca": [
+   328,
+   300
+  ],
+  "boss": "thunder_mammoth",
+  "namn": "Thunder Mammoth",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "ad4c3fb90d0c5b172375473fc5183e869e20f748ff65f09c2ef800a27468905f"
+ },
+ "Thunder Mammoth Boss Sprite-5.png": {
+  "storlek": [
+   1174,
+   1339
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "thunder_mammoth",
+  "namn": "Thunder Mammoth",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "1a9ad38017b7b63ae3e06f5b07f272a26acf4aa6b0bbeac8d2919862561be050"
+ },
+ "Turquoise Abyssal Octopus Sprite Sheet-1.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "turquoise_abyssal_octopus",
+  "namn": "Turquoise Abyssal Octopus",
+  "kvalitet": "ok (ingen enskild bild finns för denna boss)",
+  "dubblett_av": null,
+  "sha256": "33623551eb48942baceaf0a9e24009b427a245057424825d73ab0d0519b8a1f5"
+ },
+ "Unfinished God 16-Bit Boss Sprite Sheet-4.png": {
+  "storlek": [
+   1242,
+   1266
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   310,
+   621,
+   932,
+   1242
+  ],
+  "rutnat_y": [
+   0,
+   316,
+   633,
+   950,
+   1266
+  ],
+  "rutstorlek_ca": [
+   310,
+   316
+  ],
+  "boss": "unfinished_god",
+  "namn": "The Unfinished God",
+  "kvalitet": "ok (stående format 1242x1266)",
+  "dubblett_av": null,
+  "sha256": "d1a29d9e7470ec4cd234cd9d86155d845b0176b09f34db46c72c6615fc8cd44e"
+ },
+ "Uravfalls-besten, the Rustclaw boss-4.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "rustclaw",
+  "namn": "Rustclaw (Uravfalls-besten)",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "80a21b9f68ecbbf45104d23c65012593e3374603464fe8658c08b8f3b3f4b100"
+ },
+ "Violet Fallen Angel RPG Sprite Sheet-3.png": {
+  "storlek": [
+   1261,
+   1247
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutstorlek_ca": [
+   315,
+   312
+  ],
+  "boss": "violet_fallen_angel",
+  "namn": "Kneeling Violet Fallen Angel",
+  "kvalitet": "ok (lila aura i attack-raden sträcker sig mot rutkanterna)",
+  "dubblett_av": null,
+  "sha256": "69745295c388a35d6185d2e3f52b960184ac9428d9fced08c022e061f76215c4"
+ },
+ "Violet Lantern Pilgrim Boss Animation Sheet-3.png": {
+  "storlek": [
+   1263,
+   1246
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   316,
+   632,
+   947,
+   1263
+  ],
+  "rutnat_y": [
+   0,
+   312,
+   623,
+   934,
+   1246
+  ],
+  "rutstorlek_ca": [
+   316,
+   312
+  ],
+  "boss": "violet_lantern_pilgrim",
+  "namn": "Violet Lantern Pilgrim",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "17cd8306042a81fc0c8b7dbb98d22ee2a2036909f8d787a398f9f2009b562be2"
+ },
+ "Violet lantern pilgrim boss-2.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "violet_lantern_pilgrim",
+  "namn": "Violet Lantern Pilgrim",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "ec3d1f6ea1888564f296aa0e6b14b6f5a3ff96b3367f91225dc210fe9cbc1595"
+ },
+ "White Forest Apparition Boss-4.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "white_forest_apparition",
+  "namn": "White Forest Apparition",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "dd7da4180fb85bff242a3182b833d659ccf3bb646eed80a7c8a63c4dcb0faa28"
+ },
+ "White Forest Apparition Sprite Sheet-5.png": {
+  "storlek": [
+   1247,
+   1261
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   312,
+   624,
+   935,
+   1247
+  ],
+  "rutnat_y": [
+   0,
+   315,
+   630,
+   946,
+   1261
+  ],
+  "rutstorlek_ca": [
+   312,
+   315
+  ],
+  "boss": "white_forest_apparition",
+  "namn": "White Forest Apparition",
+  "kvalitet": "ok (stående format 1247x1261)",
+  "dubblett_av": null,
+  "sha256": "7dc68c8de56285adab3c9e9545832edcbf546637e478bae238b7874b9fd07a54"
+ },
+ "Winged Gargoyle Vampire Boss Sprite-4.png": {
+  "storlek": [
+   1174,
+   1340
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "winged_gargoyle_vampire",
+  "namn": "Winged Gargoyle Vampire",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "42b848b2ba1272b43812e1f7fa2fcca5f43b5cd88e12930f2e0f40c709c81428"
+ },
+ "Winged gargoyle vampire boss animation sheet-6.png": {
+  "storlek": [
+   1263,
+   1245
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "ark",
+  "rader": 4,
+  "kolumner": 4,
+  "radnamn": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "etiketter": false,
+  "ramar_rutnat": false,
+  "rutnat_x": [
+   0,
+   316,
+   632,
+   947,
+   1263
+  ],
+  "rutnat_y": [
+   0,
+   311,
+   622,
+   934,
+   1245
+  ],
+  "rutstorlek_ca": [
+   316,
+   311
+  ],
+  "boss": "winged_gargoyle_vampire",
+  "namn": "Winged Gargoyle Vampire",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "b011e55ade83d20deaabc96c1ef58c8a6d60b87845351cc42ea9ab939737a459"
+ },
+ "Swallowing Maw Boss Sprite-2.png": {
+  "storlek": [
+   1173,
+   1341
+  ],
+  "lage": "RGBA",
+  "alfa": true,
+  "bakgrund": "verklig alfa",
+  "typ": "enskild",
+  "boss": "swallowing_maw",
+  "namn": "Swallowing Maw",
+  "kvalitet": "ok",
+  "dubblett_av": null,
+  "sha256": "01aa91526e4c8c71fc94cbfc53dd18e1b13173e73dd602ba9ce8780792c42440"
+ },
+ "_sammanfattning": {
+  "filer": 94,
+  "exakta_dubbletter": 0,
+  "visuella_dubbletter": [
+   "Scarlet Grinning Nightmare Boss Sprite Sheet-4.png ~ Crooked Grin Boss Animation Sheet-2.png (omfärgning)"
+  ],
+  "dubblettmetod": "sha256 + 32x32 RGB-nedskalning (medelabsdiff, inga par < 13) + alfa-IoU för misstänkt par",
+  "radnamn_not": "Inga ark har textetiketter; radnamn är tolkade från poserna. Alla 47 animationsark följer samma 4x4-mönster: rad1 idle, rad2 attack (laddning->slag), rad3 hurt (rad3 sista ruta återgår till idle), rad4 death (sista rutan nästan upplöst).",
+  "rutnat_not": "Rutnätet är i praktiken jämnt: x-gränser ≈ i*bredd/4, y-gränser ≈ i*höjd/4 (uppmätt via alfa-projektion, valley-sök). Tomma band mellan figurerna, inga ramar.",
+  "pixelart_not": "Enskilda bilder har tydliga uppskalade pixelblock; arken är mjukare/mer suddiga (AI-skalade, ej exakt pixelrutnät)."
+ }
+}

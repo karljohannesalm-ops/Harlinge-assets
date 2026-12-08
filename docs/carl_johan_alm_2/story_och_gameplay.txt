@@ -1,0 +1,674 @@
+Carl-Johan Alm 2: Originalet
+
+Alla kan inte vara originalet. Ändå är det ingen som är en kopia.
+
+Jag skulle bygga hela spelet kring en sluten kausal loop, där spelarens egen progression successivt skapar de mysterier som han försöker lösa. När berättelsen börjar om förstår man varför allting hände första gången.
+
+Det ska samtidigt vara ett riktigt idle-RPG som kan spelas i flera år.
+
+1. Universums lagar
+
+För att berättelsen ska hålla ihop behöver vi ha fasta regler.
+
+* Tidslinjer: Olika versioner av Harlinge existerar parallellt.
+* Verklighetsdjup: Varje verklighet kan innehålla en simulering av en annan verklighet.
+* Kausalitet: Händelser kan orsaka sig själva genom en sluten cirkel.
+* Konvergens: Verkligheter som blir för lika börjar smälta samman.
+* Avvikelser: Motsägelser mellan verkligheterna manifesteras som fysiska föremål, monster och naturfenomen.
+
+Djup 0 är spelarens verklighet. Djup +1 är spelet som Carl-Johan själv spelar. Djup −1 är verkligheten där någon spelar honom.
+
+Det betyder inte att djup −1 nödvändigtvis är den ursprungliga verkligheten.
+
+flowchart TD
+    A["Djup −1: Den okända spelaren"]
+    B["Djup 0: Carl-Johan"]
+    C["Djup +1: Digitala Carl-Johan"]
+    D["Djup +2: Nästa Carl-Johan"]
+    A -->|Spelar| B
+    B -->|Spelar| C
+    C -->|Spelar| D
+    D -.->|Okänd kausal förbindelse| A
+
+2. Den fullständiga kampanjen
+
+AKT I – En helt vanlig människa
+
+Kapitel 0 – Mjölken
+
+Introbild: En stillsam junimorgon vid Harlinge prästgård. Clion står parkerad under taket. Fåglarna sjunger.
+
+Carl-Johan öppnar kylskåpet.
+
+Carl-Johan: Mjölk.
+
+Spelaren har en enda knapp.
+
+Drick mjölk.
+
+Varje tryck ger en verklighetspoäng, VP.
+
+Efter 97 VP vibrerar telefonen.
+
+Johannes: Bro. Har du startat spelet än?
+Carl-Johan: Japp.
+Johannes: Konstigt. Du sa precis nej.
+
+Johannes skickar en bild på en konversation där Carl-Johan svarat nej.
+
+Meddelandet är daterat i morgon.
+
+Gameplay:
+
+* Aktiv resursproduktion.
+* Första uppgraderingarna.
+* Grundläggande achievements.
+* Telefonen och meddelanden.
+
+Kapitel 1 – Den andra mjölken
+
+Carl-Johan hittar två identiska mjölkpaket.
+
+När han dricker ur det ena fylls det andra på.
+
+Han testar igen.
+
+Samma resultat.
+
+Carl-Johan: Det här är ju egentligen väldigt bra.
+
+Den paradoxala mjölken blir spelets första automatiska producent.
+
+Harlinge öppnas successivt med ladugård, garage, maskinhall och prästgård.
+
+Producent	Grundfunktion
+Mjölkpaketet	VP-produktion
+Kylskåpet	Passiv mjölkproduktion
+Ladugården	Råmaterial
+Garaget	Fordonsdelar
+Maskinhallen	Tillverkning
+Prästgården	Verklighetsstabilitet
+
+Kapitelavslutning: På mjölkpaketets undersida står det:
+
+Producerad i framtiden. Konsumerad i förväg.
+
+Kapitel 2 – Nittiosju är nittiosju
+
+Carl-Johan går ut till Clion.
+
+Vägmätaren har gått bakåt. Bränslemätaren visar tom tank trots att bilen går. Temperaturmätaren står på max.
+
+I stereon spelas en låt som Carl-Johan aldrig tidigare hört, men kan hela texten till.
+
+I handskfacket ligger ett kvitto från 1997.
+
+Kund: Carl-Johan Alm.
+
+Köpt vara: En återresa.
+
+Carl-Johan startar bilen.
+
+När han kommer tillbaka har hela gården förflyttats 97 sekunder bakåt i tiden.
+
+Gameplay:
+
+* Fordon.
+* Mekanikskill.
+* Bränsle och bildelar.
+* Expeditionssystem.
+* Tidsfragment.
+* Första sällsynta föremålen.
+
+Clion är inte ett vanligt transportmedel. Den är en kausal konstant som existerar i samtliga kända verkligheter.
+
+⸻
+
+AKT II – De andra Carl-Johan
+
+Kapitel 3 – Mannen på gårdsplanen
+
+En annan Carl-Johan står utanför prästgården.
+
+Carl-Johan: Vem är du?
+Carl-Johan 1997: Carl-Johan.
+Carl-Johan: Nej.
+Carl-Johan 1997: Jo.
+Carl-Johan: Vad tycker du om vattenkraft?
+Carl-Johan 1997: Förjävligt.
+
+En lång tystnad.
+
+Carl-Johan: Okej.
+
+Carl-Johan 1997 flyttar in i garaget och börjar arbeta.
+
+Här introduceras karaktärssamlingen.
+
+Varje Carl-Johan har egna nivåer, stats, skills, utrustning och produktionsförmågor.
+
+Kapitel 4 – Kommunen
+
+Carl-Johan skickar in en fråga till kommunen angående sin dubbelgångare.
+
+Svaret kommer innan han skickat frågan.
+
+Tack för din återkommande existens. Ditt ärende har behandlats sedan 1847.
+
+I kommunens system finns 77 registrerade Carl-Johan.
+
+Carl-Johan själv är registrerad som både privatperson, fordon och mindre vattendrag.
+
+Han måste ansöka om tillstånd att existera samtidigt som sig själv.
+
+Gameplay:
+
+* Kommunala tillstånd.
+* Forskning.
+* Uppgraderingsträd.
+* Automatiserad administration.
+* Dagliga kommunala ärenden.
+
+Kommunen blir ett permanent progressionssystem genom hela spelet.
+
+Kapitel 5 – Harlingearkivet
+
+Under prästgården upptäcks ett rum som inte finns på ritningarna.
+
+Gamla fotografier, dokument och föremål visar att Carl-Johan funnits på Harlinge långt före sin egen födelse.
+
+På ett fotografi från 1847 står Clion utanför prästgården.
+
+På ett annat sitter Tossiga Tokern i baksätet.
+
+Längst in finns ett fotografi daterat nästa torsdag.
+
+Gårdsplanen är tom.
+
+Här upphörde den första verkligheten.
+
+Gameplay:
+
+* Historiska expeditioner.
+* Arkeologi.
+* Samlarlogg.
+* Arkivforskning.
+* Historiska artefakter.
+
+Kapitel 6 – De 77
+
+Fler alternativa Carl-Johan upptäcks.
+
+Karaktär	Rarity	Förmåga
+Carl-Johan 1997	Rare	Förstärker Clion
+Bonde-Carl	Rare	Råmaterialproduktion
+Mekaniker-Carl	Epic	Effektivare crafting
+Pensionärs-Carl	Epic	Offlinebonus
+Kommun-Carl	Epic	Billigare uppgraderingar
+Glitch-Carl	Legendary	Duplicerar loot
+Mjölkens Kung	Mythic	Global mjölkmultiplikator
+Carl-Johan 77	Transcendent	Påverkar andra tidslinjer
+
+Carl-Johan 77 är den enda som minns något från framtiden.
+
+Carl-Johan 77: Ni tror att ni samlar på Carl-Johan.
+Carl-Johan: Japp.
+Carl-Johan 77: Men varje gång du hittar en ny version skapar du förutsättningarna för att han ska ha funnits.
+
+Det visar sig att spelaren inte bara hittar karaktärerna.
+
+Han orsakar deras existens.
+
+⸻
+
+AKT III – Harlinge upphör att fungera
+
+Kapitel 7 – Tossiga Tokern
+
+En natt har samtliga klockor på Harlinge stannat på 07:07.
+
+Tossiga Tokern står på gårdsplanen.
+
+Tokern: Du skulle inte ha öppnat arkivet.
+Carl-Johan: Varför?
+Tokern: För att du alltid öppnar arkivet.
+
+När tidslinjer kolliderar uppstår paradoxer som verkligheten inte kan lösa. De manifesteras som monster.
+
+Första bossarna:
+
+* Det Odruckna Mjölkpaketet.
+* Den Kommunalt Godkända Bläckfisken.
+* Clion som aldrig tillverkades.
+* Vattenkraftens Apostel.
+* Ladugården från fel århundrade.
+* Den Självdeklarerande Tjänstemannen.
+* Torsdagens Väktare.
+
+Gameplay:
+
+* Idle combat.
+* Stridsskills.
+* Gear.
+* Crafting.
+* Bossdrops.
+* Pets.
+* Dungeons.
+
+Varje boss representerar en konkret paradox som måste stabiliseras.
+
+Kapitel 8 – Det första tidskriget
+
+De alternativa Carl-Johan organiserar sig i fraktioner.
+
+Fraktion	Övertygelse	Gameplaybonus
+Originalisterna	Bara en får vara originalet	Individuell karaktärsstyrka
+Mjölkorden	Allt börjar med mjölken	Produktion
+Nittiosju	1997 är det perfekta året	Fordon och expeditioner
+Kommunen	Existens kräver tillstånd	Kostnader och forskning
+Rekursionisterna	Alla verkligheter är riktiga	Automation
+Tokerns anhängare	Loopen måste bevaras	Prestige och stabilitet
+
+Spelaren måste inte permanent välja sida. Fraktionerna är konkurrerande progressionsspår där man bygger relationer, tjänar reputation och låser upp permanenta belöningar.
+
+Kapitel 9 – Harlinge Drömmaberg
+
+Under en expedition längs länsväg 224 försvinner vägen bakom Clion.
+
+Carl-Johan kommer till ett Harlinge som inte stämmer överens med något årtal.
+
+Här ligger Harlinge Drömmaberg.
+
+Platsen innehåller allt som människor minns om Harlinge, även sådant som aldrig hänt.
+
+Mjölkens Kung existerar här som en mytologisk gestalt. Clion lämnar inga däckspår. Gärssjön reflekterar andra verkligheter.
+
+Drömmaberg är universums minne.
+
+Gameplay:
+
+* Drömexpeditioner.
+* Mytiska föremål.
+* Minnesfragment.
+* Unika drömbossar.
+* Permanenta samlingsbonusar.
+
+Drömmaberg blir ett viktigt endgameområde eftersom tidigare prestigeomgångar lämnar spår här.
+
+⸻
+
+AKT IV – Mannen bakom skärmen
+
+Kapitel 10 – Carl-Johan Alm.exe
+
+I en övergiven maskinhall hittar Carl-Johan en dator.
+
+På skrivbordet finns en ensam fil.
+
+Carl-Johan Alm.exe
+
+Han öppnar den.
+
+På skärmen står en pixlad Carl-Johan vid kylskåpet på Harlinge.
+
+En knapp visas.
+
+Drick mjölk.
+
+Carl-Johan trycker.
+
+Den digitala Carl-Johan tjänar en verklighetspoäng.
+
+Här låses spelets rekursiva produktionssystem upp.
+
+Den digitala Carl-Johan kan:
+
+* Träna egna skills.
+* Samla utrustning.
+* Bygga upp sin egen gård.
+* Prestiga.
+* Hitta alternativa Carl-Johan.
+* Installera ytterligare en version av spelet.
+
+Varje digital verklighet bidrar till progressionen i verkligheten ovanför.
+
+Kapitel 11 – Den övre verkligheten
+
+Carl-Johan börjar märka att han själv beter sig som sin spelkaraktär.
+
+Han vaknar med nya resurser. Han blir starkare utan att ha tränat. Ibland förändras hans utrustning mitt i en mening.
+
+Han frågar Johannes vad som händer.
+
+Johannes: Du har ju varit offline.
+Carl-Johan: Jag har sovit.
+Johannes: Precis.
+
+Carl-Johan 77 ställer frågan som förändrar allt:
+
+Om du spelar honom, vem spelar då dig?
+
+Gameplay:
+
+* Manipulation av verklighetsdjup.
+* Resursöverföring mellan spel.
+* Automatiska prestigevillkor.
+* Programmerbara produktionsregler.
+
+Kapitel 12 – Originalet
+
+Carl-Johan söker efter den första verkligheten.
+
+Han hittar dokument som visar att Carl-Johan 1997 skapade den historiska tidslinjen.
+
+Den historiska Carl-Johan skrev dokumenten som kommunen använde för att registrera Carl-Johan 0.
+
+Carl-Johan 0 skapade den digitala Carl-Johan som senare upptäckte metoden att skicka information bakåt i tiden.
+
+Ingen är först.
+
+flowchart TD
+    A["Carl-Johan 0 hittar arkivet"]
+    B["Carl-Johan skapar digitala verkligheter"]
+    C["Tidslinjerna utvecklar tidsresor"]
+    D["Information skickas till 1847"]
+    E["Kommunen skapar arkivet"]
+    A --> B --> C --> D --> E --> A
+
+Där uppstår insikten:
+
+Originalet är inte en person.
+
+Originalet är själva loopen.
+
+⸻
+
+AKT V – Torsdagen
+
+Kapitel 13 – Allting försvinner
+
+Fotografiets datum infaller.
+
+Clion stannar.
+
+Mjölkproduktionen börjar minska.
+
+Carl-Johan-versioner försvinner från sina världar.
+
+Produktionstal blir negativa. Rekursiva verkligheter kopplas bort.
+
+Tossiga Tokern dyker upp en sista gång.
+
+Tokern: Du måste skapa mig igen.
+Carl-Johan: Jag har aldrig skapat dig.
+Tokern: Inte än.
+
+Tokern avslöjar att han är en mekanism som Carl-Johan själv konstruerade i en tidigare loop.
+
+Hans uppgift har alltid varit att säkerställa att Carl-Johan når punkten där han skapar Tokern.
+
+Han är inte ond.
+
+Han är fångad i precis samma system.
+
+Slutboss: Den Oskrivna Torsdagen.
+
+En specialstrid där alla tidigare progressionssystem påverkar utfallet. Spelarens karaktärer, gårdar, forskning, fraktioner och digitala verkligheter bidrar gemensamt.
+
+Kapitel 14 – Valet
+
+Efter striden får spelaren tre alternativ.
+
+Val	Konsekvens	Permanent specialisering
+Bryt loopen	Skapa en avvikande verklighet	Nya verklighetslagar
+Bevara loopen	Återskapa den ursprungliga cirkeln	Kraftiga produktionsbonusar
+Överskrid loopen	Förena flera verkligheter	Rekursionsbonusar
+
+Samtliga vägar går att utforska under framtida prestigeomgångar.
+
+Epilog – Originalet
+
+Carl-Johan vaknar på Harlinge.
+
+Clion står under taket.
+
+Mjölken står i kylskåpet.
+
+Telefonen vibrerar.
+
+Johannes: Bro. Har du startat spelet än?
+Carl-Johan: Vilket djup är du på?
+Johannes: Djup 0 såklart.
+
+Gränssnittet förändras.
+
+DJUP −1 UPPLÅST
+
+Titeln visas återigen.
+
+CARL-JOHAN ALM 2: ORIGINALET
+
+Du har nu avslutat introduktionen.
+
+⸻
+
+3. Gameplaylooparna
+
+Spelet ska fungera som ett antal sammankopplade ekonomier, inte som en samling separata minispel.
+
+flowchart TD
+    A["Produktion"]
+    B["Skills och crafting"]
+    C["Karaktärer och gear"]
+    D["Expeditioner och strider"]
+    E["Artefakter och forskning"]
+    F["Nya verkligheter"]
+    G["Prestige"]
+    A --> B --> C --> D --> E --> F --> G
+    E --> A
+    F --> A
+    G --> A
+
+Loop 1 – Aktiv produktion
+
+Drick mjölk → tjäna VP → köp producenter → förstärk produktionen → lås upp nya resurser.
+
+Den första loopen försvinner aldrig, men automatiseras gradvis.
+
+Loop 2 – Gården
+
+Producera material → uppgradera byggnader → tilldela Carl-Johan → öka effektiviteten → lås upp bättre produktionskedjor.
+
+Byggnaderna ska kunna ha flera produktionsrecept, bemanning, utrustning och forskning.
+
+Loop 3 – Skills
+
+Träna skill → tjäna XP → lås upp recept och platser → producera bättre föremål → träna effektivare.
+
+Skill	Användning
+Jordbruk	Produktion
+Mjölkning	Mjölk och konsumtionsbonusar
+Mekanik	Clion och maskiner
+Hantverk	Utrustning
+Strid	Monster och bossar
+Fiske	Gärssjön
+Arkeologi	Historiska artefakter
+Administration	Kommunen
+Tidsfysik	Expeditioner
+Rekursion	Digitala verkligheter
+Drömtolkning	Harlinge Drömmaberg
+Kausalitet	Endgame
+
+Skills bör ha nivåer långt över 99, men nivå 99 är en särskild milstolpe med egen belöning.
+
+Loop 4 – Karaktärssamling
+
+Hitta Carl-Johan → träna honom → utrusta honom → tilldela uppgifter → upptäck bättre versioner.
+
+Dubbletter används till karaktärsresonans och specialisering.
+
+Alla gamla karaktärer behåller ett värde genom samlingsbonusar, även när de inte längre används i det aktiva laget.
+
+Loop 5 – Combat
+
+Träna → utrusta → besegra monster → samla loot → tillverka bättre gear → besegra nästa boss.
+
+Utrustningsplatser:
+
+* Huvud
+* Kropp
+* Ben
+* Skor
+* Handskar
+* Huvudhand
+* Andrahand
+* Amulett
+* Ringar
+* Artefakt
+
+Bossarna får individuella droptabeller, unika pets och samlarloggar.
+
+Loop 6 – Expeditoner
+
+Välj tidslinje → bygg expeditionsteam → utrusta Clion → påbörja resa → upptäck resurser, föremål och händelser.
+
+Expeditioner varierar från minuter till flera dygn.
+
+Vissa kräver historiska kunskaper. Andra kräver specifika Carl-Johan, föremål eller fordon.
+
+Loop 7 – Forskning
+
+Samla fragment → undersök fenomen → lås upp en förklaring → förändra ekonomin.
+
+Forskning ska inte enbart ge procentbonusar. Den ska även låsa upp nya möjligheter som:
+
+* Samtidiga skillaktiviteter.
+* Automatisk crafting.
+* Resursöverföring mellan världar.
+* Förändrade expeditionstider.
+* Alternativa ekonomiska regler.
+* Automatiska prestigeomgångar.
+
+Loop 8 – Multiversum
+
+Kolonisera en tidslinje → bygg upp dess unika ekonomi → specialisera den → exportera dess resurser.
+
+Tidslinje	Unik mekanik
+Harlinge 1997	Fordon är huvudproducenter
+Harlinge 1847	Historisk produktion
+Övergivna Harlinge	Offlineproduktion
+Omvända Harlinge	Köp minskar andra kostnader
+Kommunala Harlinge	All progression kräver tillstånd
+Drömmaberg	Minnen och mytologi
+Rekursiva Harlinge	Producenter innehåller egna ekonomier
+Harlinge Original	Kombination av samtliga tidigare världar
+
+Spelaren bygger efter hand ett nätverk av specialiserade verkligheter som hjälper varandra.
+
+Loop 9 – Rekursion
+
+Bygg en digital värld → automatisera den → låt den prestiga → använd överskottet för att skapa nästa djup.
+
+Spelaren ska inte manuellt behöva spela 40 identiska clickers. Man skapar automatiseringsmallar som kan användas av flera digitala Carl-Johan samtidigt.
+
+Djupare världar aggregeras matematiskt så att systemet kan hantera mycket stora mängder rekursion utan att simulera varje enskilt klick.
+
+4. Prestigelager
+
+Prestige	Resurs	Permanent effekt
+En ny dag	Erfarenhet	Grundläggande multiplikatorer
+Tidsreset	Tidsfragment	Tidslinjeuppgraderingar
+Konvergens	Paradoxessens	Starkare alternativa Carl-Johan
+Rekursion	Rekursionskärnor	Automatiserade verkligheter
+Originalisering	Kausala konstanter	Förändrade spellagar
+Transcendens	Existens	Högre verklighetsdjup
+
+Varje prestigelager ska introducera en ny mekanik och automatisera delar av tidigare progression.
+
+Spelaren ska känna att han faktiskt flyttar sin uppmärksamhet till större system, inte bara börjar om med högre siffror.
+
+5. Rarity och samlingar
+
+Rarity	Färg
+Common	Grå
+Uncommon	Grön
+Rare	Blå
+Epic	Lila
+Legendary	Orange
+Mythic	Röd
+Ascended	Cyan
+Transcendent	Guld
+Paradoxical	Skiftande svart och vit
+Original	Unik animerad färg
+
+Original-föremål får egna visuella effekter, unika egenskaper och en historik över vilken tidslinje de hittades i.
+
+Ett föremål från spelarens allra första verklighet kan exempelvis fortfarande finnas kvar hundratals prestigeomgångar senare.
+
+6. Progression över tid
+
+Speltid	Huvudfokus
+0–10 minuter	Mjölk och producenter
+10–60 minuter	Gården och första uppgraderingarna
+Dag 1	Clion, skills och expeditioner
+Dag 2–3	Alternativa Carl-Johan
+Första veckan	Combat, forskning och crafting
+Vecka 2–3	Fraktioner och parallella tidslinjer
+Månad 1–2	Rekursiva verkligheter
+Månad 2–3	Originalets paradox
+Månad 3+	Torsdagen och slutprestige
+Månad 6+	Avancerat multiversum
+År 1+	Djup ovanför verkligheten
+
+Detta är balansmål, inte tidslås som tvingar spelaren att vänta.
+
+7. Det riktiga endgame
+
+Efter berättelsen introduceras Djupet ovanför.
+
+Spelaren upptäcker att andra verkligheter har helt andra grundregler.
+
+* En verklighet där produktion genereras genom konsumtion.
+* En verklighet där prestige sker automatiskt.
+* En verklighet där spelaren börjar på slutet.
+* En verklighet där samtliga Carl-Johan delar utrustning.
+* En verklighet där tiden går olika snabbt för olika byggnader.
+* En verklighet där Tossiga Tokern aldrig skapades.
+* En verklighet där Johannes är huvudpersonen.
+* En verklighet där Clion är spelaren.
+
+Varje verklighetsdjup introducerar nya kombinationer av regler, bossar, utrustning och progressionsmöjligheter.
+
+Det yttersta mysteriet är den förmodade Verklighet ∅.
+
+En verklighet där ingen spelar Carl-Johan.
+
+Ingen har någonsin kunnat dokumentera den. För att observera den måste någon befinna sig där och spela, vilket omedelbart motbevisar dess existens.
+
+8. Den bästa hemligheten i hela spelet
+
+Det första meddelandet från Johannes ska faktiskt skickas av en framtida version av spelaren själv.
+
+Långt in i endgame får Carl-Johan tillgång till Kausala meddelanden.
+
+Den första uppgiften är:
+
+Skicka ett meddelande till Carl-Johan innan han upptäcker den andra mjölken.
+
+Spelaren får skriva:
+
+Bro. Har du startat spelet än?
+
+Därmed skapar spelaren själv prologen som han upplevde när han började spela.
+
+Första gången är det ett roligt meddelande från Johannes.
+
+Andra gången är det en ledtråd.
+
+Tredje gången inser man att man själv orsakade hela spelets berättelse.
+
+Det är där jag tycker att Carl-Johan Alm 2 verkligen får sin egen identitet.
+
+
+
+Fyll på med assets som funkar med den här storyn som är spikad

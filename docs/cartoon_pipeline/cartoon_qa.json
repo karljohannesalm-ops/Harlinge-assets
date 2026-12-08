@@ -1,0 +1,545 @@
+{
+  "mat_wood_log": {
+    "attempts": 2,
+    "history": [
+      {
+        "attempt": 1,
+        "seed": 592569345,
+        "bg": "white",
+        "passed": true,
+        "reasons": [],
+        "metrics": {
+          "bg_kind": "white",
+          "corner_spread": 1.7,
+          "bbox": [
+            217,
+            274,
+            825,
+            755
+          ],
+          "min_margin": 198,
+          "coverage": 0.2799,
+          "fill": 0.7082,
+          "aspect": 1.263,
+          "islands": 1,
+          "colorful": 0.893,
+          "inkpaper": 0.002,
+          "outline_dark": 0.653,
+          "bg_rgb": [
+            254,
+            254,
+            254
+          ],
+          "border_bg_ratio": 1.0,
+          "holes_removed": 0,
+          "specks_removed": 7,
+          "shadow_px_removed": 36344
+        }
+      },
+      {
+        "attempt": 2,
+        "seed": 592674074,
+        "bg": "white",
+        "passed": true,
+        "reasons": [],
+        "metrics": {
+          "bg_kind": "white",
+          "corner_spread": 1.7,
+          "bbox": [
+            239,
+            242,
+            789,
+            767
+          ],
+          "min_margin": 234,
+          "coverage": 0.2764,
+          "fill": 0.8225,
+          "aspect": 1.048,
+          "islands": 1,
+          "colorful": 0.265,
+          "inkpaper": 0.001,
+          "outline_dark": 0.978,
+          "bg_rgb": [
+            252,
+            252,
+            252
+          ],
+          "border_bg_ratio": 1.0,
+          "holes_removed": 0,
+          "specks_removed": 0,
+          "shadow_px_removed": 657
+        }
+      }
+    ],
+    "subject": "a single short brown wooden timber log",
+    "status": "ok",
+    "seed": 592674074,
+    "bg": "white",
+    "prompt": "single game item, slightly tilted 3/4 view, oversized and chunky, shiny highlights, a single short brown wooden timber log, stylized 3D cartoon game asset, chunky rounded proportions, soft beveled edges, glossy hand-painted textures, dark crisp outline, saturated warm colors, soft top-left key light, gentle rim light, subtle ambient occlusion, clean silhouette, single object, centered with wide empty space around it, isolated on a plain white background",
+    "qa": {
+      "bg_kind": "white",
+      "corner_spread": 1.7,
+      "bbox": [
+        239,
+        242,
+        789,
+        767
+      ],
+      "min_margin": 234,
+      "coverage": 0.2764,
+      "fill": 0.8225,
+      "aspect": 1.048,
+      "islands": 1,
+      "colorful": 0.265,
+      "inkpaper": 0.001,
+      "outline_dark": 0.978,
+      "bg_rgb": [
+        252,
+        252,
+        252
+      ],
+      "border_bg_ratio": 1.0,
+      "holes_removed": 0,
+      "specks_removed": 0,
+      "shadow_px_removed": 657
+    },
+    "warnings": [],
+    "style": "glans3d"
+  },
+  "mat_stone_rock": {
+    "attempts": 1,
+    "history": [
+      {
+        "attempt": 1,
+        "seed": 1677283864,
+        "bg": "white",
+        "passed": true,
+        "reasons": [],
+        "metrics": {
+          "bg_kind": "white",
+          "corner_spread": 2.1,
+          "bbox": [
+            164,
+            176,
+            798,
+            788
+          ],
+          "min_margin": 164,
+          "coverage": 0.3712,
+          "fill": 0.713,
+          "aspect": 1.036,
+          "islands": 1,
+          "colorful": 0.0,
+          "inkpaper": 0.032,
+          "outline_dark": 0.529,
+          "bg_rgb": [
+            254,
+            254,
+            255
+          ],
+          "border_bg_ratio": 1.0,
+          "holes_removed": 0,
+          "specks_removed": 0,
+          "shadow_px_removed": 36270
+        }
+      }
+    ],
+    "subject": "a rough grey granite boulder rock",
+    "status": "ok",
+    "seed": 1677283864,
+    "bg": "white",
+    "prompt": "a rough grey granite boulder rock, cartoon clipart, isolated on a plain white background, single object, colorful, vibrant saturated colors, glossy cel shading, bold dark outline, simple shapes, centered, whole object visible with empty space around it",
+    "qa": {
+      "bg_kind": "white",
+      "corner_spread": 2.1,
+      "bbox": [
+        164,
+        176,
+        798,
+        788
+      ],
+      "min_margin": 164,
+      "coverage": 0.3712,
+      "fill": 0.713,
+      "aspect": 1.036,
+      "islands": 1,
+      "colorful": 0.0,
+      "inkpaper": 0.032,
+      "outline_dark": 0.529,
+      "bg_rgb": [
+        254,
+        254,
+        255
+      ],
+      "border_bg_ratio": 1.0,
+      "holes_removed": 0,
+      "specks_removed": 0,
+      "shadow_px_removed": 36270
+    },
+    "warnings": []
+  },
+  "gem_ruby_round": {
+    "attempts": 3,
+    "history": [
+      {
+        "attempt": 1,
+        "seed": 728755166,
+        "bg": "white",
+        "passed": false,
+        "reasons": [
+          "no_outline: bara 8% mörk kontur i ytterkanten (skiva/glöd?)"
+        ],
+        "metrics": {
+          "bg_kind": "white",
+          "corner_spread": 1.7,
+          "bbox": [
+            237,
+            222,
+            821,
+            809
+          ],
+          "min_margin": 202,
+          "coverage": 0.328,
+          "fill": 0.6957,
+          "aspect": 0.995,
+          "islands": 1,
+          "colorful": 0.75,
+          "inkpaper": 0.14,
+          "outline_dark": 0.08,
+          "bg_rgb": [
+            254,
+            254,
+            254
+          ],
+          "border_bg_ratio": 1.0,
+          "holes_removed": 0,
+          "specks_removed": 1,
+          "shadow_px_removed": 23000
+        }
+      },
+      {
+        "attempt": 2,
+        "seed": 728859895,
+        "bg": "white",
+        "passed": false,
+        "reasons": [
+          "no_outline: bara 3% mörk kontur i ytterkanten (skiva/glöd?)"
+        ],
+        "metrics": {
+          "bg_kind": "white",
+          "corner_spread": 2.1,
+          "bbox": [
+            212,
+            192,
+            806,
+            812
+          ],
+          "min_margin": 192,
+          "coverage": 0.3524,
+          "fill": 0.7745,
+          "aspect": 0.958,
+          "islands": 1,
+          "colorful": 0.168,
+          "inkpaper": 0.259,
+          "outline_dark": 0.028,
+          "bg_rgb": [
+            252,
+            253,
+            253
+          ],
+          "border_bg_ratio": 1.0,
+          "holes_removed": 0,
+          "specks_removed": 0,
+          "shadow_px_removed": 515
+        }
+      },
+      {
+        "attempt": 3,
+        "seed": 728964624,
+        "bg": "grey",
+        "passed": false,
+        "reasons": [
+          "no_outline: bara 9% mörk kontur i ytterkanten (skiva/glöd?)"
+        ],
+        "metrics": {
+          "bg_kind": "grey",
+          "corner_spread": 1.1,
+          "bbox": [
+            190,
+            189,
+            808,
+            830
+          ],
+          "min_margin": 189,
+          "coverage": 0.379,
+          "fill": 0.7644,
+          "aspect": 0.964,
+          "islands": 1,
+          "colorful": 0.817,
+          "inkpaper": 0.054,
+          "outline_dark": 0.091,
+          "bg_rgb": [
+            186,
+            183,
+            184
+          ],
+          "border_bg_ratio": 1.0,
+          "holes_removed": 0,
+          "specks_removed": 0,
+          "shadow_px_removed": 0
+        }
+      }
+    ],
+    "subject": "a polished round brilliant-cut crimson ruby red gemstone",
+    "status": "ok",
+    "seed": 728964624,
+    "bg": "grey",
+    "prompt": "a polished round brilliant-cut crimson ruby red gemstone, cartoon clipart, isolated on a plain light grey background, single object, colorful, vibrant saturated colors, glossy cel shading, bold dark outline, simple shapes, centered, whole object visible with empty space around it",
+    "qa": {
+      "bg_kind": "grey",
+      "corner_spread": 1.1,
+      "bbox": [
+        190,
+        189,
+        808,
+        830
+      ],
+      "min_margin": 189,
+      "coverage": 0.379,
+      "fill": 0.7644,
+      "aspect": 0.964,
+      "islands": 1,
+      "colorful": 0.817,
+      "inkpaper": 0.054,
+      "outline_dark": 0.091,
+      "bg_rgb": [
+        186,
+        183,
+        184
+      ],
+      "border_bg_ratio": 1.0,
+      "holes_removed": 0,
+      "specks_removed": 0,
+      "shadow_px_removed": 0
+    },
+    "warnings": [
+      "no_outline: bara 9% mörk kontur i ytterkanten (skiva/glöd?)"
+    ]
+  },
+  "rew_coin_gold": {
+    "attempts": 1,
+    "history": [
+      {
+        "attempt": 1,
+        "seed": 1718792526,
+        "bg": "white",
+        "passed": true,
+        "reasons": [],
+        "metrics": {
+          "bg_kind": "white",
+          "corner_spread": 1.7,
+          "bbox": [
+            174,
+            201,
+            820,
+            826
+          ],
+          "min_margin": 174,
+          "coverage": 0.3863,
+          "fill": 0.3843,
+          "aspect": 1.034,
+          "islands": 1,
+          "colorful": 0.663,
+          "inkpaper": 0.162,
+          "outline_dark": 0.304,
+          "bg_rgb": [
+            253,
+            253,
+            253
+          ],
+          "border_bg_ratio": 1.0,
+          "holes_removed": 0,
+          "specks_removed": 11,
+          "shadow_px_removed": 42181
+        }
+      }
+    ],
+    "subject": "a thick shiny gold coin with a five-pointed star",
+    "status": "ok",
+    "seed": 1718792526,
+    "bg": "white",
+    "prompt": "a thick shiny gold coin with a five-pointed star, cartoon clipart, isolated on a plain white background, single object, colorful, vibrant saturated colors, glossy cel shading, bold dark outline, simple shapes, centered, whole object visible with empty space around it",
+    "qa": {
+      "bg_kind": "white",
+      "corner_spread": 1.7,
+      "bbox": [
+        174,
+        201,
+        820,
+        826
+      ],
+      "min_margin": 174,
+      "coverage": 0.3863,
+      "fill": 0.3843,
+      "aspect": 1.034,
+      "islands": 1,
+      "colorful": 0.663,
+      "inkpaper": 0.162,
+      "outline_dark": 0.304,
+      "bg_rgb": [
+        253,
+        253,
+        253
+      ],
+      "border_bg_ratio": 1.0,
+      "holes_removed": 0,
+      "specks_removed": 11,
+      "shadow_px_removed": 42181
+    },
+    "warnings": []
+  },
+  "rew_chest_gold": {
+    "attempts": 1,
+    "history": [
+      {
+        "attempt": 1,
+        "seed": 638632014,
+        "bg": "white",
+        "passed": true,
+        "reasons": [],
+        "metrics": {
+          "bg_kind": "white",
+          "corner_spread": 1.7,
+          "bbox": [
+            180,
+            260,
+            844,
+            783
+          ],
+          "min_margin": 179,
+          "coverage": 0.3323,
+          "fill": 0.8518,
+          "aspect": 1.269,
+          "islands": 1,
+          "colorful": 0.52,
+          "inkpaper": 0.021,
+          "outline_dark": 0.985,
+          "bg_rgb": [
+            252,
+            252,
+            252
+          ],
+          "border_bg_ratio": 1.0,
+          "holes_removed": 0,
+          "specks_removed": 0,
+          "shadow_px_removed": 611
+        }
+      }
+    ],
+    "subject": "an ornate golden treasure chest inlaid with red rubies",
+    "status": "ok",
+    "seed": 638632014,
+    "bg": "white",
+    "prompt": "an ornate golden treasure chest inlaid with red rubies, cartoon clipart, isolated on a plain white background, single object, colorful, vibrant saturated colors, glossy cel shading, bold dark outline, simple shapes, centered, whole object visible with empty space around it",
+    "qa": {
+      "bg_kind": "white",
+      "corner_spread": 1.7,
+      "bbox": [
+        180,
+        260,
+        844,
+        783
+      ],
+      "min_margin": 179,
+      "coverage": 0.3323,
+      "fill": 0.8518,
+      "aspect": 1.269,
+      "islands": 1,
+      "colorful": 0.52,
+      "inkpaper": 0.021,
+      "outline_dark": 0.985,
+      "bg_rgb": [
+        252,
+        252,
+        252
+      ],
+      "border_bg_ratio": 1.0,
+      "holes_removed": 0,
+      "specks_removed": 0,
+      "shadow_px_removed": 611
+    },
+    "warnings": []
+  },
+  "wpn_sword_iron": {
+    "attempts": 1,
+    "history": [
+      {
+        "attempt": 1,
+        "seed": 1163655143,
+        "bg": "white",
+        "passed": true,
+        "reasons": [],
+        "metrics": {
+          "bg_kind": "white",
+          "corner_spread": 2.0,
+          "bbox": [
+            206,
+            68,
+            816,
+            939
+          ],
+          "min_margin": 68,
+          "coverage": 0.5081,
+          "fill": 0.4847,
+          "aspect": 0.701,
+          "islands": 1,
+          "colorful": 0.164,
+          "inkpaper": 0.104,
+          "outline_dark": 0.638,
+          "bg_rgb": [
+            254,
+            254,
+            254
+          ],
+          "border_bg_ratio": 1.0,
+          "holes_removed": 0,
+          "specks_removed": 1,
+          "shadow_px_removed": 1052
+        }
+      }
+    ],
+    "subject": "a classic double-edged broadsword made of forged shiny steel and iron",
+    "status": "ok",
+    "seed": 1163655143,
+    "bg": "white",
+    "prompt": "a classic double-edged broadsword made of forged shiny steel and iron, cartoon clipart, isolated on a plain white background, single object, colorful, vibrant saturated colors, glossy cel shading, bold dark outline, simple shapes, centered, whole object visible with empty space around it",
+    "qa": {
+      "bg_kind": "white",
+      "corner_spread": 2.0,
+      "bbox": [
+        206,
+        68,
+        816,
+        939
+      ],
+      "min_margin": 68,
+      "coverage": 0.5081,
+      "fill": 0.4847,
+      "aspect": 0.701,
+      "islands": 1,
+      "colorful": 0.164,
+      "inkpaper": 0.104,
+      "outline_dark": 0.638,
+      "bg_rgb": [
+        254,
+        254,
+        254
+      ],
+      "border_bg_ratio": 1.0,
+      "holes_removed": 0,
+      "specks_removed": 1,
+      "shadow_px_removed": 1052
+    },
+    "warnings": []
+  }
+}

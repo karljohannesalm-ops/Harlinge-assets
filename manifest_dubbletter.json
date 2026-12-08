@@ -1,0 +1,1323 @@
+{
+ "skapad": "2026-12-08 03:06",
+ "regel": "runda 2:s identiska rework-kopior av räddade spritar bort och ersatta original flyttade till _review_needed/ersatta; ingen unik grafik raderas",
+ "summa": {
+  "borttagen_dubblett": 149,
+  "flyttad": 18
+ },
+ "filer": [
+  {
+   "fran": "_review_needed/rework_v2/flera/forest_green_spear_with_golden_leaf_decorations__s00010.png",
+   "till": "pixel_art/32px/items/weapons/spears_polearms/forest_green_spear_with_golden_leaf_decorations__s00010__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "5b9c3b07b6fca8fe321f211e7072351b5145bef17d2ea25bf036c0a9b354a48e",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/spears_polearms/forest_green_spear_with_golden_leaf_decorations__s00010__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/golden_daggers_pair_with_emerald_pommel_stones__s00014.png",
+   "till": "pixel_art/32px/items/weapons/daggers/golden_daggers_pair_with_emerald_pommel_stones__s00014__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "c897aeb6736831f3b19af8009e6497fe6fdc16ddc436a6b81e593628ed36e04e",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/daggers/golden_daggers_pair_with_emerald_pommel_stones__s00014__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/twisted_dark_wood_spear_with_wicked_barbed_head__s00018.png",
+   "till": "pixel_art/32px/items/weapons/spears_polearms/twisted_dark_wood_spear_with_wicked_barbed_head__s00018__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "933b41bcc9b8813891af6e181ea563406790897f7fbf6c682cd0013a6771f371",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/spears_polearms/twisted_dark_wood_spear_with_wicked_barbed_head__s00018__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/ornate_silver_longsword_with_ruby_encrusted_cros__s00020.png",
+   "till": "pixel_art/32px/items/weapons/swords/ornate_silver_longsword_with_ruby_encrusted_cros__s00020__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "69a313bf910a159a56454233236350563560843754f3a685f4302f2cab0f3fb9",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/swords/ornate_silver_longsword_with_ruby_encrusted_cros__s00020__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/tall_wooden_spear_with_iron_tip_and_leather_wrap__s00045.png",
+   "till": "pixel_art/32px/items/weapons/spears_polearms/tall_wooden_spear_with_iron_tip_and_leather_wrap__s00045__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "57e4b09f9e28881369259cfd5a112f1277e3414282a1ae1447eda9915506c673",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/spears_polearms/tall_wooden_spear_with_iron_tip_and_leather_wrap__s00045__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/heavy_bronze_war_hammer_with_stone_grey_head_and__s00082.png",
+   "till": "pixel_art/32px/items/weapons/hammers_maces/heavy_bronze_war_hammer_with_stone_grey_head_and__s00082__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "2b5906bb546cd68c16fff3002a378d6da729c5d478f9553f23361b6d3c11e766",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/hammers_maces/heavy_bronze_war_hammer_with_stone_grey_head_and__s00082__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/ancient_ceremonial_sword_with_bronze_blade_and_j__s00118.png",
+   "till": "pixel_art/32px/items/weapons/swords/ancient_ceremonial_sword_with_bronze_blade_and_j__s00118__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "1a686ae33ac4f527fdc7a727f95f0fff5de5aee496b397860e47bdb615e79070",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/swords/ancient_ceremonial_sword_with_bronze_blade_and_j__s00118__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/dark_green_forest_potion_bottle_with_nature_rune__s00156.png",
+   "till": "pixel_art/32px/items/consumables/potions/dark_green_forest_potion_bottle_with_nature_rune__s00156__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "ae6cde7645750ae5331a63c8dfc1bc3f8c12c4d2819293d1a63e3caeec1e385a",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/potions/dark_green_forest_potion_bottle_with_nature_rune__s00156__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/ancient_yellowish_poison_scroll__s00177.png",
+   "till": "pixel_art/32px/items/consumables/scrolls/ancient_yellowish_poison_scroll__s00177__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "d0c2a43c801640e661711eab5dacd5c77f2493556885dfd2bc6bbe1007830c12",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/scrolls/ancient_yellowish_poison_scroll__s00177__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/blue_arcane_spellbook_with_glowing_runes__s00186.png",
+   "till": "pixel_art/32px/items/consumables/books/blue_arcane_spellbook_with_glowing_runes__s00186__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "7c5a00fa6685219e1ecca3f039d9fc2b21ace4c60d1a94dc6dda44eaef9c3f22",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/books/blue_arcane_spellbook_with_glowing_runes__s00186__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/large_glowing_red_crystal_shard__s00192.png",
+   "till": "pixel_art/32px/items/resources/gems_crystals/large_glowing_red_crystal_shard__s00192__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "fad926beca5c4d19c807a704fafea261cc5ab034ad28a1e5beb0e05ba83d8116",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/gems_crystals/large_glowing_red_crystal_shard__s00192__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/crimson_flame_crystal_sharp_and_triangular_with__s00215.png",
+   "till": "pixel_art/32px/items/resources/gems_crystals/crimson_flame_crystal_sharp_and_triangular_with__s00215__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "db768664e9be4f09c8794ae2ac8ba2a0c30d98a644f65d83a55ef4ea833b136b",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/gems_crystals/crimson_flame_crystal_sharp_and_triangular_with__s00215__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/corrupted_black_twisted_potion_vial_with_sickly__s00231.png",
+   "till": "pixel_art/32px/items/consumables/potions/corrupted_black_twisted_potion_vial_with_sickly__s00231__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "36eb3c55ad93d25bf3f6c6173c1394b0e65e165f28684b5c7619994c6c7563fe",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/potions/corrupted_black_twisted_potion_vial_with_sickly__s00231__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/brown_leather_boots_with_metal_buckles_and_orang__s00252.png",
+   "till": "pixel_art/32px/items/armor/boots/brown_leather_boots_with_metal_buckles_and_orang__s00252__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "54011176bf3e6498299ef935c2bd1d09228437ccc95027e75dee311c0be8bcb6",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/boots/brown_leather_boots_with_metal_buckles_and_orang__s00252__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/emerald_green_ring_with_golden_band_and_glowing__s00253.png",
+   "till": "pixel_art/32px/items/armor/accessories_rings_amulets/emerald_green_ring_with_golden_band_and_glowing__s00253__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "e54dd1f7e214c8c902a1455ec31231e408bbfe1c160eaa05d18b6b47a1839c22",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/accessories_rings_amulets/emerald_green_ring_with_golden_band_and_glowing__s00253__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/golden_amulet_with_crescent_moon_symbol_and_oran__s00259.png",
+   "till": "pixel_art/32px/items/armor/accessories_rings_amulets/golden_amulet_with_crescent_moon_symbol_and_oran__s00259__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "827a01f05162cfa7816b9a1fca6377eaea5cf0111f3b985ad8c5162ff8d3ae4b",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/accessories_rings_amulets/golden_amulet_with_crescent_moon_symbol_and_oran__s00259__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/silver_spiked_boots_with_amethyst_gems_inlaid__s00277.png",
+   "till": "pixel_art/32px/items/armor/boots/silver_spiked_boots_with_amethyst_gems_inlaid__s00277__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "da833d1fce67039bd1965207dcb28b7b7f789c6b8d73f21481f27690e9d92ba6",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/boots/silver_spiked_boots_with_amethyst_gems_inlaid__s00277__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/iron_plate_armor_chest_piece_with_red_accents__s00291.png",
+   "till": "pixel_art/32px/items/armor/body/iron_plate_armor_chest_piece_with_red_accents__s00291__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "a1ee5ae29952d712b6b189472a621ae5d43e85cb5c92344156032d035b9bf0fe",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/body/iron_plate_armor_chest_piece_with_red_accents__s00291__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/silver_leather_boots_with_orange_laces__s00293.png",
+   "till": "pixel_art/32px/items/armor/boots/silver_leather_boots_with_orange_laces__s00293__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "611ef3c332a717b77b4d8a1e0b1a66099aadd41e26d1b871ec10d1140d7b5833",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/boots/silver_leather_boots_with_orange_laces__s00293__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/bakgrund/brown_leather_travelling_boots_with_tan_straps__s00318.png",
+   "till": "pixel_art/32px/items/armor/boots/brown_leather_travelling_boots_with_tan_straps__s00318__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "5895916170e73c3ab5b6aa6f81b8a3abe5afad5700ce2cc6ba03a05efade7dea",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/boots/brown_leather_travelling_boots_with_tan_straps__s00318__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/coral_pink_ring_with_diamond_facets__s00319.png",
+   "till": "pixel_art/32px/items/armor/accessories_rings_amulets/coral_pink_ring_with_diamond_facets__s00319__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "2468861cc2b816bf5d0d29b35ab4099b4ee18b6bec96dc2ec0aa7acffccdc39e",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/accessories_rings_amulets/coral_pink_ring_with_diamond_facets__s00319__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/magma_orange_shield_with_black_cracks__s00322.png",
+   "till": "pixel_art/32px/items/armor/shields/magma_orange_shield_with_black_cracks__s00322__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "fd856348fa8b2d3045bc02d77008e7b8cc5d1cda5d1cafa8405f756266bd3141",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/shields/magma_orange_shield_with_black_cracks__s00322__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/bakgrund/forest_guardian_shield_with_leaf_motif__s00327.png",
+   "till": "pixel_art/32px/items/armor/shields/forest_guardian_shield_with_leaf_motif__s00327__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "446cf73ae1b3c952f63561a69d0bf4b258ca6687321e972b3ce041ed406e2fb3",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/shields/forest_guardian_shield_with_leaf_motif__s00327__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/forest_green_leather_boots_with_nature_vines__s00343.png",
+   "till": "pixel_art/32px/items/armor/boots/forest_green_leather_boots_with_nature_vines__s00343__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "6d0d0616a6c81f59d897c0b6b65ce14d7f681267bf7e43fb2a8e1e6f40c1ebc0",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/boots/forest_green_leather_boots_with_nature_vines__s00343__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/dark_shadow_amulet_with_black_wisps_floating__s00345.png",
+   "till": "pixel_art/32px/items/armor/accessories_rings_amulets/dark_shadow_amulet_with_black_wisps_floating__s00345__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "562d6143b02bce6000fd33b6fc08a3f61f464454c31e21bbc0ecfcfdcba2e58f",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/accessories_rings_amulets/dark_shadow_amulet_with_black_wisps_floating__s00345__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/amethyst_purple_royal_ring_with_crown_design__s00349.png",
+   "till": "pixel_art/32px/items/armor/helmets/amethyst_purple_royal_ring_with_crown_design__s00349__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "d65e38648349d7036e6ede881f9abec48b3706eef8448201756de063737371b8",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/helmets/amethyst_purple_royal_ring_with_crown_design__s00349__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/iron_gray_helm_with_ornate_crest_decoration__s00356.png",
+   "till": "pixel_art/32px/items/armor/helmets/iron_gray_helm_with_ornate_crest_decoration__s00356__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "3a187eb18b5c8ba63c3053394b1d4e224be1e8c6b5279d25bf91c8bc18644e2e",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/helmets/iron_gray_helm_with_ornate_crest_decoration__s00356__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/steel_gray_horned_helm_with_wild_spikes__s00366.png",
+   "till": "pixel_art/32px/items/armor/helmets/steel_gray_horned_helm_with_wild_spikes__s00366__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "549667b90953ec9d1b552e0ab4a02ec6e348ad1173c8367c33825b1f4b4242bf",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/helmets/steel_gray_horned_helm_with_wild_spikes__s00366__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/crimson_drake_leather_boots_armored__s00368.png",
+   "till": "pixel_art/32px/items/armor/boots/crimson_drake_leather_boots_armored__s00368__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "e36b6acd42289622a3cd661c4276e057a38a200ac898f7d5e3e18ee55d0e628f",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/boots/crimson_drake_leather_boots_armored__s00368__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/golden_knight_helmet_with_red_plume__s00370.png",
+   "till": "pixel_art/32px/items/armor/helmets/golden_knight_helmet_with_red_plume__s00370__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "2621bb36b4813f1adbb1402a2fa26e02cba36dce6b1603ea4dac6df66e8e0c17",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/helmets/golden_knight_helmet_with_red_plume__s00370__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/silver_adjustable_wrench_with_black_handle_grip__s00380.png",
+   "till": "pixel_art/32px/items/tools/silver_adjustable_wrench_with_black_handle_grip__s00380__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "3b214a8775b154ae61cc5a59b552961036ea6c506129bd135b489b64bf031de2",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/tools/silver_adjustable_wrench_with_black_handle_grip__s00380__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/emerald_green_metal_bucket_with_carry_handle__s00389.png",
+   "till": "pixel_art/32px/environment/props/containers/emerald_green_metal_bucket_with_carry_handle__s00389__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "083cdc8c781df88cbd9f631e3ca40051e35edacb6c1b1283527301700e0ff18f",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/containers/emerald_green_metal_bucket_with_carry_handle__s00389__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/light_oak_wooden_crate_with_open_slats__s00395.png",
+   "till": "pixel_art/32px/environment/props/containers/light_oak_wooden_crate_with_open_slats__s00395__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "eac7f84837be953219a5f356d4fff1985b1b5912661bad4a972cfb7dcedb01d3",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/containers/light_oak_wooden_crate_with_open_slats__s00395__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/forest_green_sealed_barrel_with_wax_top__s00401.png",
+   "till": "pixel_art/32px/environment/props/containers/forest_green_sealed_barrel_with_wax_top__s00401__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "23bec258a7a4ce423ee764abdaf6bfb6486e66c822be15f570c561721c660381",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/containers/forest_green_sealed_barrel_with_wax_top__s00401__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/bakgrund/coral_pink_farm_baler_with_hay_ejection_mechanis__s00408.png",
+   "till": "pixel_art/32px/environment/props/containers/coral_pink_farm_baler_with_hay_ejection_mechanis__s00408__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "ccb264a06aa46515805834539021f8151ae586db3d773a61e946319a0f636dd5",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/containers/coral_pink_farm_baler_with_hay_ejection_mechanis__s00408__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/pewter_gray_bucket_with_measurement_markings__s00409.png",
+   "till": "pixel_art/32px/environment/props/containers/pewter_gray_bucket_with_measurement_markings__s00409__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "9d554b6738ca240e58bb352294639dbe7953a833d61e3fc8ecc1754125292a7b",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/containers/pewter_gray_bucket_with_measurement_markings__s00409__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/large_metal_barrel_rusted_brown_iron__s00430.png",
+   "till": "pixel_art/32px/environment/props/containers/large_metal_barrel_rusted_brown_iron__s00430__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "77956e10ab0dbe801ca9ad60911220cf5720f380b9504c3f5fba0a0922884df8",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/containers/large_metal_barrel_rusted_brown_iron__s00430__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/blue_water_barrel_sealed_closed__s00431.png",
+   "till": "pixel_art/32px/environment/props/containers/blue_water_barrel_sealed_closed__s00431__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "f84fa09a834347317438540e99589ea58c3dcf28463aad12e0bd5a9aa4c78fa7",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/containers/blue_water_barrel_sealed_closed__s00431__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/yellow_oil_barrel_hazard_stripes__s00432.png",
+   "till": "pixel_art/32px/environment/props/containers/yellow_oil_barrel_hazard_stripes__s00432__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "49cab4a76a9bd4b88d5486439d2a416d8b22f54849fadb5f19982c30754c32ae",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/containers/yellow_oil_barrel_hazard_stripes__s00432__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/wooden_wine_barrel_brown_with_bands__s00433.png",
+   "till": "pixel_art/32px/environment/props/containers/wooden_wine_barrel_brown_with_bands__s00433__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "fd85f0efc8672c25b93a4ca8bec75214ed12690225c3785bde69c66ea313515e",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/containers/wooden_wine_barrel_brown_with_bands__s00433__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/old_farmer_tractor_green_and_red__s00435.png",
+   "till": "pixel_art/32px/environment/props/vehicles/old_farmer_tractor_green_and_red__s00435__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "108e79b95de8d71ed63fa135858ec2babc11b509115c7ad862ac5e744427c36c",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/vehicles/old_farmer_tractor_green_and_red__s00435__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/bakgrund/silver_shiny_axe_with_oak_handle__s00445.png",
+   "till": "pixel_art/32px/items/tools/silver_shiny_axe_with_oak_handle__s00445__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "09accde4bc3e53e299922f6c6ac39f7560bb6ba12959e1a5c213e8bbef179a69",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/tools/silver_shiny_axe_with_oak_handle__s00445__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/stainless_steel_hand_trowel_garden_tool__s00448.png",
+   "till": "pixel_art/32px/items/tools/stainless_steel_hand_trowel_garden_tool__s00448__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "815c76cad3d1d349489372e51d4e22a515a7d0a6622ce6207b5f98188bca3d28",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/tools/stainless_steel_hand_trowel_garden_tool__s00448__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/green_garden_pruning_shears_snippers__s00451.png",
+   "till": "pixel_art/32px/items/tools/green_garden_pruning_shears_snippers__s00451__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "a69201206ad5fc97ea3d9355880457e8e42c77a700492f17615da5acd4f7ec14",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/tools/green_garden_pruning_shears_snippers__s00451__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/silver_hammer_drill_power_tool__s00452.png",
+   "till": "pixel_art/32px/items/tools/silver_hammer_drill_power_tool__s00452__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "5bf466fe76399be38f45b6befe026f8915781d26a813c52b0df9dd78a503fbb2",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/tools/silver_hammer_drill_power_tool__s00452__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/bakgrund/weathered_supply_shed_with_open_doors__s00454.png",
+   "till": "pixel_art/32px/items/tools/weathered_supply_shed_with_open_doors__s00454__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "134ba25b9df6c3eeeeea06b44626a745a1a67c7a7dea1c31c918439ed819bd36",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/tools/weathered_supply_shed_with_open_doors__s00454__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/bakgrund/red_hay_bale_on_wooden_cart_with_wheels__s00464.png",
+   "till": "pixel_art/32px/environment/props/vehicles/red_hay_bale_on_wooden_cart_with_wheels__s00464__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "b4d86c2eccdca807ae6190c7943bd8b179b71dcb9f6c85d8f3658d9b8fbf084b",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/vehicles/red_hay_bale_on_wooden_cart_with_wheels__s00464__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/orange_plastic_crate_with_ventilation_holes__s00472.png",
+   "till": "pixel_art/32px/environment/props/containers/orange_plastic_crate_with_ventilation_holes__s00472__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "b3bea0d00b373fd64e894ebed304bf3eec85290725159a4cd530c87de3f37f0d",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/containers/orange_plastic_crate_with_ventilation_holes__s00472__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/red_farm_truck_with_cargo_bed_and_grille__s00481.png",
+   "till": "pixel_art/32px/environment/props/vehicles/red_farm_truck_with_cargo_bed_and_grille__s00481__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "dd7c2d3db03a51216cb7c8711820177a63b82faa117871309e2f8329fcc0f926",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/vehicles/red_farm_truck_with_cargo_bed_and_grille__s00481__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/pine_colored_wooden_bucket_with_metal_ring__s00484.png",
+   "till": "pixel_art/32px/environment/props/containers/pine_colored_wooden_bucket_with_metal_ring__s00484__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "2f2233966fc78cb92b9b7f90d4af1d5ba1110bb334fd3181964b63f4f914e3af",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/containers/pine_colored_wooden_bucket_with_metal_ring__s00484__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/industrial_wrench_in_jet_black_metal__s00485.png",
+   "till": "pixel_art/32px/items/tools/industrial_wrench_in_jet_black_metal__s00485__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "fde36dc9abc122c6a43b2448ca5d2050c94b3a5aee90e12d596ee2a5f78eb474",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/tools/industrial_wrench_in_jet_black_metal__s00485__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/golden_brown_banana_bunch_with_yellow_top_curve__s00501.png",
+   "till": "pixel_art/32px/items/consumables/food/golden_brown_banana_bunch_with_yellow_top_curve__s00501__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "efbd4d0e33ed9aef579f77102c0d637b2eff6c3f385821ae763a10f2fc010578",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/golden_brown_banana_bunch_with_yellow_top_curve__s00501__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/orange_slice_showing_juicy_segments_and_deep_ora__s00502.png",
+   "till": "pixel_art/32px/items/consumables/food/orange_slice_showing_juicy_segments_and_deep_ora__s00502__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "c37fdb2585188a3436b8f97eb6ca6de35f8473b90bf8458c13724cece7f795d6",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/orange_slice_showing_juicy_segments_and_deep_ora__s00502__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/bright_red_strawberry_with_green_crown_and_seed__s00504.png",
+   "till": "pixel_art/32px/items/consumables/food/bright_red_strawberry_with_green_crown_and_seed__s00504__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "d2bb4b6d0e11a29cb93715235325b814ba0be57acd9092f38441da3ea30e797b",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/bright_red_strawberry_with_green_crown_and_seed__s00504__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/dark_brown_chocolate_bar_with_square_segments__s00505.png",
+   "till": "pixel_art/32px/items/consumables/food/dark_brown_chocolate_bar_with_square_segments__s00505__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "413a69e34d9273bcc602a87774d3b094679bdad4d76fb94d4191dd6f708a050c",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/dark_brown_chocolate_bar_with_square_segments__s00505__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/crispy_golden_croissant_with_layered_curved_shap__s00506.png",
+   "till": "pixel_art/32px/items/consumables/food/crispy_golden_croissant_with_layered_curved_shap__s00506__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "5826cf0215ad9af334496d0783ceb8594697cf7e21c5284613606e25a29d0b69",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/crispy_golden_croissant_with_layered_curved_shap__s00506__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/white_creamy_cheese_block_with_square_holes__s00511.png",
+   "till": "pixel_art/32px/items/consumables/food/white_creamy_cheese_block_with_square_holes__s00511__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "524c7e7efef987bb64aa6ecfba56e1bdc5609b7405168a8a0e9ee704ea3a0607",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/white_creamy_cheese_block_with_square_holes__s00511__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/orange_cheddar_cheese_slice_with_sharp_edges__s00512.png",
+   "till": "pixel_art/32px/items/consumables/food/orange_cheddar_cheese_slice_with_sharp_edges__s00512__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "f041516f47b5e737d9d6ab1cf8e5068cd59ab6e67fdbedd1413a16baae669c17",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/orange_cheddar_cheese_slice_with_sharp_edges__s00512__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/white_mozzarella_ball_with_glossy_smooth_surface__s00513.png",
+   "till": "pixel_art/32px/items/consumables/food/white_mozzarella_ball_with_glossy_smooth_surface__s00513__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "e508ccdde2cee6cc955a4ff125842bdb01fb3d98df0f0b76616e8e514c52a265",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/white_mozzarella_ball_with_glossy_smooth_surface__s00513__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/golden_brown_roasted_chicken_leg_with_crispy_ski__s00515.png",
+   "till": "pixel_art/32px/items/consumables/food/golden_brown_roasted_chicken_leg_with_crispy_ski__s00515__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "d84abfcc4db2b8bc7ced9da5be3ae388c92bfb0ed78e81d39b36ed61c1bcee8a",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/golden_brown_roasted_chicken_leg_with_crispy_ski__s00515__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/pink_ham_slice_with_white_fat_stripes__s00516.png",
+   "till": "pixel_art/32px/items/consumables/food/pink_ham_slice_with_white_fat_stripes__s00516__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "9c16759f182f92ada2b5e2c6f651f3922afba197af3c527e67d9839ee5aeef3a",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/pink_ham_slice_with_white_fat_stripes__s00516__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/whole_roasted_turkey_leg_with_bone_handle__s00518.png",
+   "till": "pixel_art/32px/items/consumables/food/whole_roasted_turkey_leg_with_bone_handle__s00518__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "b6d7fd877fc45b15e71eb097b9aad78f42701b30bbe2d0758e2dc38825b39828",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/whole_roasted_turkey_leg_with_bone_handle__s00518__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/tall_glass_of_orange_juice_with_pulp__s00528.png",
+   "till": "pixel_art/32px/items/consumables/food/tall_glass_of_orange_juice_with_pulp__s00528__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "10a00b116a7ea1d03e87daba2e55c94de408cd452a3f4e57966942cad2d8957a",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/tall_glass_of_orange_juice_with_pulp__s00528__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/bakgrund/white_fluffy_pancake_stack_with_syrup_drip__s00536.png",
+   "till": "pixel_art/32px/items/consumables/food/white_fluffy_pancake_stack_with_syrup_drip__s00536__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "dd1758c427500b8f63e2baa51a790b5538665017b662c998bc14de3c3f2dfb8e",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/white_fluffy_pancake_stack_with_syrup_drip__s00536__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/dark_purple_grape_bunch_with_plump_round_berries__s00542.png",
+   "till": "pixel_art/32px/items/consumables/food/dark_purple_grape_bunch_with_plump_round_berries__s00542__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "d7bfdf37186c0890ed8ed07356b656aa18a09e8808e14f0dd36f22acdf515240",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/dark_purple_grape_bunch_with_plump_round_berries__s00542__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/soft_white_bread_loaf_with_golden_crust_and_scor__s00548.png",
+   "till": "pixel_art/32px/items/consumables/food/soft_white_bread_loaf_with_golden_crust_and_scor__s00548__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "7b60abd05eca2fe60b5ddf856e30ce217da60c20949edbf9e39665870e364904",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/soft_white_bread_loaf_with_golden_crust_and_scor__s00548__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/golden_juicy_grilled_steak_with_char_marks__s00558.png",
+   "till": "pixel_art/32px/items/consumables/food/golden_juicy_grilled_steak_with_char_marks__s00558__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "196167327ef23d21293c1ec8dc28b6d7353652c92c4045aaa345035eca9e84ac",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/golden_juicy_grilled_steak_with_char_marks__s00558__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/ruby_red_apple_juice_in_glass_with_straw__s00566.png",
+   "till": "pixel_art/32px/items/consumables/food/ruby_red_apple_juice_in_glass_with_straw__s00566__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "cd1c36139d7ba31837aa4fdb7f5ba5d4e593e958a582fa95c8f0bcbce9cc906e",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/ruby_red_apple_juice_in_glass_with_straw__s00566__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/creamy_white_milk_bottle_with_red_cap__s00568.png",
+   "till": "pixel_art/32px/items/consumables/food/creamy_white_milk_bottle_with_red_cap__s00568__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "75069c98a0f595ab33caff8bf4032102b03ebc2bff9bfce4b866b049062004da",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/creamy_white_milk_bottle_with_red_cap__s00568__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/brown_crispy_burger_with_lettuce_and_tomato__s00577.png",
+   "till": "pixel_art/32px/items/consumables/food/brown_crispy_burger_with_lettuce_and_tomato__s00577__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "c7610563284288302669a20049056d2c0d538259c1d1fc0f9fe0559a21e74784",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/brown_crispy_burger_with_lettuce_and_tomato__s00577__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/golden_crispy_french_fries_in_red_container__s00579.png",
+   "till": "pixel_art/32px/items/consumables/food/golden_crispy_french_fries_in_red_container__s00579__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "c3300d2dd14de8180cd5a6ffb71bd3128aef7dc0cd9fa9e03b25047c034abcdf",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/golden_crispy_french_fries_in_red_container__s00579__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/raw_red_steak_with_white_fat_marbling__s00583.png",
+   "till": "pixel_art/32px/items/consumables/food/raw_red_steak_with_white_fat_marbling__s00583__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "abaed7be169b1f1d56c11f1730d915f114858291a097af278cbc4c715a3caa0c",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/raw_red_steak_with_white_fat_marbling__s00583__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/deep_blue_blueberry_cluster__s00595.png",
+   "till": "pixel_art/32px/items/consumables/food/deep_blue_blueberry_cluster__s00595__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "08569b98752e737e81ec37230a913b87208f717d584db59ce57058dc3a535f8e",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/deep_blue_blueberry_cluster__s00595__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/soft_white_mozzarella_ball_fresh__s00604.png",
+   "till": "pixel_art/32px/items/consumables/food/soft_white_mozzarella_ball_fresh__s00604__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "47529c3448731ae54800a71c02033f63d3127deeb5a3e7680a372a442f66a6d4",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/soft_white_mozzarella_ball_fresh__s00604__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/sweet_pink_strawberry_with_seeds__s00612.png",
+   "till": "pixel_art/32px/items/consumables/food/sweet_pink_strawberry_with_seeds__s00612__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "6732eaea95ff12060d1ee42ea1a2cca11090c78e65c282a965d6d1492c5ab771",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/consumables/food/sweet_pink_strawberry_with_seeds__s00612__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/bone_warrior_skeleton_with_shield__s00643.png",
+   "till": "pixel_art/32px/characters/enemies/mobs/skeletons/bone_warrior_skeleton_with_shield__s00643__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "03203f4376eeb1a4be48254c2cb1e2fd96fa1a9c98309d0fa2467ed9c4b80343",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/mobs/skeletons/bone_warrior_skeleton_with_shield__s00643__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/bakgrund/winged_bat_boss_with_horns_and_demonic_features__s00648.png",
+   "till": "pixel_art/32px/characters/enemies/bosses/winged_bat_boss_with_horns_and_demonic_features__s00648__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "740d40d7d9c3177755148cbf349559ba478df541ac245cc60694e888f31959e3",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/bosses/winged_bat_boss_with_horns_and_demonic_features__s00648__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/white_rat_with_long_tail__s00653.png",
+   "till": "pixel_art/32px/characters/enemies/mobs/rats/white_rat_with_long_tail__s00653__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "d51dacbe1055a05bbd87bc81bd002e43056ba4c8839eb01f974bc35102661c35",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/mobs/rats/white_rat_with_long_tail__s00653__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/bakgrund/bubbly_transparent_slime_with_internal_molecules__s00661.png",
+   "till": "pixel_art/32px/characters/enemies/mobs/slimes/bubbly_transparent_slime_with_internal_molecules__s00661__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "417aace591cc4c88d09fa17fe2e6118e00b53f9edb99a2334a72a450cbb88349",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/mobs/slimes/bubbly_transparent_slime_with_internal_molecules__s00661__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/translucent_blue_jelly_monster_bouncing_with_two__s00667.png",
+   "till": "pixel_art/32px/characters/enemies/mobs/slimes/translucent_blue_jelly_monster_bouncing_with_two__s00667__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "20808093e94cb64bb5b8a1b813be9bcd15c968baa0465599b1b30bd585eae93d",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/mobs/slimes/translucent_blue_jelly_monster_bouncing_with_two__s00667__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/dark_red_demon_boss_with_spiked_armor_and_large__s00681.png",
+   "till": "pixel_art/32px/characters/enemies/bosses/dark_red_demon_boss_with_spiked_armor_and_large__s00681__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "bd8c90d946c4d9bbdd18cd29f387eeb03e53507cb71242a731b57a2bde6df19c",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/bosses/dark_red_demon_boss_with_spiked_armor_and_large__s00681__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/dark_cyan_goblin_rogue_with_two_daggers_crossed__s00688.png",
+   "till": "pixel_art/32px/characters/enemies/mobs/goblins_orcs/dark_cyan_goblin_rogue_with_two_daggers_crossed__s00688__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "048fc3ecf25472546d2050a55057ac0094c2f422ed4ac7822b7c79fb86579509",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/mobs/goblins_orcs/dark_cyan_goblin_rogue_with_two_daggers_crossed__s00688__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/crimson_goblin_boss_with_crown_and_multiple_arms__s00697.png",
+   "till": "pixel_art/32px/characters/enemies/bosses/crimson_goblin_boss_with_crown_and_multiple_arms__s00697__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "27033ec5ea252edd17acff1b128f36aa825f02c0f25aecc0321b5ed85adc0148",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/bosses/crimson_goblin_boss_with_crown_and_multiple_arms__s00697__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/purple_bat_with_spread_wings_and_yellow_glowing__s00709.png",
+   "till": "pixel_art/32px/characters/enemies/mobs/bats/purple_bat_with_spread_wings_and_yellow_glowing__s00709__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "b611c3915c55efda997fdfaede1aec7f5841c34699de685fd32b5faa0e18bd3d",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/mobs/bats/purple_bat_with_spread_wings_and_yellow_glowing__s00709__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/scarlet_goblin_rogue_with_dagger_and_sneaky_stan__s00725.png",
+   "till": "pixel_art/32px/characters/enemies/mobs/goblins_orcs/scarlet_goblin_rogue_with_dagger_and_sneaky_stan__s00725__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "6755f28d8d99d30bac623328d7c52e64f9f93042664eeb00139d2cab72145dea",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/mobs/goblins_orcs/scarlet_goblin_rogue_with_dagger_and_sneaky_stan__s00725__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/volcanic_fire_demon_boss_with_lava_and_flames_er__s00740.png",
+   "till": "pixel_art/32px/characters/enemies/bosses/volcanic_fire_demon_boss_with_lava_and_flames_er__s00740__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "7fd213a418fa6adc455653e1e7f401049b0894ba05da788625881a15215ded3a",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/bosses/volcanic_fire_demon_boss_with_lava_and_flames_er__s00740__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/red_skinned_goblin_with_pointy_ears_clutching_a__s00747.png",
+   "till": "pixel_art/32px/characters/enemies/mobs/goblins_orcs/red_skinned_goblin_with_pointy_ears_clutching_a__s00747__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "64962299d6f8c514d06f9d5e0fe440b638ade8ad051e1d1a559afe298b3423a8",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/mobs/goblins_orcs/red_skinned_goblin_with_pointy_ears_clutching_a__s00747__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/golden_flowering_shrub_with_bright_yellow_petals__s00760.png",
+   "till": "pixel_art/32px/environment/props/nature/flowers/golden_flowering_shrub_with_bright_yellow_petals__s00760__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "5952a5d7496dfecde7dd1fefd4e1bf577b186344d27e2f59b66cfa1c87fc99b4",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/flowers/golden_flowering_shrub_with_bright_yellow_petals__s00760__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/large_gray_boulders_stacked_jagged_sharp_edged_r__s00765.png",
+   "till": "pixel_art/32px/environment/props/nature/rocks/large_gray_boulders_stacked_jagged_sharp_edged_r__s00765__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "b00db794732a686b4ae3595256426b80e1a4921b14328ff67ec78187c6e36218",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/rocks/large_gray_boulders_stacked_jagged_sharp_edged_r__s00765__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/weathered_gray_cliffside_rock_with_cracks_and_er__s00769.png",
+   "till": "pixel_art/32px/environment/props/nature/rocks/weathered_gray_cliffside_rock_with_cracks_and_er__s00769__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "d91d7707898cdcfc983f426332a9cfb4bd4e672f82449ef6c8716741bd5bc947",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/rocks/weathered_gray_cliffside_rock_with_cracks_and_er__s00769__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/golden_glowing_luminescent_mushroom_magical_fore__s00773.png",
+   "till": "pixel_art/32px/environment/props/nature/mushrooms/golden_glowing_luminescent_mushroom_magical_fore__s00773__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "43883f9e3b5b8ac7d7362cb8b13469d3c42386326dee59050f1564b7d240bf2c",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/mushrooms/golden_glowing_luminescent_mushroom_magical_fore__s00773__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/campfire_surrounded_by_dark_logs_with_golden_dan__s00786.png",
+   "till": "pixel_art/32px/environment/props/nature/campfires/campfire_surrounded_by_dark_logs_with_golden_dan__s00786__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "bfdf2bff1195fe49c623ab5f2efb0ded44bfecd974fb6422263ec2926a1b6590",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/campfires/campfire_surrounded_by_dark_logs_with_golden_dan__s00786__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/jagged_gray_boulder_with_rocky_texture_and_deep__s00805.png",
+   "till": "pixel_art/32px/environment/props/nature/rocks/jagged_gray_boulder_with_rocky_texture_and_deep__s00805__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "e55f66da0f543bcc45f831e9d8e0f4e470940224c77ea124439d16e0d41813ad",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/rocks/jagged_gray_boulder_with_rocky_texture_and_deep__s00805__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/round_smooth_stone_with_light_gray_surface_and_s__s00806.png",
+   "till": "pixel_art/32px/environment/props/nature/rocks/round_smooth_stone_with_light_gray_surface_and_s__s00806__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "1e9271d612b9260547119213283a6d9e0f2a6adaff6ba3a983a5b1e2acc3071c",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/rocks/round_smooth_stone_with_light_gray_surface_and_s__s00806__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/tall_purple_mushroom_with_darker_cap_and_pale_st__s00811.png",
+   "till": "pixel_art/32px/environment/props/nature/mushrooms/tall_purple_mushroom_with_darker_cap_and_pale_st__s00811__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "044d1058859ee4c75c3d1725a34bb71f28d5bcfa0a8d70030f9cad57b99d1609",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/mushrooms/tall_purple_mushroom_with_darker_cap_and_pale_st__s00811__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/golden_mushroom_with_glowing_cap_and_thin_orange__s00812.png",
+   "till": "pixel_art/32px/environment/props/nature/mushrooms/golden_mushroom_with_glowing_cap_and_thin_orange__s00812__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "e1a2cfcffa5fed1d18a01510e3b9970957b622cc99abc20a465a0acc78117b9b",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/mushrooms/golden_mushroom_with_glowing_cap_and_thin_orange__s00812__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/dense_green_forest_bush_with_glossy_dark_leaves__s00838.png",
+   "till": "pixel_art/32px/environment/props/nature/bushes/dense_green_forest_bush_with_glossy_dark_leaves__s00838__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "cefc17fd74642038c10a23a1bac9f25d962e5c290648963f0a49befcc3180af5",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/bushes/dense_green_forest_bush_with_glossy_dark_leaves__s00838__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/large_grey_boulder_rock_with_craggy_surface_and__s00845.png",
+   "till": "pixel_art/32px/environment/props/nature/rocks/large_grey_boulder_rock_with_craggy_surface_and__s00845__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "302bf155e83964fbdc514276bac9cbb61a594776e2334a5b79b4bc8110d59302",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/rocks/large_grey_boulder_rock_with_craggy_surface_and__s00845__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/dark_basalt_rock_with_jagged_black_edges_and_rou__s00846.png",
+   "till": "pixel_art/32px/environment/props/nature/rocks/dark_basalt_rock_with_jagged_black_edges_and_rou__s00846__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "4ee04c3ce71b4135858156c5511cc451204b6c63593bde4136093a354a35fa2c",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/rocks/dark_basalt_rock_with_jagged_black_edges_and_rou__s00846__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/bakgrund/tall_red_toadstool_mushroom_with_white_spotted_c__s00851.png",
+   "till": "pixel_art/32px/environment/props/nature/mushrooms/tall_red_toadstool_mushroom_with_white_spotted_c__s00851__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "0a84c9f00574ee9b4105f68672abc17c74704b7c02b836801cd62222b0be3aba",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/mushrooms/tall_red_toadstool_mushroom_with_white_spotted_c__s00851__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/golden_glowing_mushroom_with_luminescent_orange__s00853.png",
+   "till": "pixel_art/32px/environment/props/nature/mushrooms/golden_glowing_mushroom_with_luminescent_orange__s00853__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "84edc71eed295f62d9b84cbe97ba4e7f9c5fe2f582a608d326e534c7a9256e3f",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/mushrooms/golden_glowing_mushroom_with_luminescent_orange__s00853__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/golden_sunflower_with_large_yellow_petals_and_br__s00859.png",
+   "till": "pixel_art/32px/environment/props/nature/flowers/golden_sunflower_with_large_yellow_petals_and_br__s00859__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "50b35f45bafb6cb7ce513f0ef79a534036f740094c8d10774e1aef1833829cc4",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/flowers/golden_sunflower_with_large_yellow_petals_and_br__s00859__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/active_campfire_with_orange_red_flames_and_glowi__s00863.png",
+   "till": "pixel_art/32px/environment/props/nature/campfires/active_campfire_with_orange_red_flames_and_glowi__s00863__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "aa544632a39996d25305e76c828c78f7e513c41aeaaf0de4ef5948ed26d66f78",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/campfires/active_campfire_with_orange_red_flames_and_glowi__s00863__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/jagged_gray_boulder_rock_formation_with_dark_sha__s00871.png",
+   "till": "pixel_art/32px/environment/props/nature/rocks/jagged_gray_boulder_rock_formation_with_dark_sha__s00871__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "e0776aa129d1912c7ab2b3afb0d16a19fa3b8d67c992569480e3563cbe6b6f59",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/rocks/jagged_gray_boulder_rock_formation_with_dark_sha__s00871__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/vibrant_purple_flower_with_yellow_center_and_gre__s00873.png",
+   "till": "pixel_art/32px/environment/props/nature/flowers/vibrant_purple_flower_with_yellow_center_and_gre__s00873__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "5ed2da27b00537cc750f11ffaeb72241c47b9d0e5769582a8e03f78e6de6a49d",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/flowers/vibrant_purple_flower_with_yellow_center_and_gre__s00873__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/crackling_campfire_with_orange_flames_and_smokin__s00874.png",
+   "till": "pixel_art/32px/environment/props/nature/campfires/crackling_campfire_with_orange_flames_and_smokin__s00874__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "b202ad683df2196c54732632a934fa1a931bdef9914418c991b48507e7d07fc9",
+   "skal": "samma bytes som den godkända pixel_art/32px/environment/props/nature/campfires/crackling_campfire_with_orange_flames_and_smokin__s00874__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/aluminum_soda_can_silver_metallic_finish__s00880.png",
+   "till": "pixel_art/32px/items/resources/junk_cans_scrap/aluminum_soda_can_silver_metallic_finish__s00880__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "616a8abe228316277f49e1dd64707ed543cf432a8022037991d6267642b2daea",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_cans_scrap/aluminum_soda_can_silver_metallic_finish__s00880__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/double_a_battery_yellow_and_black_stripes__s00882.png",
+   "till": "pixel_art/32px/items/resources/junk_electronics/double_a_battery_yellow_and_black_stripes__s00882__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "9a6b0bcb861554344bd8318ade62491ffe52d1a6e0337e1d6d6b544d6985680b",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_electronics/double_a_battery_yellow_and_black_stripes__s00882__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/crushed_aluminum_can_with_dent_marks__s00885.png",
+   "till": "pixel_art/32px/items/resources/junk_cans_scrap/crushed_aluminum_can_with_dent_marks__s00885__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "6b994301fa1ad2b4335bc8cc2e18e6b6f2f79f1ff1da38fdf6089c8b22175b93",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_cans_scrap/crushed_aluminum_can_with_dent_marks__s00885__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/sapphire_blue_gemstone_with_internal_sparkles__s00888.png",
+   "till": "pixel_art/32px/items/resources/gems_crystals/sapphire_blue_gemstone_with_internal_sparkles__s00888__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "cb1eacc96ffaafb0bd3da7adbcdfdda02cf80de814c091d282a19c8d44cfd225",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/gems_crystals/sapphire_blue_gemstone_with_internal_sparkles__s00888__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/triple_a_battery_alkaline_orange_label__s00902.png",
+   "till": "pixel_art/32px/items/resources/junk_electronics/triple_a_battery_alkaline_orange_label__s00902__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "084cee475a5809dfdf75260d941d18f4b0f936b0c6f21b79a6a23649358be510",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_electronics/triple_a_battery_alkaline_orange_label__s00902__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/platinum_coin_metallic_gray_luxury_shine__s00911.png",
+   "till": "pixel_art/32px/items/resources/currency/platinum_coin_metallic_gray_luxury_shine__s00911__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "e1c39cbb3178421df0388b3f9dce125ce511da0cf024a86f16cb8de82fcb3aaf",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/currency/platinum_coin_metallic_gray_luxury_shine__s00911__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/emerald_gemstone_with_deep_green_facets_and_brig__s00918.png",
+   "till": "pixel_art/32px/items/resources/gems_crystals/emerald_gemstone_with_deep_green_facets_and_brig__s00918__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "318567193f6bd5891c119f82c5a9c897764b0353a94098cd3bab16dc868d48b8",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/gems_crystals/emerald_gemstone_with_deep_green_facets_and_brig__s00918__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/ruby_gemstone_with_deep_red_color_and_brilliant__s00922.png",
+   "till": "pixel_art/32px/items/resources/gems_crystals/ruby_gemstone_with_deep_red_color_and_brilliant__s00922__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "78f2728d3c61da44a44c55e5b99d5894ea1457c80f876d0bb6a35448e2640eb9",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/gems_crystals/ruby_gemstone_with_deep_red_color_and_brilliant__s00922__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/purple_amethyst_crystal_with_pointed_crown_and_t__s00930.png",
+   "till": "pixel_art/32px/items/resources/gems_crystals/purple_amethyst_crystal_with_pointed_crown_and_t__s00930__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "7ac2530f14b1e5b5f5b96984b5b26655975a34988b875ec9095282a5d523738e",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/gems_crystals/purple_amethyst_crystal_with_pointed_crown_and_t__s00930__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/old_flip_phone_with_antenna_and_cracked_silver_s__s00931.png",
+   "till": "pixel_art/32px/items/resources/junk_electronics/old_flip_phone_with_antenna_and_cracked_silver_s__s00931__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "b1986b63232c39909deb237e8268315a7a9edc83f97ab081c3c317265cf0e1b1",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_electronics/old_flip_phone_with_antenna_and_cracked_silver_s__s00931__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/monster/citrine_gemstone_with_warm_yellow_glow_and_trian__s00936.png",
+   "till": "pixel_art/32px/items/resources/gems_crystals/citrine_gemstone_with_warm_yellow_glow_and_trian__s00936__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "fbde9d7182e6606e32283be4f87e3caea517b9e2613cc3aa1156d5f81f69c270",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/gems_crystals/citrine_gemstone_with_warm_yellow_glow_and_trian__s00936__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/vintage_silver_key_with_complex_bow_and_elongate__s00940.png",
+   "till": "pixel_art/32px/items/resources/keys/vintage_silver_key_with_complex_bow_and_elongate__s00940__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "739004d293cd7763ab824d78d7eff7c5280b3e341bd8e513213c2964891217f7",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/keys/vintage_silver_key_with_complex_bow_and_elongate__s00940__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/silver_dime_with_detailed_portrait_and_ridged_mi__s00950.png",
+   "till": "pixel_art/32px/items/resources/currency/silver_dime_with_detailed_portrait_and_ridged_mi__s00950__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "e53e405d2a582d0a25c55691c232967bf7074543608a034a5fca3bde3492dac8",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/currency/silver_dime_with_detailed_portrait_and_ridged_mi__s00950__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/bakgrund/golden_battery__s00958.png",
+   "till": "pixel_art/32px/items/resources/junk_electronics/golden_battery__s00958__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "2dae9667ccbc555d482d014cd395cf5b5164e98cc2ab5ad084cb1f83c81e68b2",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_electronics/golden_battery__s00958__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/silver_coin_treasure_piece__s00962.png",
+   "till": "pixel_art/32px/items/resources/currency/silver_coin_treasure_piece__s00962__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "df3fbe036b4afc01df7edfc6162076730b4f2abac2e5842438864d180d668486",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/currency/silver_coin_treasure_piece__s00962__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/emerald_precious_gem__s00968.png",
+   "till": "pixel_art/32px/items/resources/gems_crystals/emerald_precious_gem__s00968__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "b1b043c43623b8e8be3d6d232e8475c047bc3a72a63ef42dd80e906001ff1619",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/gems_crystals/emerald_precious_gem__s00968__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/cylindrical_lithium_battery__s00972.png",
+   "till": "pixel_art/32px/items/resources/junk_electronics/cylindrical_lithium_battery__s00972__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "efb6415261a0c632ebb9f18dd986581eeed0c5f5d919c6df97751a2a20f4f858",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_electronics/cylindrical_lithium_battery__s00972__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/vintage_corroded_brass_key__s00973.png",
+   "till": "pixel_art/32px/items/resources/keys/vintage_corroded_brass_key__s00973__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "d1b30ebeea3d1e11bc402396fe892e4da0cf628ce74e6c01432fb3f286e467b6",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/keys/vintage_corroded_brass_key__s00973__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/crushed_computer_hard_drive__s00975.png",
+   "till": "pixel_art/32px/items/resources/junk_electronics/crushed_computer_hard_drive__s00975__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "028617e800061c4d490f30d5639b13b7e381d75bce4b7d37dd109441bc7399b6",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_electronics/crushed_computer_hard_drive__s00975__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/trasig/silver_dollar_coin__s00980.png",
+   "till": "pixel_art/32px/items/resources/currency/silver_dollar_coin__s00980__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "8e2e015fc54f2bb7316bb8a7ce3b68147ce7e0090d63ee81fd1a85086c083d1b",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/currency/silver_dollar_coin__s00980__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/corroded_steel_can_lid__s00983.png",
+   "till": "pixel_art/32px/items/resources/junk_cans_scrap/corroded_steel_can_lid__s00983__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "ca22133bdd08cb4305882f00b58e4d427389e903735691c62c63108991a40791",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_cans_scrap/corroded_steel_can_lid__s00983__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/svag/antique_door_key__s00985.png",
+   "till": "pixel_art/32px/items/resources/keys/antique_door_key__s00985__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "ba909f4bdd175440983695cb1f813dbc3f52a02fd9c37104ac57511fec3b9de4",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/keys/antique_door_key__s00985__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/broken_electronic_diode_component__s00993.png",
+   "till": "pixel_art/32px/items/resources/junk_electronics/broken_electronic_diode_component__s00993__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "a661f45e7a78041917f0ad18583ae0ba882828a9de8b964fd8378bf3c6c18ad8",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_electronics/broken_electronic_diode_component__s00993__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/nine_volt_battery__s00994.png",
+   "till": "pixel_art/32px/items/resources/junk_electronics/nine_volt_battery__s00994__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "d4fd6932382bb76a7e54b37663931e38abf8417adec041deec5363a17740946c",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_electronics/nine_volt_battery__s00994__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/flera/glowing_emerald_gemstone_with_faceted_facets__s00998.png",
+   "till": "pixel_art/32px/items/resources/gems_crystals/glowing_emerald_gemstone_with_faceted_facets__s00998__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "64544e92bf373fa33fb91bc3071d75b8133b876d2ec0044ea7a15a148f44bb53",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/gems_crystals/glowing_emerald_gemstone_with_faceted_facets__s00998__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/silver_dagger_with_black_leather_grip_and_ornate__s00002.png",
+   "till": "pixel_art/32px/items/weapons/daggers/silver_dagger_with_black_leather_grip_and_ornate__s00002__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "d4b1f22d643d6ddeb470691419e6630776749f544923e16d39f0c9d9e1537882",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/daggers/silver_dagger_with_black_leather_grip_and_ornate__s00002__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00002.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/weapons/daggers",
+   "prompt": "silver dagger with black leather grip and ornate crossguard",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00002.png",
+   "sha256": "f11e24024f19fb6a0a42f0728f7516a3434685ebb245f86d8dff3f4e786043dd",
+   "bytes": 332,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/weapons/daggers/silver_dagger_with_black_leather_grip_and_ornate__s00002.png",
+   "flyttad_fran": "pixel_art/32px/items/weapons/daggers/silver_dagger_with_black_leather_grip_and_ornate__s00002.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/weapons/daggers/silver_dagger_with_black_leather_grip_and_ornate__s00002__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/brutal_iron_battle_axe_with_notched_edge_and_scr__s00030.png",
+   "till": "pixel_art/32px/items/weapons/axes/brutal_iron_battle_axe_with_notched_edge_and_scr__s00030__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "eeccf1a575f3a0c98be70e075ba2c4ffdc8f684f5efb83918e9df1a8ea91d5c4",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/axes/brutal_iron_battle_axe_with_notched_edge_and_scr__s00030__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00030.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/weapons/axes",
+   "prompt": "brutal iron battle axe with notched edge and scratches",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00030.png",
+   "sha256": "2415ea8268117db9a2255c9952d36aed5f661aeb696a570895a99925de5584fa",
+   "bytes": 560,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/weapons/axes/brutal_iron_battle_axe_with_notched_edge_and_scr__s00030.png",
+   "flyttad_fran": "pixel_art/32px/items/weapons/axes/brutal_iron_battle_axe_with_notched_edge_and_scr__s00030.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/weapons/axes/brutal_iron_battle_axe_with_notched_edge_and_scr__s00030__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/polished_steel_hand_axe_with_shiny_mirror_like_f__s00037.png",
+   "till": "pixel_art/32px/items/weapons/axes/polished_steel_hand_axe_with_shiny_mirror_like_f__s00037__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "0d9453d0187117b57f71c00a04deb6759e69c4c4f0338e26351a5853d9cba218",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/axes/polished_steel_hand_axe_with_shiny_mirror_like_f__s00037__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00037.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/weapons/axes",
+   "prompt": "polished steel hand axe with shiny mirror-like finish",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00037.png",
+   "sha256": "c4467b0f1b25f94b617a459cdc8a1e1007e56da8a20f65fd7cd45ec8f6c0a354",
+   "bytes": 560,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/weapons/axes/polished_steel_hand_axe_with_shiny_mirror_like_f__s00037.png",
+   "flyttad_fran": "pixel_art/32px/items/weapons/axes/polished_steel_hand_axe_with_shiny_mirror_like_f__s00037.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/weapons/axes/polished_steel_hand_axe_with_shiny_mirror_like_f__s00037__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/moonblade_sword_shimmering_silver_with_ethereal__s00068.png",
+   "till": "pixel_art/32px/items/weapons/swords/moonblade_sword_shimmering_silver_with_ethereal__s00068__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "b1ec2dc210a4599c1d2c5034a3bd89b9bd3674b03d97fea3ea6c6c752fdc7f51",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/swords/moonblade_sword_shimmering_silver_with_ethereal__s00068__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00068.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/weapons/swords",
+   "prompt": "a moonblade sword shimmering silver with ethereal glow",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00068.png",
+   "sha256": "8543d44ec61104831790d7821a64f25d5f27b313c834c6da6f7a2b72ceb848b1",
+   "bytes": 260,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/weapons/swords/moonblade_sword_shimmering_silver_with_ethereal__s00068.png",
+   "flyttad_fran": "pixel_art/32px/items/weapons/swords/moonblade_sword_shimmering_silver_with_ethereal__s00068.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/weapons/swords/moonblade_sword_shimmering_silver_with_ethereal__s00068__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/sledgehammer_with_stone_grey_head_and_weathered__s00103.png",
+   "till": "pixel_art/32px/items/weapons/hammers_maces/sledgehammer_with_stone_grey_head_and_weathered__s00103__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "adb4c987a994b41a869bc1d47d469802ca8c368f57dfcd3bea22005e2f069ea1",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/weapons/hammers_maces/sledgehammer_with_stone_grey_head_and_weathered__s00103__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00103.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/weapons/hammers_maces",
+   "prompt": "a sledgehammer with stone grey head and weathered oaken handle",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00103.png",
+   "sha256": "02b1ce943383361c605f72985eeb39d35cc2ac1b1972de6e6cdbd78b7c0b64b2",
+   "bytes": 449,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/weapons/hammers_maces/sledgehammer_with_stone_grey_head_and_weathered__s00103.png",
+   "flyttad_fran": "pixel_art/32px/items/weapons/hammers_maces/sledgehammer_with_stone_grey_head_and_weathered__s00103.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/weapons/hammers_maces/sledgehammer_with_stone_grey_head_and_weathered__s00103__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/silver_winged_helmet_with_angel_feathers__s00275.png",
+   "till": "pixel_art/32px/items/armor/helmets/silver_winged_helmet_with_angel_feathers__s00275__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "e6f29a3dd33ee6acc787646a733d809de8e654aa85be38ce69f44e2894f05f22",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/helmets/silver_winged_helmet_with_angel_feathers__s00275__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00275.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/armor/helmets",
+   "prompt": "silver winged helmet with angel feathers",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00275.png",
+   "sha256": "325e2759854cacdfa5a130f4d9edd61e1b4e4d89a18030ee70c2f05cb84464ec",
+   "bytes": 1030,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/armor/helmets/silver_winged_helmet_with_angel_feathers__s00275.png",
+   "flyttad_fran": "pixel_art/32px/items/armor/helmets/silver_winged_helmet_with_angel_feathers__s00275.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/armor/helmets/silver_winged_helmet_with_angel_feathers__s00275__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/iron_crown_helmet_with_three_golden_spikes__s00285.png",
+   "till": "pixel_art/32px/items/armor/helmets/iron_crown_helmet_with_three_golden_spikes__s00285__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "a4ecc8aa80f202ff492e532ea49a6d7326b6ee2e505f3c8c19533a644f5ca47b",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/helmets/iron_crown_helmet_with_three_golden_spikes__s00285__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00285.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/armor/helmets",
+   "prompt": "iron crown helmet with three golden spikes",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00285.png",
+   "sha256": "4970f2c77c05c3ca635e78092cea76217182f936249fe3a5c20d125d847c9b28",
+   "bytes": 1058,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/armor/helmets/iron_crown_helmet_with_three_golden_spikes__s00285.png",
+   "flyttad_fran": "pixel_art/32px/items/armor/helmets/iron_crown_helmet_with_three_golden_spikes__s00285.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/armor/helmets/iron_crown_helmet_with_three_golden_spikes__s00285__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/paladin_white_helmet_with_gold_cross__s00311.png",
+   "till": "pixel_art/32px/items/armor/helmets/paladin_white_helmet_with_gold_cross__s00311__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "e679c66e015119ddcc5aa5a0c6cbec85600876ced39d806d810bd77f286b4ccb",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/helmets/paladin_white_helmet_with_gold_cross__s00311__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00311.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/armor/helmets",
+   "prompt": "paladin white helmet with gold cross",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00311.png",
+   "sha256": "408818aa0424710440356e03d0b95ec96f72936145bb5935b669e58b2ea57081",
+   "bytes": 950,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/armor/helmets/paladin_white_helmet_with_gold_cross__s00311.png",
+   "flyttad_fran": "pixel_art/32px/items/armor/helmets/paladin_white_helmet_with_gold_cross__s00311.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/armor/helmets/paladin_white_helmet_with_gold_cross__s00311__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/crusader_steel_helmet_with_red_crest_feather__s00321.png",
+   "till": "pixel_art/32px/items/armor/helmets/crusader_steel_helmet_with_red_crest_feather__s00321__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "1f86c21432e623e85313ea31007873b66bcc0933f9dd76c513fcd313760cd485",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/helmets/crusader_steel_helmet_with_red_crest_feather__s00321__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00321.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/armor/helmets",
+   "prompt": "crusader steel helmet with red crest feather",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00321.png",
+   "sha256": "9db38cb624d6375a789e0719dbf490e2d0e1006f183959c7d556e3b7f207478c",
+   "bytes": 760,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/armor/helmets/crusader_steel_helmet_with_red_crest_feather__s00321.png",
+   "flyttad_fran": "pixel_art/32px/items/armor/helmets/crusader_steel_helmet_with_red_crest_feather__s00321.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/armor/helmets/crusader_steel_helmet_with_red_crest_feather__s00321__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/chrome_warrior_helmet_with_angular_faceted_desig__s00346.png",
+   "till": "pixel_art/32px/items/armor/helmets/chrome_warrior_helmet_with_angular_faceted_desig__s00346__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "cf4e7ed580a0947b6facd369ea53829291b10d7b2c7e360105de04e7a091748d",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/helmets/chrome_warrior_helmet_with_angular_faceted_desig__s00346__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00346.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/armor/helmets",
+   "prompt": "chrome warrior helmet with angular faceted design",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00346.png",
+   "sha256": "a8185a382b4a8dce2ad072b04da92ddea1cf5df4861e34d82d8c4307f3077241",
+   "bytes": 964,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/armor/helmets/chrome_warrior_helmet_with_angular_faceted_desig__s00346.png",
+   "flyttad_fran": "pixel_art/32px/items/armor/helmets/chrome_warrior_helmet_with_angular_faceted_desig__s00346.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/armor/helmets/chrome_warrior_helmet_with_angular_faceted_desig__s00346__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/silver_paladin_helmet_with_religious_cross__s00361.png",
+   "till": "pixel_art/32px/items/armor/helmets/silver_paladin_helmet_with_religious_cross__s00361__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "8546973f2f05049e342359d40b17859efd1547421fd997dceba993b1b1c6e33b",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/helmets/silver_paladin_helmet_with_religious_cross__s00361__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00361.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/armor/helmets",
+   "prompt": "silver paladin helmet with religious cross",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00361.png",
+   "sha256": "05026ff2a1ba180d1a53e04a9e04fd977f59d70c8c86332bf653e05a2b0a52d0",
+   "bytes": 972,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/armor/helmets/silver_paladin_helmet_with_religious_cross__s00361.png",
+   "flyttad_fran": "pixel_art/32px/items/armor/helmets/silver_paladin_helmet_with_religious_cross__s00361.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/armor/helmets/silver_paladin_helmet_with_religious_cross__s00361__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/silver_plate_armor_chest_piece_with_red_details__s00331.png",
+   "till": "pixel_art/32px/items/armor/body/silver_plate_armor_chest_piece_with_red_details__s00331__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "3c6b52349ab5561ea3fd358819179d27aae549301a07a008892f5a84a3160df1",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/armor/body/silver_plate_armor_chest_piece_with_red_details__s00331__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00331.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/armor/body",
+   "prompt": "silver plate armor chest piece with red details",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00331.png",
+   "sha256": "d0d00be122817964ba2def53c24f9fc6e7145df7a4944e15556ef38144edac71",
+   "bytes": 868,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/armor/body/silver_plate_armor_chest_piece_with_red_details__s00331.png",
+   "flyttad_fran": "pixel_art/32px/items/armor/body/silver_plate_armor_chest_piece_with_red_details__s00331.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/armor/body/silver_plate_armor_chest_piece_with_red_details__s00331__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/skeletal_warrior_with_white_bones__s00627.png",
+   "till": "pixel_art/32px/characters/enemies/mobs/skeletons/skeletal_warrior_with_white_bones__s00627__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "ba58e74fc4da5e54e54137b8e6d273023e4405009c6af279eb5881f9e6e96701",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/mobs/skeletons/skeletal_warrior_with_white_bones__s00627__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00627.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "characters/enemies/mobs/skeletons",
+   "prompt": "a skeletal warrior with white bones, dark eye sockets, and rusted iron sword",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00627.png",
+   "sha256": "e102681ca48e187afda12f3d385b571a977eab271235f6a47908a0db8504ef2f",
+   "bytes": 644,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/characters/enemies/mobs/skeletons/skeletal_warrior_with_white_bones__s00627.png",
+   "flyttad_fran": "pixel_art/32px/characters/enemies/mobs/skeletons/skeletal_warrior_with_white_bones__s00627.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/characters/enemies/mobs/skeletons/skeletal_warrior_with_white_bones__s00627__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/bone_white_skeleton_knight_with_shield_and_lance__s00701.png",
+   "till": "pixel_art/32px/characters/enemies/mobs/skeletons/bone_white_skeleton_knight_with_shield_and_lance__s00701__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "19a333711db2b359fa13471290b5309c132894d7fafd8b278feb6baf73fd00a4",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/mobs/skeletons/bone_white_skeleton_knight_with_shield_and_lance__s00701__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00701.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "characters/enemies/mobs/skeletons",
+   "prompt": "a bone white skeleton knight with shield and lance",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00701.png",
+   "sha256": "44118a0bd578a6cad8bfa3932027077f1e62f0688820b7f4e338c53968dc0e98",
+   "bytes": 993,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/characters/enemies/mobs/skeletons/bone_white_skeleton_knight_with_shield_and_lance__s00701.png",
+   "flyttad_fran": "pixel_art/32px/characters/enemies/mobs/skeletons/bone_white_skeleton_knight_with_shield_and_lance__s00701.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/characters/enemies/mobs/skeletons/bone_white_skeleton_knight_with_shield_and_lance__s00701__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/grim_white_skeleton_archer_with_bow_and_quiver_o__s00718.png",
+   "till": "pixel_art/32px/characters/enemies/mobs/skeletons/grim_white_skeleton_archer_with_bow_and_quiver_o__s00718__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "14e57df5578db807558059028909e455ba6eaa2e5c2de0baca724b8fa290e49e",
+   "skal": "samma bytes som den godkända pixel_art/32px/characters/enemies/mobs/skeletons/grim_white_skeleton_archer_with_bow_and_quiver_o__s00718__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00718.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "characters/enemies/mobs/skeletons",
+   "prompt": "a grim white skeleton archer with bow and quiver of arrows",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00718.png",
+   "sha256": "41757d9134c36394c003e29c01a4c45d054ef2319c65f50794974f168a54e34b",
+   "bytes": 966,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/characters/enemies/mobs/skeletons/grim_white_skeleton_archer_with_bow_and_quiver_o__s00718.png",
+   "flyttad_fran": "pixel_art/32px/characters/enemies/mobs/skeletons/grim_white_skeleton_archer_with_bow_and_quiver_o__s00718.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/characters/enemies/mobs/skeletons/grim_white_skeleton_archer_with_bow_and_quiver_o__s00718__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/torn_soda_can_silver_ripped_edges_detail__s00910.png",
+   "till": "pixel_art/32px/items/resources/junk_cans_scrap/torn_soda_can_silver_ripped_edges_detail__s00910__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "a567ac93aa6bce87092ccc680d68837ec01a0903cf76b0bf04c5bfd3cbded604",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_cans_scrap/torn_soda_can_silver_ripped_edges_detail__s00910__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00910.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/resources/junk_cans_scrap",
+   "prompt": "torn soda can silver ripped edges detail",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00910.png",
+   "sha256": "713143c5e4ce3fd894dc4995d23bff69bf484ebd72e9cf4a1cd9430c5a328e42",
+   "bytes": 951,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/resources/junk_cans_scrap/torn_soda_can_silver_ripped_edges_detail__s00910.png",
+   "flyttad_fran": "pixel_art/32px/items/resources/junk_cans_scrap/torn_soda_can_silver_ripped_edges_detail__s00910.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/resources/junk_cans_scrap/torn_soda_can_silver_ripped_edges_detail__s00910__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/aluminum_soda_can_pull_tab__s00967.png",
+   "till": "pixel_art/32px/items/resources/junk_cans_scrap/aluminum_soda_can_pull_tab__s00967__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "386fa514cc6cc4e30fed3861eca82a59c7b51be3b08c0fcd42f2d341490f4ea4",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_cans_scrap/aluminum_soda_can_pull_tab__s00967__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00967.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/resources/junk_cans_scrap",
+   "prompt": "aluminum soda can pull-tab, silver blue metallic with ring, solid plain white background, no shadows on floor, clean pixel edges, game icon",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00967.png",
+   "sha256": "73d9b6f34185b99e70a907874538b00392bb764256d7708ac835b77e144f84cf",
+   "bytes": 672,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/resources/junk_cans_scrap/aluminum_soda_can_pull_tab__s00967.png",
+   "flyttad_fran": "pixel_art/32px/items/resources/junk_cans_scrap/aluminum_soda_can_pull_tab__s00967.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/resources/junk_cans_scrap/aluminum_soda_can_pull_tab__s00967__v2.png (runda 2: bättre version); originalet sparat här"
+  },
+  {
+   "fran": "_review_needed/rework_v2/godkanda/vintage_tin_can__s00989.png",
+   "till": "pixel_art/32px/items/resources/junk_cans_scrap/vintage_tin_can__s00989__v2.png",
+   "status": "borttagen_dubblett",
+   "sha256": "7f5a2babbdfb0006b61f7d03335edc858eb6c01161c38f6805e544e6c719718e",
+   "skal": "samma bytes som den godkända pixel_art/32px/items/resources/junk_cans_scrap/vintage_tin_can__s00989__v2.png: räddad i runda 2, ska inte ligga kvar som omarbete"
+  },
+  {
+   "fran": "Pixelsprites/sprite-factory/final_sprites/1x/sprite_00989.png",
+   "stil": "pixel_art",
+   "storlek": "32x32",
+   "kategori": "items/resources/junk_cans_scrap",
+   "prompt": "vintage tin can, faded red-white striped label worn, solid plain white background, no shadows on floor, clean pixel edges, game icon",
+   "kalla_ra": "Pixelsprites/sprite-factory/raw_flux/sprite_00989.png",
+   "sha256": "dfcb0e001651990c82f988fe21efc2bd45bbbd6c53a1ad67e444b4dd926acd60",
+   "bytes": 705,
+   "till": "assets_sorted/_review_needed/ersatta/pixel_art_32px/items/resources/junk_cans_scrap/vintage_tin_can__s00989.png",
+   "flyttad_fran": "pixel_art/32px/items/resources/junk_cans_scrap/vintage_tin_can__s00989.png",
+   "status": "flyttad",
+   "beslut": "ersatt",
+   "skal": "ersatt av pixel_art/32px/items/resources/junk_cans_scrap/vintage_tin_can__s00989__v2.png (runda 2: bättre version); originalet sparat här"
+  }
+ ]
+}
