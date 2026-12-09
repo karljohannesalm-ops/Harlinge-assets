@@ -1,0 +1,101 @@
+[1] airport_empire res:resenarer 47.3s x1 
+[2] airport_empire res:intakter 46.5s x1 
+[3] airport_empire res:gems 45.6s x1 
+[4] airport_empire res:termpoang 46.0s x1 
+[5] airport_empire res:hubstatus 45.5s x1 
+[6] airport_empire res:seals 45.7s x1 
+[7] airport_empire gen:shuttle 45.6s x1 
+[8] airport_empire gen:kiosk 45.5s x1 
+[9] airport_empire gen:disk 45.5s x1 
+[10] airport_empire gen:saekerhet 46.0s x1 
+[11] airport_empire gen:grind 45.9s x1 
+[12] airport_empire gen:kafe 45.6s x1 
+[13] airport_empire gen:taxfree 90.5s x2 
+[14] airport_empire gen:bokhandel 45.5s x1 
+[15] airport_empire gen:parkering 45.6s x1 
+[16] airport_empire gen:regional 45.8s x1 
+[17] airport_empire gen:narrow 45.5s x1 
+[18] airport_empire gen:wide 45.6s x1 
+[19] airport_empire gen:intercont 45.6s x1 
+[20] airport_empire gen:lounge 45.6s x1 
+[21] airport_empire gen:hubnat 45.6s x1 
+[22] airport_empire gen:alliansrutt 45.6s x1 
+[23] airport_empire uppg:kiosk_screens 45.6s x1 
+[24] airport_empire uppg:desk_signs 45.5s x1 
+[25] airport_empire uppg:queue_marshals 45.6s x1 
+[26] airport_empire uppg:security_scanners 45.6s x1 
+[27] airport_empire uppg:boarding_zones 45.5s x1 
+[28] airport_empire uppg:ticket_scanner 45.5s x1 
+[29] airport_empire uppg:cafe_menu 45.6s x1 
+[30] airport_empire uppg:shop_lighting 45.5s x1 
+[31] airport_empire uppg:newsstand_racks 45.9s x1 
+[32] airport_empire uppg:pay_on_exit 45.8s x1 
+[33] airport_empire uppg:regional_slots 45.9s x1 
+[34] airport_empire uppg:narrow_efficiency 51.2s x1 
+[35] airport_empire uppg:premium_cabins 56.5s x1 
+[36] airport_empire uppg:longhaul_crews 50.0s x1 
+[37] airport_empire uppg:flow_training 47.8s x1 
+[38] airport_empire uppg:route_scheduling 45.6s x1 
+[39] airport_empire uppg:shuttle_frequency 46.4s x1 
+[40] airport_empire uppg:ticket_upsell 45.9s x1 
+[41] airport_empire uppg:fuel_contracts 45.8s x1 
+[42] airport_empire uppg:staff_training 46.5s x1 
+[43] airport_empire uppg:terminal_ops 48.3s x1 
+[44] airport_empire uppg:gate_expansion 46.8s x1 
+[45] airport_empire uppg:retail_network 47.6s x1 
+[46] airport_empire uppg:route_network 47.7s x1 
+[47] airport_empire uppg:offline_lounge 52.7s x1 
+[48] airport_empire uppg:flow_network 145.5s x3 fyller(0.44)
+[49] airport_empire uppg:fuel_hedging 51.8s x1 
+[50] airport_empire uppg:revenue_yield 50.3s x1 
+[51] airport_empire uppg:hub_lounges 49.7s x1 
+[52] airport_empire uppg:hub_network_capacity 48.6s x1 
+[53] airport_empire uppg:hub_efficiency 49.6s x1 
+[54] airport_empire uppg:long_haul_hubs 50.6s x1 
+[55] airport_empire uppg:passenger_stock 49.0s x1 
+[56] airport_empire uppg:hub_tax 54.7s x1 
+[57] airport_empire uppg:hub_offline_plan 56.0s x1 
+[58] airport_empire uppg:hub_shuttle_fleet 50.0s x1 
+[59] airport_empire uppg:alliance_pass 49.2s x1 
+[60] airport_empire uppg:alliance_routes 49.6s x1 
+[61] airport_empire uppg:alliance_offline 45.4s x1 
+[62] airport_empire uppg:alliance_revenue 45.7s x1 
+[63] airport_empire uppg:alliance_flow 45.5s x1 
+[64] airport_empire uppg:priority_lanes 49.1s x1 
+[65] airport_empire uppg:priority_checkin 47.9s x1 
+[66] airport_empire uppg:premium_offline 45.4s x1 
+[67] airport_empire uppg:lounge_membership 45.5s x1 
+[68] airport_empire mil:first_shuttle 45.4s x1 
+[69] airport_empire mil:kiosk_open 45.8s x1 
+[70] airport_empire mil:counter_open 45.4s x1 
+[71] airport_empire mil:security_open 45.8s x1 
+[72] airport_empire mil:gate_open 45.5s x1 
+[73] airport_empire mil:cafe_open 45.8s x1 
+[74] airport_empire mil:duty_free_open 47.4s x1 
+[75] airport_empire mil:passengers_1k 46.9s x1 
+[76] airport_empire mil:revenue_1m 49.5s x1 
+[77] airport_empire mil:first_regional 48.7s x1 
+[78] airport_empire mil:first_narrow 45.2s x1 
+[79] airport_empire mil:first_wide 45.6s x1 
+[80] airport_empire mil:intercont_open 46.8s x1 
+[81] airport_empire mil:first_terminal 46.4s x1 
+[82] airport_empire mil:hub_open 45.6s x1 
+[83] airport_empire mil:logistics_built 45.5s x1 
+[84] airport_empire mil:staffed_up 135.5s x3 delar0(7) delar1(5)
+[85] airport_empire mil:lounge_open 46.1s x1 
+[86] airport_empire mil:hub_network 45.8s x1 
+[87] airport_empire mil:alliance_open 46.9s x1 
+[88] airport_empire lager:terminal 55.3s x1 
+[89] airport_empire lager:hub 49.7s x1 
+[90] airport_empire lager:alliance 48.3s x1 
+Traceback (most recent call last):
+  File "C:\Users\Johannes\ComfyUI\spelbilder\comfy_bilder.py", line 342, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Johannes\ComfyUI\spelbilder\comfy_bilder.py", line 281, in main
+    d = json.loads(f.read_text(encoding="utf-8"))
+                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "pathlib\_local.py", line 546, in read_text
+  File "pathlib\_abc.py", line 632, in read_text
+  File "pathlib\_local.py", line 537, in open
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Johannes\\Idle-Harlinge\\spel-generade\\alchemists_road.bildprompts.json'
