@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_dusty_church_book_sv.png",
+ "rutor": {
+  "mon_dusty_church_book_sv_idle": {
+   "storlek": [
+    72,
+    66
+   ],
+   "farger": 33
+  },
+  "mon_dusty_church_book_sv_attack_1": {
+   "storlek": [
+    46,
+    64
+   ],
+   "farger": 33
+  },
+  "mon_dusty_church_book_sv_attack_2": {
+   "storlek": [
+    56,
+    63
+   ],
+   "farger": 34
+  },
+  "mon_dusty_church_book_sv_attack_3": {
+   "storlek": [
+    61,
+    54
+   ],
+   "farger": 33
+  },
+  "mon_dusty_church_book_sv_attack_4": {
+   "storlek": [
+    55,
+    53
+   ],
+   "farger": 29
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.25
+}

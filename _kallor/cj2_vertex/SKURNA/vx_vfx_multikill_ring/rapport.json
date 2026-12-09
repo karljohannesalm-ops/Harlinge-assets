@@ -1,0 +1,35 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_multikill_ring.png",
+ "rutor": {
+  "vfx_multikill_ring_1": {
+   "storlek": [
+    14,
+    13
+   ],
+   "farger": 13
+  },
+  "vfx_multikill_ring_2": {
+   "storlek": [
+    21,
+    17
+   ],
+   "farger": 22
+  },
+  "vfx_multikill_ring_3": {
+   "storlek": [
+    32,
+    27
+   ],
+   "farger": 20
+  },
+  "vfx_multikill_ring_4": {
+   "storlek": [
+    30,
+    25
+   ],
+   "farger": 12
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.0
+}

@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_pet_mirror_fry_nv.png",
+ "rutor": {
+  "pet_mirror_fry_nv_idle": {
+   "storlek": [
+    15,
+    18
+   ],
+   "farger": 12
+  },
+  "pet_mirror_fry_nv_attack_1": {
+   "storlek": [
+    15,
+    19
+   ],
+   "farger": 14
+  },
+  "pet_mirror_fry_nv_attack_2": {
+   "storlek": [
+    22,
+    14
+   ],
+   "farger": 17
+  },
+  "pet_mirror_fry_nv_attack_3": {
+   "storlek": [
+    26,
+    11
+   ],
+   "farger": 17
+  },
+  "pet_mirror_fry_nv_attack_4": {
+   "storlek": [
+    15,
+    19
+   ],
+   "farger": 17
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.0
+}

@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_ab_overtime.png",
+ "rutor": {
+  "vfx_ab_overtime_1": {
+   "storlek": [
+    21,
+    20
+   ],
+   "farger": 12
+  },
+  "vfx_ab_overtime_2": {
+   "storlek": [
+    31,
+    30
+   ],
+   "farger": 13
+  },
+  "vfx_ab_overtime_3": {
+   "storlek": [
+    47,
+    43
+   ],
+   "farger": 14
+  },
+  "vfx_ab_overtime_4": {
+   "storlek": [
+    51,
+    52
+   ],
+   "farger": 14
+  },
+  "vfx_ab_overtime_5": {
+   "storlek": [
+    52,
+    55
+   ],
+   "farger": 12
+  },
+  "vfx_ab_overtime_6": {
+   "storlek": [
+    49,
+    52
+   ],
+   "farger": 15
+  }
+ },
+ "varningar": [
+  "modellen ritade 3 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 7.0
+}

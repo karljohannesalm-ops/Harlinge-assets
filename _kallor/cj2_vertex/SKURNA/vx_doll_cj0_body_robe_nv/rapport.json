@@ -1,0 +1,100 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_doll_cj0_body_robe_nv.png",
+ "rutor": {
+  "doll_cj0_body_robe_nv_idle": {
+   "storlek": [
+    40,
+    49
+   ],
+   "farger": 8
+  },
+  "doll_cj0_body_robe_nv_ga_1": {
+   "storlek": [
+    39,
+    48
+   ],
+   "farger": 9
+  },
+  "doll_cj0_body_robe_nv_ga_2": {
+   "storlek": [
+    38,
+    48
+   ],
+   "farger": 8
+  },
+  "doll_cj0_body_robe_nv_ga_3": {
+   "storlek": [
+    38,
+    48
+   ],
+   "farger": 9
+  },
+  "doll_cj0_body_robe_nv_ga_4": {
+   "storlek": [
+    38,
+    48
+   ],
+   "farger": 9
+  },
+  "doll_cj0_body_robe_nv_arbeta_1": {
+   "storlek": [
+    36,
+    20
+   ],
+   "farger": 11
+  },
+  "doll_cj0_body_robe_nv_arbeta_2": {
+   "storlek": [
+    34,
+    21
+   ],
+   "farger": 13
+  },
+  "doll_cj0_body_robe_nv_arbeta_3": {
+   "storlek": [
+    37,
+    19
+   ],
+   "farger": 12
+  },
+  "doll_cj0_body_robe_nv_arbeta_4": {
+   "storlek": [
+    33,
+    22
+   ],
+   "farger": 10
+  },
+  "doll_cj0_body_robe_nv_attack_1": {
+   "storlek": [
+    42,
+    48
+   ],
+   "farger": 9
+  },
+  "doll_cj0_body_robe_nv_attack_2": {
+   "storlek": [
+    46,
+    48
+   ],
+   "farger": 9
+  },
+  "doll_cj0_body_robe_nv_attack_3": {
+   "storlek": [
+    46,
+    48
+   ],
+   "farger": 9
+  },
+  "doll_cj0_body_robe_nv_attack_4": {
+   "storlek": [
+    46,
+    48
+   ],
+   "farger": 10
+  }
+ },
+ "varningar": [
+  "modellen ritade 8 rader, beställt 4: de första som passar togs"
+ ],
+ "konstpixel": 4.0
+}

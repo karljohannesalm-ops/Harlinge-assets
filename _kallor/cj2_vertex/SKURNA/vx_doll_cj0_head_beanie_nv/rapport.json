@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_doll_cj0_head_beanie_nv.png",
+ "rutor": {
+  "doll_cj0_head_beanie_nv_idle": {
+   "storlek": [
+    45,
+    64
+   ],
+   "farger": 11
+  },
+  "doll_cj0_head_beanie_nv_ga_1": {
+   "storlek": [
+    45,
+    62
+   ],
+   "farger": 12
+  },
+  "doll_cj0_head_beanie_nv_ga_2": {
+   "storlek": [
+    45,
+    66
+   ],
+   "farger": 11
+  },
+  "doll_cj0_head_beanie_nv_ga_3": {
+   "storlek": [
+    47,
+    62
+   ],
+   "farger": 11
+  },
+  "doll_cj0_head_beanie_nv_ga_4": {
+   "storlek": [
+    45,
+    66
+   ],
+   "farger": 11
+  },
+  "doll_cj0_head_beanie_nv_arbeta_1": {
+   "storlek": [
+    47,
+    69
+   ],
+   "farger": 14
+  },
+  "doll_cj0_head_beanie_nv_arbeta_2": {
+   "storlek": [
+    45,
+    66
+   ],
+   "farger": 13
+  },
+  "doll_cj0_head_beanie_nv_arbeta_3": {
+   "storlek": [
+    47,
+    69
+   ],
+   "farger": 12
+  },
+  "doll_cj0_head_beanie_nv_arbeta_4": {
+   "storlek": [
+    45,
+    66
+   ],
+   "farger": 12
+  },
+  "doll_cj0_head_beanie_nv_attack_1": {
+   "storlek": [
+    47,
+    64
+   ],
+   "farger": 13
+  },
+  "doll_cj0_head_beanie_nv_attack_2": {
+   "storlek": [
+    47,
+    70
+   ],
+   "farger": 12
+  },
+  "doll_cj0_head_beanie_nv_attack_3": {
+   "storlek": [
+    48,
+    69
+   ],
+   "farger": 11
+  },
+  "doll_cj0_head_beanie_nv_attack_4": {
+   "storlek": [
+    48,
+    69
+   ],
+   "farger": 13
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.229
+}

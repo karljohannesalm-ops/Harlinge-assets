@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_wrongcentury_carl_battle_nv.png",
+ "rutor": {
+  "char_wrongcentury_carl_battle_nv_ga_1": {
+   "storlek": [
+    38,
+    59
+   ],
+   "farger": 26
+  },
+  "char_wrongcentury_carl_battle_nv_ga_2": {
+   "storlek": [
+    38,
+    61
+   ],
+   "farger": 32
+  },
+  "char_wrongcentury_carl_battle_nv_ga_3": {
+   "storlek": [
+    38,
+    60
+   ],
+   "farger": 35
+  },
+  "char_wrongcentury_carl_battle_nv_ga_4": {
+   "storlek": [
+    38,
+    62
+   ],
+   "farger": 32
+  },
+  "char_wrongcentury_carl_battle_nv_idle": {
+   "storlek": [
+    38,
+    61
+   ],
+   "farger": 28
+  },
+  "char_wrongcentury_carl_battle_nv_arbeta_1": {
+   "storlek": [
+    47,
+    61
+   ],
+   "farger": 25
+  },
+  "char_wrongcentury_carl_battle_nv_arbeta_2": {
+   "storlek": [
+    48,
+    61
+   ],
+   "farger": 33
+  },
+  "char_wrongcentury_carl_battle_nv_arbeta_3": {
+   "storlek": [
+    48,
+    60
+   ],
+   "farger": 34
+  },
+  "char_wrongcentury_carl_battle_nv_arbeta_4": {
+   "storlek": [
+    46,
+    58
+   ],
+   "farger": 29
+  },
+  "char_wrongcentury_carl_battle_nv_attack_1": {
+   "storlek": [
+    40,
+    59
+   ],
+   "farger": 25
+  },
+  "char_wrongcentury_carl_battle_nv_attack_2": {
+   "storlek": [
+    45,
+    54
+   ],
+   "farger": 26
+  },
+  "char_wrongcentury_carl_battle_nv_attack_3": {
+   "storlek": [
+    46,
+    54
+   ],
+   "farger": 31
+  },
+  "char_wrongcentury_carl_battle_nv_attack_4": {
+   "storlek": [
+    40,
+    58
+   ],
+   "farger": 32
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.271
+}

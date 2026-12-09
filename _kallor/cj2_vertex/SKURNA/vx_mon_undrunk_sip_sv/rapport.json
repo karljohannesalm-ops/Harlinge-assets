@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_undrunk_sip_sv.png",
+ "rutor": {
+  "mon_undrunk_sip_sv_idle": {
+   "storlek": [
+    26,
+    30
+   ],
+   "farger": 17
+  },
+  "mon_undrunk_sip_sv_attack_1": {
+   "storlek": [
+    26,
+    30
+   ],
+   "farger": 18
+  },
+  "mon_undrunk_sip_sv_attack_2": {
+   "storlek": [
+    34,
+    30
+   ],
+   "farger": 17
+  },
+  "mon_undrunk_sip_sv_attack_3": {
+   "storlek": [
+    36,
+    26
+   ],
+   "farger": 17
+  },
+  "mon_undrunk_sip_sv_attack_4": {
+   "storlek": [
+    31,
+    26
+   ],
+   "farger": 18
+  }
+ },
+ "varningar": [
+  "modellen ritade 3 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 6.0
+}

@@ -1,0 +1,91 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_012.png",
+ "rutor": {
+  "item_gear_t5_shield": {
+   "storlek": [
+    41,
+    31
+   ],
+   "farger": 10
+  },
+  "item_gear_t5_book": {
+   "storlek": [
+    31,
+    46
+   ],
+   "farger": 13
+  },
+  "item_gear_t5_head": {
+   "storlek": [
+    41,
+    26
+   ],
+   "farger": 21
+  },
+  "item_gear_t5_body": {
+   "storlek": [
+    32,
+    46
+   ],
+   "farger": 7
+  },
+  "item_gear_t5_legs": {
+   "storlek": [
+    26,
+    46
+   ],
+   "farger": 12
+  },
+  "item_gear_t5_feet": {
+   "storlek": [
+    43,
+    36
+   ],
+   "farger": 11
+  },
+  "item_gear_t5_hands": {
+   "storlek": [
+    41,
+    37
+   ],
+   "farger": 11
+  },
+  "item_gear_t5_amulet": {
+   "storlek": [
+    39,
+    35
+   ],
+   "farger": 18
+  },
+  "item_gear_t5_ring": {
+   "storlek": [
+    30,
+    34
+   ],
+   "farger": 22
+  },
+  "item_gear_t5_artifact": {
+   "storlek": [
+    41,
+    41
+   ],
+   "farger": 15
+  },
+  "item_gear_t6_sickle": {
+   "storlek": [
+    41,
+    43
+   ],
+   "farger": 6
+  },
+  "item_gear_t6_flail": {
+   "storlek": [
+    45,
+    48
+   ],
+   "farger": 10
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.167
+}

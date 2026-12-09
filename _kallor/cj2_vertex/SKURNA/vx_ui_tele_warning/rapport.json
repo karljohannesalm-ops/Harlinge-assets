@@ -1,0 +1,37 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ui_tele_warning.png",
+ "rutor": {
+  "ui_tele_warning_1": {
+   "storlek": [
+    28,
+    25
+   ],
+   "farger": 9
+  },
+  "ui_tele_warning_2": {
+   "storlek": [
+    32,
+    25
+   ],
+   "farger": 13
+  },
+  "ui_tele_warning_3": {
+   "storlek": [
+    30,
+    25
+   ],
+   "farger": 19
+  },
+  "ui_tele_warning_4": {
+   "storlek": [
+    30,
+    25
+   ],
+   "farger": 10
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 11.938
+}

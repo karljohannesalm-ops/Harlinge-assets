@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_dreamguard_carl_battle_nv.png",
+ "rutor": {
+  "char_dreamguard_carl_battle_nv_idle": {
+   "storlek": [
+    35,
+    63
+   ],
+   "farger": 28
+  },
+  "char_dreamguard_carl_battle_nv_ga_1": {
+   "storlek": [
+    35,
+    63
+   ],
+   "farger": 28
+  },
+  "char_dreamguard_carl_battle_nv_ga_2": {
+   "storlek": [
+    35,
+    63
+   ],
+   "farger": 28
+  },
+  "char_dreamguard_carl_battle_nv_ga_3": {
+   "storlek": [
+    35,
+    63
+   ],
+   "farger": 29
+  },
+  "char_dreamguard_carl_battle_nv_ga_4": {
+   "storlek": [
+    35,
+    63
+   ],
+   "farger": 30
+  },
+  "char_dreamguard_carl_battle_nv_arbeta_1": {
+   "storlek": [
+    35,
+    64
+   ],
+   "farger": 28
+  },
+  "char_dreamguard_carl_battle_nv_arbeta_2": {
+   "storlek": [
+    36,
+    62
+   ],
+   "farger": 28
+  },
+  "char_dreamguard_carl_battle_nv_arbeta_3": {
+   "storlek": [
+    35,
+    66
+   ],
+   "farger": 27
+  },
+  "char_dreamguard_carl_battle_nv_arbeta_4": {
+   "storlek": [
+    36,
+    62
+   ],
+   "farger": 28
+  },
+  "char_dreamguard_carl_battle_nv_attack_1": {
+   "storlek": [
+    34,
+    63
+   ],
+   "farger": 27
+  },
+  "char_dreamguard_carl_battle_nv_attack_2": {
+   "storlek": [
+    47,
+    47
+   ],
+   "farger": 25
+  },
+  "char_dreamguard_carl_battle_nv_attack_3": {
+   "storlek": [
+    48,
+    48
+   ],
+   "farger": 28
+  },
+  "char_dreamguard_carl_battle_nv_attack_4": {
+   "storlek": [
+    35,
+    63
+   ],
+   "farger": 29
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.312
+}

@@ -1,0 +1,23 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_pixel_carl_portrait.png",
+ "rutor": {
+  "char_pixel_carl_portrait_neutral": {
+   "storlek": [
+    96,
+    22
+   ],
+   "farger": 30
+  },
+  "char_pixel_carl_portrait_talar_1": {
+   "fel": "hittade 4 rader med [2, 1, 1, 1] motiv, beställt [1, 2]: modellen ritade fel antal, rita om bilden"
+  },
+  "char_pixel_carl_portrait_talar_2": {
+   "fel": "hittade 4 rader med [2, 1, 1, 1] motiv, beställt [1, 2]: modellen ritade fel antal, rita om bilden"
+  }
+ },
+ "varningar": [
+  "modellen ritade 4 rader, beställt 2: de första som passar togs"
+ ],
+ "fel": "hittade 4 rader med [2, 1, 1, 1] motiv, beställt [1, 2]: modellen ritade fel antal, rita om bilden",
+ "konstpixel": 10.667
+}

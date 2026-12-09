@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_death_dream.png",
+ "rutor": {
+  "vfx_death_dream_1": {
+   "storlek": [
+    60,
+    52
+   ],
+   "farger": 12
+  },
+  "vfx_death_dream_2": {
+   "storlek": [
+    59,
+    55
+   ],
+   "farger": 12
+  },
+  "vfx_death_dream_3": {
+   "storlek": [
+    37,
+    39
+   ],
+   "farger": 6
+  },
+  "vfx_death_dream_4": {
+   "storlek": [
+    52,
+    54
+   ],
+   "farger": 8
+  },
+  "vfx_death_dream_5": {
+   "storlek": [
+    54,
+    57
+   ],
+   "farger": 9
+  },
+  "vfx_death_dream_6": {
+   "storlek": [
+    55,
+    64
+   ],
+   "farger": 5
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 8.25
+}

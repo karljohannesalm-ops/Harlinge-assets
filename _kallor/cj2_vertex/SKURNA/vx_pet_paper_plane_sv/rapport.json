@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_pet_paper_plane_sv.png",
+ "rutor": {
+  "pet_paper_plane_sv_idle": {
+   "storlek": [
+    21,
+    14
+   ],
+   "farger": 10
+  },
+  "pet_paper_plane_sv_attack_1": {
+   "storlek": [
+    21,
+    14
+   ],
+   "farger": 7
+  },
+  "pet_paper_plane_sv_attack_2": {
+   "storlek": [
+    16,
+    20
+   ],
+   "farger": 9
+  },
+  "pet_paper_plane_sv_attack_3": {
+   "storlek": [
+    20,
+    15
+   ],
+   "farger": 9
+  },
+  "pet_paper_plane_sv_attack_4": {
+   "storlek": [
+    21,
+    14
+   ],
+   "farger": 9
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.0
+}

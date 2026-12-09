@@ -1,0 +1,86 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_boss_unmade_clion.png",
+ "rutor": {
+  "boss_unmade_clion_idle": {
+   "storlek": [
+    64,
+    64
+   ],
+   "farger": 37
+  },
+  "boss_unmade_clion_attack_1": {
+   "storlek": [
+    45,
+    4
+   ],
+   "farger": 2
+  },
+  "boss_unmade_clion_attack_2": {
+   "storlek": [
+    39,
+    4
+   ],
+   "farger": 2
+  },
+  "boss_unmade_clion_attack_3": {
+   "storlek": [
+    53,
+    4
+   ],
+   "farger": 2
+  },
+  "boss_unmade_clion_attack_4": {
+   "storlek": [
+    52,
+    4
+   ],
+   "farger": 2
+  },
+  "boss_unmade_clion_attack_5": {
+   "storlek": [
+    118,
+    4
+   ],
+   "farger": 2
+  },
+  "boss_unmade_clion_attack_6": {
+   "storlek": [
+    7,
+    4
+   ],
+   "farger": 2
+  },
+  "boss_unmade_clion_fasbyte_1": {
+   "storlek": [
+    128,
+    64
+   ],
+   "farger": 38
+  },
+  "boss_unmade_clion_fasbyte_2": {
+   "storlek": [
+    58,
+    39
+   ],
+   "farger": 43
+  },
+  "boss_unmade_clion_fasbyte_3": {
+   "storlek": [
+    120,
+    61
+   ],
+   "farger": 53
+  },
+  "boss_unmade_clion_fasbyte_4": {
+   "storlek": [
+    55,
+    40
+   ],
+   "farger": 31
+  }
+ },
+ "varningar": [
+  "modellen ritade 6 rader, beställt 3: de första som passar togs"
+ ],
+ "konstpixel": 7.0
+}

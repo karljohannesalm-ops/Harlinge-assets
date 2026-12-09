@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_pet_dust_box_sv.png",
+ "rutor": {
+  "pet_dust_box_sv_idle": {
+   "storlek": [
+    48,
+    5
+   ],
+   "farger": 4
+  },
+  "pet_dust_box_sv_attack_1": {
+   "storlek": [
+    6,
+    6
+   ],
+   "farger": 6
+  },
+  "pet_dust_box_sv_attack_2": {
+   "storlek": [
+    6,
+    7
+   ],
+   "farger": 5
+  },
+  "pet_dust_box_sv_attack_3": {
+   "storlek": [
+    6,
+    5
+   ],
+   "farger": 3
+  },
+  "pet_dust_box_sv_attack_4": {
+   "storlek": [
+    6,
+    5
+   ],
+   "farger": 3
+  }
+ },
+ "varningar": [
+  "modellen ritade 3 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 27.812
+}

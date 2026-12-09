@@ -1,0 +1,93 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_016.png",
+ "rutor": {
+  "item_gear_t8_artifact": {
+   "storlek": [
+    18,
+    16
+   ],
+   "farger": 6
+  },
+  "item_gear_t9_knife": {
+   "storlek": [
+    41,
+    46
+   ],
+   "farger": 22
+  },
+  "item_gear_t9_ruler": {
+   "storlek": [
+    43,
+    47
+   ],
+   "farger": 26
+  },
+  "item_gear_t9_club": {
+   "storlek": [
+    46,
+    35
+   ],
+   "farger": 29
+  },
+  "item_gear_t9_shield": {
+   "storlek": [
+    41,
+    48
+   ],
+   "farger": 23
+  },
+  "item_gear_t9_book": {
+   "storlek": [
+    48,
+    47
+   ],
+   "farger": 32
+  },
+  "item_gear_t9_head": {
+   "storlek": [
+    44,
+    4
+   ],
+   "farger": 9
+  },
+  "item_gear_t9_body": {
+   "storlek": [
+    31,
+    4
+   ],
+   "farger": 6
+  },
+  "item_gear_t9_legs": {
+   "storlek": [
+    31,
+    4
+   ],
+   "farger": 8
+  },
+  "item_gear_t9_feet": {
+   "storlek": [
+    31,
+    4
+   ],
+   "farger": 6
+  },
+  "item_gear_t9_hands": {
+   "storlek": [
+    31,
+    4
+   ],
+   "farger": 7
+  },
+  "item_gear_t9_amulet": {
+   "storlek": [
+    27,
+    4
+   ],
+   "farger": 6
+  }
+ },
+ "varningar": [
+  "modellen ritade 4 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 5.146
+}

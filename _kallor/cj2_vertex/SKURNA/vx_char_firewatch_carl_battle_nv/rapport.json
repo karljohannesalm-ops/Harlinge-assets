@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_firewatch_carl_battle_nv.png",
+ "rutor": {
+  "char_firewatch_carl_battle_nv_ga_1": {
+   "storlek": [
+    48,
+    33
+   ],
+   "farger": 44
+  },
+  "char_firewatch_carl_battle_nv_ga_2": {
+   "storlek": [
+    17,
+    33
+   ],
+   "farger": 36
+  },
+  "char_firewatch_carl_battle_nv_ga_3": {
+   "storlek": [
+    18,
+    33
+   ],
+   "farger": 38
+  },
+  "char_firewatch_carl_battle_nv_ga_4": {
+   "storlek": [
+    18,
+    32
+   ],
+   "farger": 42
+  },
+  "char_firewatch_carl_battle_nv_idle": {
+   "storlek": [
+    17,
+    35
+   ],
+   "farger": 40
+  }
+ },
+ "varningar": [],
+ "konstpixel": 9.354
+}

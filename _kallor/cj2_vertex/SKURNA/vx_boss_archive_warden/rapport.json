@@ -1,0 +1,86 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_boss_archive_warden.png",
+ "rutor": {
+  "boss_archive_warden_idle": {
+   "storlek": [
+    128,
+    25
+   ],
+   "farger": 22
+  },
+  "boss_archive_warden_attack_1": {
+   "storlek": [
+    17,
+    19
+   ],
+   "farger": 15
+  },
+  "boss_archive_warden_attack_2": {
+   "storlek": [
+    15,
+    18
+   ],
+   "farger": 16
+  },
+  "boss_archive_warden_attack_3": {
+   "storlek": [
+    18,
+    17
+   ],
+   "farger": 15
+  },
+  "boss_archive_warden_attack_4": {
+   "storlek": [
+    16,
+    16
+   ],
+   "farger": 19
+  },
+  "boss_archive_warden_attack_5": {
+   "storlek": [
+    16,
+    18
+   ],
+   "farger": 14
+  },
+  "boss_archive_warden_attack_6": {
+   "storlek": [
+    16,
+    19
+   ],
+   "farger": 13
+  },
+  "boss_archive_warden_fasbyte_1": {
+   "storlek": [
+    16,
+    19
+   ],
+   "farger": 18
+  },
+  "boss_archive_warden_fasbyte_2": {
+   "storlek": [
+    17,
+    19
+   ],
+   "farger": 20
+  },
+  "boss_archive_warden_fasbyte_3": {
+   "storlek": [
+    20,
+    20
+   ],
+   "farger": 19
+  },
+  "boss_archive_warden_fasbyte_4": {
+   "storlek": [
+    18,
+    19
+   ],
+   "farger": 22
+  }
+ },
+ "varningar": [
+  "modellen ritade 4 rader, beställt 3: de första som passar togs"
+ ],
+ "konstpixel": 21.375
+}

@@ -1,0 +1,91 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_007.png",
+ "rutor": {
+  "item_ab_lucky_find": {
+   "storlek": [
+    37,
+    35
+   ],
+   "farger": 28
+  },
+  "item_ab_stamp": {
+   "storlek": [
+    36,
+    31
+   ],
+   "farger": 20
+  },
+  "item_ab_queue_number": {
+   "storlek": [
+    33,
+    23
+   ],
+   "farger": 19
+  },
+  "item_ab_permit": {
+   "storlek": [
+    29,
+    35
+   ],
+   "farger": 19
+  },
+  "item_ab_appeal": {
+   "storlek": [
+    38,
+    33
+   ],
+   "farger": 23
+  },
+  "item_ab_cj0_drink": {
+   "storlek": [
+    38,
+    35
+   ],
+   "farger": 35
+  },
+  "item_ab_cj0_original": {
+   "storlek": [
+    39,
+    47
+   ],
+   "farger": 42
+  },
+  "item_ab_milk_king": {
+   "storlek": [
+    31,
+    48
+   ],
+   "farger": 35
+  },
+  "item_ab_carl1847": {
+   "storlek": [
+    34,
+    47
+   ],
+   "farger": 27
+  },
+  "item_ab_dreamguard": {
+   "storlek": [
+    38,
+    47
+   ],
+   "farger": 7
+  },
+  "item_ab_selfdeclared": {
+   "storlek": [
+    28,
+    47
+   ],
+   "farger": 13
+  },
+  "item_ab_digital_cj": {
+   "storlek": [
+    38,
+    41
+   ],
+   "farger": 2
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.292
+}

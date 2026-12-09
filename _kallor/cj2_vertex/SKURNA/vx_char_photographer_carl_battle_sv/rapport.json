@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_photographer_carl_battle_sv.png",
+ "rutor": {
+  "char_photographer_carl_battle_sv_idle": {
+   "storlek": [
+    47,
+    70
+   ],
+   "farger": 40
+  },
+  "char_photographer_carl_battle_sv_ga_1": {
+   "storlek": [
+    46,
+    70
+   ],
+   "farger": 39
+  },
+  "char_photographer_carl_battle_sv_ga_2": {
+   "storlek": [
+    46,
+    70
+   ],
+   "farger": 44
+  },
+  "char_photographer_carl_battle_sv_ga_3": {
+   "storlek": [
+    46,
+    70
+   ],
+   "farger": 42
+  },
+  "char_photographer_carl_battle_sv_ga_4": {
+   "storlek": [
+    46,
+    70
+   ],
+   "farger": 42
+  },
+  "char_photographer_carl_battle_sv_arbeta_1": {
+   "storlek": [
+    47,
+    70
+   ],
+   "farger": 38
+  },
+  "char_photographer_carl_battle_sv_arbeta_2": {
+   "storlek": [
+    44,
+    63
+   ],
+   "farger": 39
+  },
+  "char_photographer_carl_battle_sv_arbeta_3": {
+   "storlek": [
+    45,
+    63
+   ],
+   "farger": 41
+  },
+  "char_photographer_carl_battle_sv_arbeta_4": {
+   "storlek": [
+    46,
+    70
+   ],
+   "farger": 44
+  },
+  "char_photographer_carl_battle_sv_attack_1": {
+   "storlek": [
+    46,
+    70
+   ],
+   "farger": 42
+  },
+  "char_photographer_carl_battle_sv_attack_2": {
+   "storlek": [
+    48,
+    70
+   ],
+   "farger": 40
+  },
+  "char_photographer_carl_battle_sv_attack_3": {
+   "storlek": [
+    48,
+    70
+   ],
+   "farger": 40
+  },
+  "char_photographer_carl_battle_sv_attack_4": {
+   "storlek": [
+    47,
+    70
+   ],
+   "farger": 42
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.208
+}

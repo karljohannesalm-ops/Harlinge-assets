@@ -1,0 +1,35 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_tab_icons_48x48_001.png",
+ "rutor": {
+  "icon_tab_combat": {
+   "storlek": [
+    42,
+    43
+   ],
+   "farger": 22
+  },
+  "icon_tab_factions": {
+   "storlek": [
+    42,
+    42
+   ],
+   "farger": 17
+  },
+  "icon_tab_multiverse": {
+   "storlek": [
+    42,
+    37
+   ],
+   "farger": 22
+  },
+  "icon_tab_computer": {
+   "storlek": [
+    42,
+    43
+   ],
+   "farger": 20
+  }
+ },
+ "varningar": [],
+ "konstpixel": 8.0
+}

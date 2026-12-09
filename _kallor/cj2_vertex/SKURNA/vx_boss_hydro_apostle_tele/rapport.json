@@ -1,0 +1,35 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_boss_hydro_apostle_tele.png",
+ "rutor": {
+  "boss_hydro_apostle_tele_varning_1": {
+   "storlek": [
+    71,
+    124
+   ],
+   "farger": 36
+  },
+  "boss_hydro_apostle_tele_varning_2": {
+   "storlek": [
+    74,
+    126
+   ],
+   "farger": 35
+  },
+  "boss_hydro_apostle_tele_varning_3": {
+   "storlek": [
+    80,
+    128
+   ],
+   "farger": 36
+  },
+  "boss_hydro_apostle_tele_varning_4": {
+   "storlek": [
+    82,
+    127
+   ],
+   "farger": 27
+  }
+ },
+ "varningar": [],
+ "konstpixel": 3.859
+}

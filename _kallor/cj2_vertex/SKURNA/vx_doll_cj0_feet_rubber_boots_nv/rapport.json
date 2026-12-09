@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_doll_cj0_feet_rubber_boots_nv.png",
+ "rutor": {
+  "doll_cj0_feet_rubber_boots_nv_idle": {
+   "storlek": [
+    23,
+    19
+   ],
+   "farger": 10
+  },
+  "doll_cj0_feet_rubber_boots_nv_ga_1": {
+   "storlek": [
+    23,
+    21
+   ],
+   "farger": 10
+  },
+  "doll_cj0_feet_rubber_boots_nv_ga_2": {
+   "storlek": [
+    24,
+    20
+   ],
+   "farger": 12
+  },
+  "doll_cj0_feet_rubber_boots_nv_ga_3": {
+   "storlek": [
+    23,
+    22
+   ],
+   "farger": 9
+  },
+  "doll_cj0_feet_rubber_boots_nv_ga_4": {
+   "storlek": [
+    24,
+    20
+   ],
+   "farger": 11
+  },
+  "doll_cj0_feet_rubber_boots_nv_arbeta_1": {
+   "storlek": [
+    48,
+    20
+   ],
+   "farger": 12
+  },
+  "doll_cj0_feet_rubber_boots_nv_arbeta_2": {
+   "storlek": [
+    11,
+    18
+   ],
+   "farger": 8
+  },
+  "doll_cj0_feet_rubber_boots_nv_arbeta_3": {
+   "storlek": [
+    10,
+    19
+   ],
+   "farger": 11
+  },
+  "doll_cj0_feet_rubber_boots_nv_arbeta_4": {
+   "storlek": [
+    23,
+    20
+   ],
+   "farger": 13
+  },
+  "doll_cj0_feet_rubber_boots_nv_attack_1": {
+   "storlek": [
+    36,
+    23
+   ],
+   "farger": 9
+  },
+  "doll_cj0_feet_rubber_boots_nv_attack_2": {
+   "storlek": [
+    23,
+    23
+   ],
+   "farger": 11
+  },
+  "doll_cj0_feet_rubber_boots_nv_attack_3": {
+   "storlek": [
+    23,
+    23
+   ],
+   "farger": 14
+  },
+  "doll_cj0_feet_rubber_boots_nv_attack_4": {
+   "storlek": [
+    10,
+    19
+   ],
+   "farger": 12
+  }
+ },
+ "varningar": [],
+ "konstpixel": 8.438
+}

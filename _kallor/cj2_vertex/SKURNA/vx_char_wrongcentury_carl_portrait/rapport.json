@@ -1,0 +1,28 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_wrongcentury_carl_portrait.png",
+ "rutor": {
+  "char_wrongcentury_carl_portrait_neutral": {
+   "storlek": [
+    84,
+    96
+   ],
+   "farger": 35
+  },
+  "char_wrongcentury_carl_portrait_talar_1": {
+   "storlek": [
+    84,
+    96
+   ],
+   "farger": 35
+  },
+  "char_wrongcentury_carl_portrait_talar_2": {
+   "storlek": [
+    84,
+    96
+   ],
+   "farger": 35
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.281
+}

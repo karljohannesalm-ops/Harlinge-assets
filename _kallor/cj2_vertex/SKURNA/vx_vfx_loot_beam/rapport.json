@@ -1,0 +1,35 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_loot_beam.png",
+ "rutor": {
+  "vfx_loot_beam_1": {
+   "storlek": [
+    9,
+    12
+   ],
+   "farger": 10
+  },
+  "vfx_loot_beam_2": {
+   "storlek": [
+    8,
+    17
+   ],
+   "farger": 5
+  },
+  "vfx_loot_beam_3": {
+   "storlek": [
+    32,
+    31
+   ],
+   "farger": 10
+  },
+  "vfx_loot_beam_4": {
+   "storlek": [
+    8,
+    32
+   ],
+   "farger": 2
+  }
+ },
+ "varningar": [],
+ "konstpixel": 13.156
+}

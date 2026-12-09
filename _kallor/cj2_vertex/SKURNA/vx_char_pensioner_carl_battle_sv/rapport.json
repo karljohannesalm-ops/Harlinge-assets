@@ -1,0 +1,100 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_pensioner_carl_battle_sv.png",
+ "rutor": {
+  "char_pensioner_carl_battle_sv_idle": {
+   "storlek": [
+    31,
+    68
+   ],
+   "farger": 32
+  },
+  "char_pensioner_carl_battle_sv_ga_1": {
+   "storlek": [
+    31,
+    68
+   ],
+   "farger": 29
+  },
+  "char_pensioner_carl_battle_sv_ga_2": {
+   "storlek": [
+    29,
+    69
+   ],
+   "farger": 30
+  },
+  "char_pensioner_carl_battle_sv_ga_3": {
+   "storlek": [
+    31,
+    68
+   ],
+   "farger": 30
+  },
+  "char_pensioner_carl_battle_sv_ga_4": {
+   "storlek": [
+    29,
+    69
+   ],
+   "farger": 29
+  },
+  "char_pensioner_carl_battle_sv_arbeta_1": {
+   "storlek": [
+    31,
+    69
+   ],
+   "farger": 32
+  },
+  "char_pensioner_carl_battle_sv_arbeta_2": {
+   "storlek": [
+    28,
+    67
+   ],
+   "farger": 31
+  },
+  "char_pensioner_carl_battle_sv_arbeta_3": {
+   "storlek": [
+    35,
+    67
+   ],
+   "farger": 34
+  },
+  "char_pensioner_carl_battle_sv_arbeta_4": {
+   "storlek": [
+    29,
+    68
+   ],
+   "farger": 33
+  },
+  "char_pensioner_carl_battle_sv_attack_1": {
+   "storlek": [
+    41,
+    72
+   ],
+   "farger": 29
+  },
+  "char_pensioner_carl_battle_sv_attack_2": {
+   "storlek": [
+    46,
+    65
+   ],
+   "farger": 29
+  },
+  "char_pensioner_carl_battle_sv_attack_3": {
+   "storlek": [
+    47,
+    63
+   ],
+   "farger": 30
+  },
+  "char_pensioner_carl_battle_sv_attack_4": {
+   "storlek": [
+    34,
+    67
+   ],
+   "farger": 30
+  }
+ },
+ "varningar": [
+  "modellen ritade 5 rader, beställt 4: de första som passar togs"
+ ],
+ "konstpixel": 4.042
+}

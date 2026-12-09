@@ -1,0 +1,21 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_ui_icons_48x48_002.png",
+ "rutor": {
+  "ui_btn_bench": {
+   "storlek": [
+    38,
+    39
+   ],
+   "farger": 14
+  },
+  "ui_btn_retarget": {
+   "storlek": [
+    36,
+    42
+   ],
+   "farger": 28
+  }
+ },
+ "varningar": [],
+ "konstpixel": 13.0
+}

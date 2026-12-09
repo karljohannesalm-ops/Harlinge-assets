@@ -1,0 +1,5 @@
+# Ljud som redan täcks av gamla ljud från första CJA-spelet. En rad per ljud: id;fil
+# Filen ligger i mappen befintliga/ (undermappar går bra). Exempel:
+# sfx_milk_gulp_1;klunk1.wav
+# Täckta ljud genereras inte och kopieras till ut/<kategori>/<id>.<ändelse> vid nästa körning.
+# Skriv rader här för hand, eller med: python elevenlabs_kor.py --tackt sfx_milk_gulp_1 klunk1.wav

@@ -1,0 +1,21 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_church_carl_battle.png",
+ "rutor": {
+  "char_church_carl_battle_sv_idle": {
+   "storlek": [
+    48,
+    39
+   ],
+   "farger": 35
+  },
+  "char_church_carl_battle_nv_idle": {
+   "storlek": [
+    19,
+    40
+   ],
+   "farger": 34
+  }
+ },
+ "varningar": [],
+ "konstpixel": 13.625
+}

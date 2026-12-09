@@ -1,0 +1,91 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_003.png",
+ "rutor": {
+  "item_set_1847_hands": {
+   "storlek": [
+    37,
+    36
+   ],
+   "farger": 10
+  },
+  "item_set_dreamweave_head": {
+   "storlek": [
+    37,
+    36
+   ],
+   "farger": 10
+  },
+  "item_set_dreamweave_body": {
+   "storlek": [
+    40,
+    36
+   ],
+   "farger": 9
+  },
+  "item_set_dreamweave_legs": {
+   "storlek": [
+    28,
+    38
+   ],
+   "farger": 14
+  },
+  "item_set_dreamweave_feet": {
+   "storlek": [
+    36,
+    22
+   ],
+   "farger": 8
+  },
+  "item_set_dreamweave_hands": {
+   "storlek": [
+    39,
+    32
+   ],
+   "farger": 9
+  },
+  "item_set_pixel_head": {
+   "storlek": [
+    28,
+    32
+   ],
+   "farger": 8
+  },
+  "item_set_pixel_body": {
+   "storlek": [
+    40,
+    36
+   ],
+   "farger": 9
+  },
+  "item_set_pixel_legs": {
+   "storlek": [
+    28,
+    38
+   ],
+   "farger": 9
+  },
+  "item_set_pixel_feet": {
+   "storlek": [
+    36,
+    26
+   ],
+   "farger": 9
+  },
+  "item_set_pixel_hands": {
+   "storlek": [
+    40,
+    34
+   ],
+   "farger": 11
+  },
+  "item_originalist_armor": {
+   "storlek": [
+    40,
+    40
+   ],
+   "farger": 19
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.0
+}

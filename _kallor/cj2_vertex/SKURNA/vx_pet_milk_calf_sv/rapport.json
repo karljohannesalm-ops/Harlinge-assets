@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_pet_milk_calf_sv.png",
+ "rutor": {
+  "pet_milk_calf_sv_idle": {
+   "storlek": [
+    19,
+    17
+   ],
+   "farger": 17
+  },
+  "pet_milk_calf_sv_attack_1": {
+   "storlek": [
+    19,
+    19
+   ],
+   "farger": 17
+  },
+  "pet_milk_calf_sv_attack_2": {
+   "storlek": [
+    17,
+    20
+   ],
+   "farger": 18
+  },
+  "pet_milk_calf_sv_attack_3": {
+   "storlek": [
+    20,
+    16
+   ],
+   "farger": 19
+  },
+  "pet_milk_calf_sv_attack_4": {
+   "storlek": [
+    19,
+    15
+   ],
+   "farger": 21
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.0
+}

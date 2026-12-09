@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_pixel_paradox_nv.png",
+ "rutor": {
+  "mon_pixel_paradox_nv_idle": {
+   "storlek": [
+    41,
+    46
+   ],
+   "farger": 22
+  },
+  "mon_pixel_paradox_nv_attack_1": {
+   "storlek": [
+    44,
+    46
+   ],
+   "farger": 22
+  },
+  "mon_pixel_paradox_nv_attack_2": {
+   "storlek": [
+    48,
+    40
+   ],
+   "farger": 21
+  },
+  "mon_pixel_paradox_nv_attack_3": {
+   "storlek": [
+    48,
+    42
+   ],
+   "farger": 24
+  },
+  "mon_pixel_paradox_nv_attack_4": {
+   "storlek": [
+    43,
+    44
+   ],
+   "farger": 22
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.562
+}

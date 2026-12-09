@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_ab_dreamguard.png",
+ "rutor": {
+  "vfx_ab_dreamguard_1": {
+   "storlek": [
+    23,
+    24
+   ],
+   "farger": 8
+  },
+  "vfx_ab_dreamguard_2": {
+   "storlek": [
+    44,
+    44
+   ],
+   "farger": 10
+  },
+  "vfx_ab_dreamguard_3": {
+   "storlek": [
+    56,
+    57
+   ],
+   "farger": 13
+  },
+  "vfx_ab_dreamguard_4": {
+   "storlek": [
+    62,
+    64
+   ],
+   "farger": 11
+  },
+  "vfx_ab_dreamguard_5": {
+   "storlek": [
+    55,
+    64
+   ],
+   "farger": 13
+  },
+  "vfx_ab_dreamguard_6": {
+   "storlek": [
+    6,
+    32
+   ],
+   "farger": 3
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 9.281
+}

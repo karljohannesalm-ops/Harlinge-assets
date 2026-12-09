@@ -1,0 +1,30 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_cj0_portrait.png",
+ "rutor": {
+  "char_cj0_portrait_neutral": {
+   "storlek": [
+    96,
+    48
+   ],
+   "farger": 26
+  },
+  "char_cj0_portrait_talar_1": {
+   "storlek": [
+    47,
+    48
+   ],
+   "farger": 28
+  },
+  "char_cj0_portrait_talar_2": {
+   "storlek": [
+    47,
+    48
+   ],
+   "farger": 25
+  }
+ },
+ "varningar": [
+  "modellen ritade 3 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 5.281
+}

@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_ab_stamp.png",
+ "rutor": {
+  "vfx_ab_stamp_1": {
+   "storlek": [
+    12,
+    12
+   ],
+   "farger": 5
+  },
+  "vfx_ab_stamp_2": {
+   "storlek": [
+    45,
+    30
+   ],
+   "farger": 11
+  },
+  "vfx_ab_stamp_3": {
+   "storlek": [
+    64,
+    51
+   ],
+   "farger": 24
+  },
+  "vfx_ab_stamp_4": {
+   "storlek": [
+    63,
+    51
+   ],
+   "farger": 14
+  },
+  "vfx_ab_stamp_5": {
+   "storlek": [
+    50,
+    45
+   ],
+   "farger": 13
+  },
+  "vfx_ab_stamp_6": {
+   "storlek": [
+    16,
+    33
+   ],
+   "farger": 4
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 7.453
+}

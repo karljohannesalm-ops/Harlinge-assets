@@ -1,0 +1,36 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_tele_circle.png",
+ "rutor": {
+  "vfx_tele_circle_1": {
+   "storlek": [
+    23,
+    15
+   ],
+   "farger": 2
+  },
+  "vfx_tele_circle_2": {
+   "storlek": [
+    23,
+    15
+   ],
+   "farger": 5
+  },
+  "vfx_tele_circle_3": {
+   "storlek": [
+    23,
+    15
+   ],
+   "farger": 5
+  },
+  "vfx_tele_circle_4": {
+   "storlek": [
+    23,
+    15
+   ],
+   "farger": 8
+  }
+ },
+ "varningar": [],
+ "fel": "bara 2% magenta: bakgrunden är inte #FF00FF",
+ "konstpixel": 5.0
+}

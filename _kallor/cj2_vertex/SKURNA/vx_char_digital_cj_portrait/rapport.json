@@ -1,0 +1,28 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_digital_cj_portrait.png",
+ "rutor": {
+  "char_digital_cj_portrait_neutral": {
+   "storlek": [
+    92,
+    96
+   ],
+   "farger": 11
+  },
+  "char_digital_cj_portrait_talar_1": {
+   "storlek": [
+    89,
+    95
+   ],
+   "farger": 12
+  },
+  "char_digital_cj_portrait_talar_2": {
+   "storlek": [
+    89,
+    95
+   ],
+   "farger": 13
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.021
+}

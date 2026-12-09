@@ -1,0 +1,100 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_surveyor_carl_battle_nv.png",
+ "rutor": {
+  "char_surveyor_carl_battle_nv_idle": {
+   "storlek": [
+    27,
+    34
+   ],
+   "farger": 39
+  },
+  "char_surveyor_carl_battle_nv_ga_1": {
+   "storlek": [
+    29,
+    35
+   ],
+   "farger": 42
+  },
+  "char_surveyor_carl_battle_nv_ga_2": {
+   "storlek": [
+    20,
+    35
+   ],
+   "farger": 37
+  },
+  "char_surveyor_carl_battle_nv_ga_3": {
+   "storlek": [
+    27,
+    35
+   ],
+   "farger": 39
+  },
+  "char_surveyor_carl_battle_nv_ga_4": {
+   "storlek": [
+    20,
+    35
+   ],
+   "farger": 37
+  },
+  "char_surveyor_carl_battle_nv_arbeta_1": {
+   "storlek": [
+    14,
+    2
+   ],
+   "farger": 2
+  },
+  "char_surveyor_carl_battle_nv_arbeta_2": {
+   "storlek": [
+    4,
+    2
+   ],
+   "farger": 1
+  },
+  "char_surveyor_carl_battle_nv_arbeta_3": {
+   "storlek": [
+    48,
+    2
+   ],
+   "farger": 3
+  },
+  "char_surveyor_carl_battle_nv_arbeta_4": {
+   "storlek": [
+    15,
+    2
+   ],
+   "farger": 2
+  },
+  "char_surveyor_carl_battle_nv_attack_1": {
+   "storlek": [
+    25,
+    35
+   ],
+   "farger": 38
+  },
+  "char_surveyor_carl_battle_nv_attack_2": {
+   "storlek": [
+    25,
+    34
+   ],
+   "farger": 39
+  },
+  "char_surveyor_carl_battle_nv_attack_3": {
+   "storlek": [
+    27,
+    33
+   ],
+   "farger": 39
+  },
+  "char_surveyor_carl_battle_nv_attack_4": {
+   "storlek": [
+    28,
+    36
+   ],
+   "farger": 39
+  }
+ },
+ "varningar": [
+  "modellen ritade 6 rader, beställt 4: de första som passar togs"
+ ],
+ "konstpixel": 6.458
+}

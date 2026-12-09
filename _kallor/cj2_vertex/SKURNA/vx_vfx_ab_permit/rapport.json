@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_ab_permit.png",
+ "rutor": {
+  "vfx_ab_permit_1": {
+   "storlek": [
+    17,
+    18
+   ],
+   "farger": 8
+  },
+  "vfx_ab_permit_2": {
+   "storlek": [
+    31,
+    38
+   ],
+   "farger": 16
+  },
+  "vfx_ab_permit_3": {
+   "storlek": [
+    46,
+    63
+   ],
+   "farger": 17
+  },
+  "vfx_ab_permit_4": {
+   "storlek": [
+    45,
+    64
+   ],
+   "farger": 28
+  },
+  "vfx_ab_permit_5": {
+   "storlek": [
+    45,
+    63
+   ],
+   "farger": 21
+  },
+  "vfx_ab_permit_6": {
+   "storlek": [
+    3,
+    22
+   ],
+   "farger": 2
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 9.859
+}

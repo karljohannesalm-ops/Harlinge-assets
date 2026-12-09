@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_horseless_carriage_sv.png",
+ "rutor": {
+  "mon_horseless_carriage_sv_idle": {
+   "storlek": [
+    93,
+    71
+   ],
+   "farger": 15
+  },
+  "mon_horseless_carriage_sv_attack_1": {
+   "storlek": [
+    92,
+    61
+   ],
+   "farger": 16
+  },
+  "mon_horseless_carriage_sv_attack_2": {
+   "storlek": [
+    96,
+    66
+   ],
+   "farger": 21
+  },
+  "mon_horseless_carriage_sv_attack_3": {
+   "storlek": [
+    94,
+    58
+   ],
+   "farger": 16
+  },
+  "mon_horseless_carriage_sv_attack_4": {
+   "storlek": [
+    92,
+    61
+   ],
+   "farger": 16
+  }
+ },
+ "varningar": [],
+ "konstpixel": 7.677
+}

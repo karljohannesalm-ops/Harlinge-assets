@@ -1,0 +1,35 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_boss_archive_warden_tele.png",
+ "rutor": {
+  "boss_archive_warden_tele_varning_1": {
+   "storlek": [
+    84,
+    128
+   ],
+   "farger": 27
+  },
+  "boss_archive_warden_tele_varning_2": {
+   "storlek": [
+    86,
+    128
+   ],
+   "farger": 27
+  },
+  "boss_archive_warden_tele_varning_3": {
+   "storlek": [
+    87,
+    126
+   ],
+   "farger": 30
+  },
+  "boss_archive_warden_tele_varning_4": {
+   "storlek": [
+    78,
+    123
+   ],
+   "farger": 29
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.289
+}

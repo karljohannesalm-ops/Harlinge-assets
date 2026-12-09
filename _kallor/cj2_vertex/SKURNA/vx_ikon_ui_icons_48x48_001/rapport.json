@@ -1,0 +1,91 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_ui_icons_48x48_001.png",
+ "rutor": {
+  "ui_status_stun": {
+   "storlek": [
+    22,
+    24
+   ],
+   "farger": 19
+  },
+  "ui_status_shield": {
+   "storlek": [
+    24,
+    25
+   ],
+   "farger": 11
+  },
+  "ui_status_poison": {
+   "storlek": [
+    17,
+    26
+   ],
+   "farger": 12
+  },
+  "ui_status_buff": {
+   "storlek": [
+    21,
+    24
+   ],
+   "farger": 9
+  },
+  "ui_status_debuff": {
+   "storlek": [
+    21,
+    24
+   ],
+   "farger": 5
+  },
+  "ui_status_immune": {
+   "storlek": [
+    18,
+    25
+   ],
+   "farger": 13
+  },
+  "ui_status_vulnerable": {
+   "storlek": [
+    24,
+    23
+   ],
+   "farger": 8
+  },
+  "ui_status_silenced": {
+   "storlek": [
+    24,
+    25
+   ],
+   "farger": 12
+  },
+  "ui_btn_parry": {
+   "storlek": [
+    24,
+    26
+   ],
+   "farger": 25
+  },
+  "ui_btn_auto_on": {
+   "storlek": [
+    24,
+    24
+   ],
+   "farger": 21
+  },
+  "ui_btn_auto_off": {
+   "storlek": [
+    25,
+    24
+   ],
+   "farger": 11
+  },
+  "ui_btn_team_strike": {
+   "storlek": [
+    27,
+    26
+   ],
+   "farger": 26
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.0
+}

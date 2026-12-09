@@ -1,0 +1,21 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_resource_icons_48x48_001.png",
+ "rutor": {
+  "icon_res_rep_nittiosju": {
+   "storlek": [
+    21,
+    22
+   ],
+   "farger": 20
+  },
+  "icon_res_recursion_power": {
+   "storlek": [
+    19,
+    24
+   ],
+   "farger": 4
+  }
+ },
+ "varningar": [],
+ "konstpixel": 13.0
+}

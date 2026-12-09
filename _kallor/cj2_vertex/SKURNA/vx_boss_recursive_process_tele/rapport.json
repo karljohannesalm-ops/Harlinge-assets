@@ -1,0 +1,37 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_boss_recursive_process_tele.png",
+ "rutor": {
+  "boss_recursive_process_tele_varning_1": {
+   "storlek": [
+    77,
+    94
+   ],
+   "farger": 15
+  },
+  "boss_recursive_process_tele_varning_2": {
+   "storlek": [
+    80,
+    97
+   ],
+   "farger": 20
+  },
+  "boss_recursive_process_tele_varning_3": {
+   "storlek": [
+    77,
+    95
+   ],
+   "farger": 27
+  },
+  "boss_recursive_process_tele_varning_4": {
+   "storlek": [
+    80,
+    102
+   ],
+   "farger": 18
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 3.0
+}

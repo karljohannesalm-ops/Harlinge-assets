@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_stream_spirit_nv.png",
+ "rutor": {
+  "mon_stream_spirit_nv_idle": {
+   "storlek": [
+    54,
+    90
+   ],
+   "farger": 33
+  },
+  "mon_stream_spirit_nv_attack_1": {
+   "storlek": [
+    70,
+    92
+   ],
+   "farger": 29
+  },
+  "mon_stream_spirit_nv_attack_2": {
+   "storlek": [
+    93,
+    82
+   ],
+   "farger": 31
+  },
+  "mon_stream_spirit_nv_attack_3": {
+   "storlek": [
+    96,
+    83
+   ],
+   "farger": 31
+  },
+  "mon_stream_spirit_nv_attack_4": {
+   "storlek": [
+    57,
+    89
+   ],
+   "farger": 30
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.854
+}

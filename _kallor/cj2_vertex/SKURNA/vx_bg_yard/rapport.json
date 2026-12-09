@@ -1,0 +1,16 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_bg_yard.png",
+ "rutor": {
+  "bg_yard": {
+   "storlek": [
+    270,
+    167
+   ],
+   "farger": 55
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 5.578
+}

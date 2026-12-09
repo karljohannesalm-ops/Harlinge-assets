@@ -1,0 +1,4 @@
+SHEET vx_char_milk_king_scene
+NATIVE_W = 270, NATIVE_H = 480, SCALE = 5, GUTTER = 8, GRID = 1 columns x 1 rows = 1 cells, grid size = 1390 x 2440 px (top-left of the image)
+Cells (row by row, left to right):
+r1c1 char_milk_king_scene: Full-figure illustration of Mjölkens Kung, follow attached reference art exactly; he sits as a myth on a throne of milk cartons in Drömmaberg, dream palette for the background only. Full 270x480 portrait illustration filling the whole cell, no magenta, no text.

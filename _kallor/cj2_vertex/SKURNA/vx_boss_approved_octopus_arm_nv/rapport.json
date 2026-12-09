@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_boss_approved_octopus_arm_nv.png",
+ "rutor": {
+  "boss_approved_octopus_arm_nv_idle": {
+   "storlek": [
+    53,
+    96
+   ],
+   "farger": 22
+  },
+  "boss_approved_octopus_arm_nv_attack_1": {
+   "storlek": [
+    52,
+    90
+   ],
+   "farger": 19
+  },
+  "boss_approved_octopus_arm_nv_attack_2": {
+   "storlek": [
+    72,
+    78
+   ],
+   "farger": 6
+  },
+  "boss_approved_octopus_arm_nv_attack_3": {
+   "storlek": [
+    94,
+    52
+   ],
+   "farger": 6
+  },
+  "boss_approved_octopus_arm_nv_attack_4": {
+   "storlek": [
+    53,
+    82
+   ],
+   "farger": 20
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.01
+}

@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_the_overflow_nv.png",
+ "rutor": {
+  "mon_the_overflow_nv_idle": {
+   "storlek": [
+    96,
+    2
+   ],
+   "farger": 4
+  },
+  "mon_the_overflow_nv_attack_1": {
+   "storlek": [
+    22,
+    2
+   ],
+   "farger": 1
+  },
+  "mon_the_overflow_nv_attack_2": {
+   "storlek": [
+    25,
+    2
+   ],
+   "farger": 1
+  },
+  "mon_the_overflow_nv_attack_3": {
+   "storlek": [
+    23,
+    2
+   ],
+   "farger": 2
+  },
+  "mon_the_overflow_nv_attack_4": {
+   "storlek": [
+    23,
+    2
+   ],
+   "farger": 2
+  }
+ },
+ "varningar": [
+  "modellen ritade 4 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 22.594
+}

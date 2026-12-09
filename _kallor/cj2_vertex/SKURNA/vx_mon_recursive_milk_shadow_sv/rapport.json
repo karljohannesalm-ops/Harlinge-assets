@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_recursive_milk_shadow_sv.png",
+ "rutor": {
+  "mon_recursive_milk_shadow_sv_idle": {
+   "storlek": [
+    84,
+    95
+   ],
+   "farger": 13
+  },
+  "mon_recursive_milk_shadow_sv_attack_1": {
+   "storlek": [
+    83,
+    90
+   ],
+   "farger": 13
+  },
+  "mon_recursive_milk_shadow_sv_attack_2": {
+   "storlek": [
+    96,
+    87
+   ],
+   "farger": 13
+  },
+  "mon_recursive_milk_shadow_sv_attack_3": {
+   "storlek": [
+    94,
+    79
+   ],
+   "farger": 13
+  },
+  "mon_recursive_milk_shadow_sv_attack_4": {
+   "storlek": [
+    82,
+    87
+   ],
+   "farger": 13
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.167
+}

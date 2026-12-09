@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_raggare_carl_battle_nv.png",
+ "rutor": {
+  "char_raggare_carl_battle_nv_ga_1": {
+   "storlek": [
+    48,
+    71
+   ],
+   "farger": 34
+  },
+  "char_raggare_carl_battle_nv_ga_2": {
+   "storlek": [
+    34,
+    59
+   ],
+   "farger": 35
+  },
+  "char_raggare_carl_battle_nv_ga_3": {
+   "storlek": [
+    32,
+    58
+   ],
+   "farger": 37
+  },
+  "char_raggare_carl_battle_nv_ga_4": {
+   "storlek": [
+    34,
+    59
+   ],
+   "farger": 40
+  },
+  "char_raggare_carl_battle_nv_idle": {
+   "storlek": [
+    27,
+    59
+   ],
+   "farger": 39
+  },
+  "char_raggare_carl_battle_nv_arbeta_1": {
+   "storlek": [
+    28,
+    59
+   ],
+   "farger": 35
+  },
+  "char_raggare_carl_battle_nv_arbeta_2": {
+   "storlek": [
+    28,
+    59
+   ],
+   "farger": 35
+  },
+  "char_raggare_carl_battle_nv_arbeta_3": {
+   "storlek": [
+    28,
+    59
+   ],
+   "farger": 36
+  },
+  "char_raggare_carl_battle_nv_arbeta_4": {
+   "storlek": [
+    26,
+    59
+   ],
+   "farger": 37
+  },
+  "char_raggare_carl_battle_nv_attack_1": {
+   "storlek": [
+    31,
+    59
+   ],
+   "farger": 37
+  },
+  "char_raggare_carl_battle_nv_attack_2": {
+   "storlek": [
+    39,
+    57
+   ],
+   "farger": 37
+  },
+  "char_raggare_carl_battle_nv_attack_3": {
+   "storlek": [
+    43,
+    58
+   ],
+   "farger": 38
+  },
+  "char_raggare_carl_battle_nv_attack_4": {
+   "storlek": [
+    32,
+    58
+   ],
+   "farger": 35
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.396
+}

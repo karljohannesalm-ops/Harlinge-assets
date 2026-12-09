@@ -1,0 +1,16 @@
+SHEET vx_ikon_item_icons_48x48_006
+NATIVE_W = 48, NATIVE_H = 48, SCALE = 5, GUTTER = 4, GRID = 6 columns x 2 rows = 12 cells, grid size = 1560 x 520 px (top-left of the image)
+ART_PIXEL = 5.0000
+Cells (row by row, left to right):
+r1c1 item_ab_sweep: Ability icon 48x48 for "Svep": a wide white crescent swoosh arc sweeping across the cell, drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).
+r1c2 item_ab_milk_break: Ability icon 48x48 for "Mjölkpaus": soft white milk droplets rising with small green plus signs (healing), drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).
+r1c3 item_ab_supply: Ability icon 48x48 for "Påfyllning": blue (#2196F3) arrows circling clockwise around a small white cog (faster recharge), drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).
+r1c4 item_ab_overtime: Ability icon 48x48 for "Övertid": a yellow clock face whose hands spin fast, with orange speed lines, drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).
+r1c5 item_ab_harvest: Ability icon 48x48 for "Skörd": golden wheat ears bursting out with small coin sparkles, drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).
+r1c6 item_ab_analyse: Ability icon 48x48 for "Analys": a cyan magnifying-glass reticle locking onto the centre with small grid lines, drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).
+r2c1 item_ab_calculate: Ability icon 48x48 for "Beräkning": small white plus, minus and equals signs orbiting a glowing cyan dot (no digits, no letters), drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).
+r2c2 item_ab_interrupt_theory: Ability icon 48x48 for "Motbevis": a white speech-bubble shape cracked by a jagged red line, drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).
+r2c3 item_ab_time_slow: Ability icon 48x48 for "Saktfart": a sepia-blue hourglass with slow drifting sand and a ring of stretched echo outlines, drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).
+r2c4 item_ab_scout: Ability icon 48x48 for "Spaning": a green compass needle spinning to point at the centre with a bright yellow crit spark, drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).
+r2c5 item_ab_shortcut: Ability icon 48x48 for "Genväg": a dashed white path line curving behind a target point with a puff at each end, drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).
+r2c6 item_ab_bait: Ability icon 48x48 for "Lockbete": small brown paradox dust clumps falling into a pile with a faint attracting swirl, drawn as a compact symbol that reads at 1x. One centred motif, no background plate, no frame (the engine draws the button).

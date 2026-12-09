@@ -1,0 +1,49 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_ab_sweep.png",
+ "rutor": {
+  "vfx_ab_sweep_1": {
+   "storlek": [
+    19,
+    18
+   ],
+   "farger": 2
+  },
+  "vfx_ab_sweep_2": {
+   "storlek": [
+    35,
+    34
+   ],
+   "farger": 2
+  },
+  "vfx_ab_sweep_3": {
+   "storlek": [
+    64,
+    60
+   ],
+   "farger": 2
+  },
+  "vfx_ab_sweep_4": {
+   "storlek": [
+    64,
+    60
+   ],
+   "farger": 2
+  },
+  "vfx_ab_sweep_5": {
+   "storlek": [
+    40,
+    59
+   ],
+   "farger": 3
+  },
+  "vfx_ab_sweep_6": {
+   "storlek": [
+    4,
+    57
+   ],
+   "farger": 2
+  }
+ },
+ "varningar": [],
+ "konstpixel": 7.312
+}

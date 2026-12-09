@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_death_sepia.png",
+ "rutor": {
+  "vfx_death_sepia_1": {
+   "storlek": [
+    27,
+    28
+   ],
+   "farger": 15
+  },
+  "vfx_death_sepia_2": {
+   "storlek": [
+    42,
+    36
+   ],
+   "farger": 19
+  },
+  "vfx_death_sepia_3": {
+   "storlek": [
+    60,
+    55
+   ],
+   "farger": 20
+  },
+  "vfx_death_sepia_4": {
+   "storlek": [
+    62,
+    50
+   ],
+   "farger": 16
+  },
+  "vfx_death_sepia_5": {
+   "storlek": [
+    58,
+    53
+   ],
+   "farger": 15
+  },
+  "vfx_death_sepia_6": {
+   "storlek": [
+    29,
+    19
+   ],
+   "farger": 14
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 7.0
+}

@@ -1,0 +1,28 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_producer_icons_48x48_001.png",
+ "rutor": {
+  "icon_res_moped": {
+   "storlek": [
+    41,
+    33
+   ],
+   "farger": 30
+  },
+  "icon_res_clion_1997": {
+   "storlek": [
+    47,
+    31
+   ],
+   "farger": 38
+  },
+  "icon_res_gas_station": {
+   "storlek": [
+    31,
+    38
+   ],
+   "farger": 27
+  }
+ },
+ "varningar": [],
+ "konstpixel": 9.0
+}

@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_mosquito_all_years_nv.png",
+ "rutor": {
+  "mon_mosquito_all_years_nv_idle": {
+   "storlek": [
+    45,
+    33
+   ],
+   "farger": 37
+  },
+  "mon_mosquito_all_years_nv_attack_1": {
+   "storlek": [
+    45,
+    32
+   ],
+   "farger": 35
+  },
+  "mon_mosquito_all_years_nv_attack_2": {
+   "storlek": [
+    44,
+    34
+   ],
+   "farger": 37
+  },
+  "mon_mosquito_all_years_nv_attack_3": {
+   "storlek": [
+    48,
+    35
+   ],
+   "farger": 35
+  },
+  "mon_mosquito_all_years_nv_attack_4": {
+   "storlek": [
+    45,
+    34
+   ],
+   "farger": 33
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.312
+}

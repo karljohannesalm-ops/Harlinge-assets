@@ -1,0 +1,37 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_tele_line.png",
+ "rutor": {
+  "vfx_tele_line_1": {
+   "storlek": [
+    33,
+    41
+   ],
+   "farger": 2
+  },
+  "vfx_tele_line_2": {
+   "storlek": [
+    21,
+    34
+   ],
+   "farger": 0
+  },
+  "vfx_tele_line_3": {
+   "storlek": [
+    30,
+    34
+   ],
+   "farger": 4
+  },
+  "vfx_tele_line_4": {
+   "storlek": [
+    31,
+    34
+   ],
+   "farger": 7
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 5.0
+}

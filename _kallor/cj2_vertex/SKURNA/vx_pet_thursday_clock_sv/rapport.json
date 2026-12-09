@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_pet_thursday_clock_sv.png",
+ "rutor": {
+  "pet_thursday_clock_sv_idle": {
+   "storlek": [
+    48,
+    1
+   ],
+   "farger": 2
+  },
+  "pet_thursday_clock_sv_attack_1": {
+   "storlek": [
+    7,
+    9
+   ],
+   "farger": 11
+  },
+  "pet_thursday_clock_sv_attack_2": {
+   "storlek": [
+    8,
+    10
+   ],
+   "farger": 16
+  },
+  "pet_thursday_clock_sv_attack_3": {
+   "storlek": [
+    8,
+    10
+   ],
+   "farger": 13
+  },
+  "pet_thursday_clock_sv_attack_4": {
+   "storlek": [
+    7,
+    9
+   ],
+   "farger": 12
+  }
+ },
+ "varningar": [
+  "modellen ritade 5 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 28.0
+}

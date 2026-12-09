@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_doll_cj0_head_hat_nv.png",
+ "rutor": {
+  "doll_cj0_head_hat_nv_idle": {
+   "storlek": [
+    43,
+    28
+   ],
+   "farger": 13
+  },
+  "doll_cj0_head_hat_nv_ga_1": {
+   "storlek": [
+    43,
+    30
+   ],
+   "farger": 13
+  },
+  "doll_cj0_head_hat_nv_ga_2": {
+   "storlek": [
+    43,
+    30
+   ],
+   "farger": 13
+  },
+  "doll_cj0_head_hat_nv_ga_3": {
+   "storlek": [
+    43,
+    30
+   ],
+   "farger": 13
+  },
+  "doll_cj0_head_hat_nv_ga_4": {
+   "storlek": [
+    43,
+    30
+   ],
+   "farger": 13
+  },
+  "doll_cj0_head_hat_nv_arbeta_1": {
+   "storlek": [
+    43,
+    30
+   ],
+   "farger": 13
+  },
+  "doll_cj0_head_hat_nv_arbeta_2": {
+   "storlek": [
+    43,
+    30
+   ],
+   "farger": 12
+  },
+  "doll_cj0_head_hat_nv_arbeta_3": {
+   "storlek": [
+    43,
+    30
+   ],
+   "farger": 14
+  },
+  "doll_cj0_head_hat_nv_arbeta_4": {
+   "storlek": [
+    43,
+    30
+   ],
+   "farger": 12
+  },
+  "doll_cj0_head_hat_nv_attack_1": {
+   "storlek": [
+    44,
+    28
+   ],
+   "farger": 12
+  },
+  "doll_cj0_head_hat_nv_attack_2": {
+   "storlek": [
+    44,
+    28
+   ],
+   "farger": 12
+  },
+  "doll_cj0_head_hat_nv_attack_3": {
+   "storlek": [
+    44,
+    28
+   ],
+   "farger": 12
+  },
+  "doll_cj0_head_hat_nv_attack_4": {
+   "storlek": [
+    44,
+    28
+   ],
+   "farger": 12
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.0
+}

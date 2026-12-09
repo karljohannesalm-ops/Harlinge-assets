@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_milk_priest_sv.png",
+ "rutor": {
+  "mon_milk_priest_sv_idle": {
+   "storlek": [
+    33,
+    53
+   ],
+   "farger": 20
+  },
+  "mon_milk_priest_sv_attack_1": {
+   "storlek": [
+    35,
+    51
+   ],
+   "farger": 22
+  },
+  "mon_milk_priest_sv_attack_2": {
+   "storlek": [
+    39,
+    50
+   ],
+   "farger": 20
+  },
+  "mon_milk_priest_sv_attack_3": {
+   "storlek": [
+    48,
+    50
+   ],
+   "farger": 19
+  },
+  "mon_milk_priest_sv_attack_4": {
+   "storlek": [
+    34,
+    51
+   ],
+   "farger": 21
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.5
+}

@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_pet_calf_1847_nv.png",
+ "rutor": {
+  "pet_calf_1847_nv_idle": {
+   "storlek": [
+    48,
+    3
+   ],
+   "farger": 9
+  },
+  "pet_calf_1847_nv_attack_1": {
+   "storlek": [
+    5,
+    3
+   ],
+   "farger": 4
+  },
+  "pet_calf_1847_nv_attack_2": {
+   "storlek": [
+    6,
+    3
+   ],
+   "farger": 3
+  },
+  "pet_calf_1847_nv_attack_3": {
+   "storlek": [
+    8,
+    3
+   ],
+   "farger": 5
+  },
+  "pet_calf_1847_nv_attack_4": {
+   "storlek": [
+    6,
+    3
+   ],
+   "farger": 3
+  }
+ },
+ "varningar": [
+  "modellen ritade 5 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 7.146
+}

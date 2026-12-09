@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_odometer_wolf_nv.png",
+ "rutor": {
+  "mon_odometer_wolf_nv_idle": {
+   "storlek": [
+    72,
+    16
+   ],
+   "farger": 10
+  },
+  "mon_odometer_wolf_nv_attack_1": {
+   "storlek": [
+    18,
+    3
+   ],
+   "farger": 4
+  },
+  "mon_odometer_wolf_nv_attack_2": {
+   "storlek": [
+    18,
+    3
+   ],
+   "farger": 4
+  },
+  "mon_odometer_wolf_nv_attack_3": {
+   "storlek": [
+    18,
+    4
+   ],
+   "farger": 3
+  },
+  "mon_odometer_wolf_nv_attack_4": {
+   "storlek": [
+    18,
+    3
+   ],
+   "farger": 3
+  }
+ },
+ "varningar": [
+  "modellen ritade 3 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 18.625
+}

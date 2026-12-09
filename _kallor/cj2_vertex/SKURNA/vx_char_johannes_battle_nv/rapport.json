@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_johannes_battle_nv.png",
+ "rutor": {
+  "char_johannes_battle_nv_ga_1": {
+   "storlek": [
+    34,
+    66
+   ],
+   "farger": 36
+  },
+  "char_johannes_battle_nv_ga_2": {
+   "storlek": [
+    32,
+    69
+   ],
+   "farger": 41
+  },
+  "char_johannes_battle_nv_ga_3": {
+   "storlek": [
+    34,
+    68
+   ],
+   "farger": 40
+  },
+  "char_johannes_battle_nv_ga_4": {
+   "storlek": [
+    32,
+    68
+   ],
+   "farger": 38
+  },
+  "char_johannes_battle_nv_idle": {
+   "storlek": [
+    34,
+    67
+   ],
+   "farger": 40
+  },
+  "char_johannes_battle_nv_arbeta_1": {
+   "storlek": [
+    33,
+    66
+   ],
+   "farger": 39
+  },
+  "char_johannes_battle_nv_arbeta_2": {
+   "storlek": [
+    32,
+    66
+   ],
+   "farger": 37
+  },
+  "char_johannes_battle_nv_arbeta_3": {
+   "storlek": [
+    32,
+    66
+   ],
+   "farger": 40
+  },
+  "char_johannes_battle_nv_arbeta_4": {
+   "storlek": [
+    32,
+    66
+   ],
+   "farger": 37
+  },
+  "char_johannes_battle_nv_attack_1": {
+   "storlek": [
+    38,
+    66
+   ],
+   "farger": 37
+  },
+  "char_johannes_battle_nv_attack_2": {
+   "storlek": [
+    36,
+    65
+   ],
+   "farger": 37
+  },
+  "char_johannes_battle_nv_attack_3": {
+   "storlek": [
+    40,
+    65
+   ],
+   "farger": 39
+  },
+  "char_johannes_battle_nv_attack_4": {
+   "storlek": [
+    36,
+    64
+   ],
+   "farger": 41
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.0
+}

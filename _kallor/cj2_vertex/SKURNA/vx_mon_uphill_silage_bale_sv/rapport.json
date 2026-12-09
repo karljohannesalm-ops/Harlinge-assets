@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_uphill_silage_bale_sv.png",
+ "rutor": {
+  "mon_uphill_silage_bale_sv_idle": {
+   "storlek": [
+    86,
+    82
+   ],
+   "farger": 16
+  },
+  "mon_uphill_silage_bale_sv_attack_1": {
+   "storlek": [
+    84,
+    89
+   ],
+   "farger": 14
+  },
+  "mon_uphill_silage_bale_sv_attack_2": {
+   "storlek": [
+    87,
+    84
+   ],
+   "farger": 14
+  },
+  "mon_uphill_silage_bale_sv_attack_3": {
+   "storlek": [
+    86,
+    85
+   ],
+   "farger": 14
+  },
+  "mon_uphill_silage_bale_sv_attack_4": {
+   "storlek": [
+    86,
+    83
+   ],
+   "farger": 14
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.0
+}

@@ -1,0 +1,17 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_doc_source_code.png",
+ "rutor": {
+  "doc_source_code": {
+   "storlek": [
+    7,
+    3
+   ],
+   "farger": 1
+  }
+ },
+ "varningar": [
+  "modellen ritade 4 rader, beställt 1: de första som passar togs"
+ ],
+ "fel": "bara 0% magenta: bakgrunden är inte #FF00FF",
+ "konstpixel": 5.0
+}

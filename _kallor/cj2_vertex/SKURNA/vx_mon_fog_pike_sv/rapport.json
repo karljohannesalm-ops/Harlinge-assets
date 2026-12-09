@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_fog_pike_sv.png",
+ "rutor": {
+  "mon_fog_pike_sv_idle": {
+   "storlek": [
+    61,
+    68
+   ],
+   "farger": 20
+  },
+  "mon_fog_pike_sv_attack_1": {
+   "storlek": [
+    54,
+    72
+   ],
+   "farger": 20
+  },
+  "mon_fog_pike_sv_attack_2": {
+   "storlek": [
+    63,
+    61
+   ],
+   "farger": 20
+  },
+  "mon_fog_pike_sv_attack_3": {
+   "storlek": [
+    66,
+    64
+   ],
+   "farger": 21
+  },
+  "mon_fog_pike_sv_attack_4": {
+   "storlek": [
+    62,
+    68
+   ],
+   "farger": 20
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.111
+}

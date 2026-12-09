@@ -1,0 +1,28 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_stopclock_carl_portrait.png",
+ "rutor": {
+  "char_stopclock_carl_portrait_neutral": {
+   "storlek": [
+    96,
+    53
+   ],
+   "farger": 40
+  },
+  "char_stopclock_carl_portrait_talar_1": {
+   "storlek": [
+    43,
+    53
+   ],
+   "farger": 38
+  },
+  "char_stopclock_carl_portrait_talar_2": {
+   "storlek": [
+    43,
+    53
+   ],
+   "farger": 40
+  }
+ },
+ "varningar": [],
+ "konstpixel": 9.542
+}

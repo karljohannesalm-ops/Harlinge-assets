@@ -1,0 +1,84 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_boss_selfdeclaring_clerk.png",
+ "rutor": {
+  "boss_selfdeclaring_clerk_idle": {
+   "storlek": [
+    109,
+    122
+   ],
+   "farger": 28
+  },
+  "boss_selfdeclaring_clerk_attack_1": {
+   "storlek": [
+    113,
+    128
+   ],
+   "farger": 28
+  },
+  "boss_selfdeclaring_clerk_attack_2": {
+   "storlek": [
+    100,
+    123
+   ],
+   "farger": 29
+  },
+  "boss_selfdeclaring_clerk_attack_3": {
+   "storlek": [
+    99,
+    124
+   ],
+   "farger": 29
+  },
+  "boss_selfdeclaring_clerk_attack_4": {
+   "storlek": [
+    112,
+    113
+   ],
+   "farger": 28
+  },
+  "boss_selfdeclaring_clerk_attack_5": {
+   "storlek": [
+    89,
+    115
+   ],
+   "farger": 27
+  },
+  "boss_selfdeclaring_clerk_attack_6": {
+   "storlek": [
+    109,
+    128
+   ],
+   "farger": 27
+  },
+  "boss_selfdeclaring_clerk_fasbyte_1": {
+   "storlek": [
+    110,
+    123
+   ],
+   "farger": 29
+  },
+  "boss_selfdeclaring_clerk_fasbyte_2": {
+   "storlek": [
+    112,
+    123
+   ],
+   "farger": 22
+  },
+  "boss_selfdeclaring_clerk_fasbyte_3": {
+   "storlek": [
+    114,
+    125
+   ],
+   "farger": 29
+  },
+  "boss_selfdeclaring_clerk_fasbyte_4": {
+   "storlek": [
+    111,
+    124
+   ],
+   "farger": 29
+  }
+ },
+ "varningar": [],
+ "konstpixel": 3.836
+}

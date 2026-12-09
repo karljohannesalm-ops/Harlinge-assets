@@ -1,0 +1,28 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_next_cj_portrait.png",
+ "rutor": {
+  "char_next_cj_portrait_neutral": {
+   "storlek": [
+    94,
+    96
+   ],
+   "farger": 6
+  },
+  "char_next_cj_portrait_talar_1": {
+   "storlek": [
+    80,
+    92
+   ],
+   "farger": 3
+  },
+  "char_next_cj_portrait_talar_2": {
+   "storlek": [
+    80,
+    92
+   ],
+   "farger": 4
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.125
+}

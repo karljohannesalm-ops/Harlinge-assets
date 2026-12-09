@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_milk_king_battle_nv.png",
+ "rutor": {
+  "char_milk_king_battle_nv_ga_1": {
+   "storlek": [
+    42,
+    56
+   ],
+   "farger": 44
+  },
+  "char_milk_king_battle_nv_ga_2": {
+   "storlek": [
+    34,
+    56
+   ],
+   "farger": 37
+  },
+  "char_milk_king_battle_nv_ga_3": {
+   "storlek": [
+    42,
+    57
+   ],
+   "farger": 38
+  },
+  "char_milk_king_battle_nv_ga_4": {
+   "storlek": [
+    35,
+    57
+   ],
+   "farger": 41
+  },
+  "char_milk_king_battle_nv_idle": {
+   "storlek": [
+    42,
+    56
+   ],
+   "farger": 41
+  },
+  "char_milk_king_battle_nv_arbeta_1": {
+   "storlek": [
+    41,
+    55
+   ],
+   "farger": 39
+  },
+  "char_milk_king_battle_nv_arbeta_2": {
+   "storlek": [
+    41,
+    54
+   ],
+   "farger": 41
+  },
+  "char_milk_king_battle_nv_arbeta_3": {
+   "storlek": [
+    40,
+    59
+   ],
+   "farger": 45
+  },
+  "char_milk_king_battle_nv_arbeta_4": {
+   "storlek": [
+    37,
+    54
+   ],
+   "farger": 39
+  },
+  "char_milk_king_battle_nv_attack_1": {
+   "storlek": [
+    41,
+    55
+   ],
+   "farger": 41
+  },
+  "char_milk_king_battle_nv_attack_2": {
+   "storlek": [
+    48,
+    53
+   ],
+   "farger": 44
+  },
+  "char_milk_king_battle_nv_attack_3": {
+   "storlek": [
+    48,
+    53
+   ],
+   "farger": 40
+  },
+  "char_milk_king_battle_nv_attack_4": {
+   "storlek": [
+    30,
+    54
+   ],
+   "farger": 40
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.229
+}

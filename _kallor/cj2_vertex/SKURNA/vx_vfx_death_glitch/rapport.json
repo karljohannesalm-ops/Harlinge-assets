@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_death_glitch.png",
+ "rutor": {
+  "vfx_death_glitch_1": {
+   "storlek": [
+    50,
+    64
+   ],
+   "farger": 5
+  },
+  "vfx_death_glitch_2": {
+   "storlek": [
+    50,
+    64
+   ],
+   "farger": 5
+  },
+  "vfx_death_glitch_3": {
+   "storlek": [
+    50,
+    64
+   ],
+   "farger": 10
+  },
+  "vfx_death_glitch_4": {
+   "storlek": [
+    50,
+    64
+   ],
+   "farger": 9
+  },
+  "vfx_death_glitch_5": {
+   "storlek": [
+    51,
+    64
+   ],
+   "farger": 9
+  },
+  "vfx_death_glitch_6": {
+   "storlek": [
+    50,
+    64
+   ],
+   "farger": 6
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 9.906
+}

@@ -1,0 +1,28 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_dreamguard_carl_portrait.png",
+ "rutor": {
+  "char_dreamguard_carl_portrait_neutral": {
+   "storlek": [
+    45,
+    47
+   ],
+   "farger": 32
+  },
+  "char_dreamguard_carl_portrait_talar_1": {
+   "storlek": [
+    45,
+    47
+   ],
+   "farger": 32
+  },
+  "char_dreamguard_carl_portrait_talar_2": {
+   "storlek": [
+    45,
+    47
+   ],
+   "farger": 28
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.0
+}

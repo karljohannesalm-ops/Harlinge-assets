@@ -1,0 +1,21 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_bld_gas_station_1997.png",
+ "rutor": {
+  "bld_gas_station_1997_dag": {
+   "storlek": [
+    256,
+    191
+   ],
+   "farger": 55
+  },
+  "bld_gas_station_1997_ljus": {
+   "storlek": [
+    256,
+    181
+   ],
+   "farger": 45
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.262
+}

@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_doll_cj0_legs_breeches_sv.png",
+ "rutor": {
+  "doll_cj0_legs_breeches_sv_idle": {
+   "storlek": [
+    22,
+    44
+   ],
+   "farger": 11
+  },
+  "doll_cj0_legs_breeches_sv_ga_1": {
+   "storlek": [
+    24,
+    40
+   ],
+   "farger": 11
+  },
+  "doll_cj0_legs_breeches_sv_ga_2": {
+   "storlek": [
+    17,
+    40
+   ],
+   "farger": 10
+  },
+  "doll_cj0_legs_breeches_sv_ga_3": {
+   "storlek": [
+    23,
+    40
+   ],
+   "farger": 10
+  },
+  "doll_cj0_legs_breeches_sv_ga_4": {
+   "storlek": [
+    17,
+    40
+   ],
+   "farger": 11
+  },
+  "doll_cj0_legs_breeches_sv_arbeta_1": {
+   "storlek": [
+    20,
+    38
+   ],
+   "farger": 11
+  },
+  "doll_cj0_legs_breeches_sv_arbeta_2": {
+   "storlek": [
+    21,
+    38
+   ],
+   "farger": 10
+  },
+  "doll_cj0_legs_breeches_sv_arbeta_3": {
+   "storlek": [
+    21,
+    38
+   ],
+   "farger": 10
+  },
+  "doll_cj0_legs_breeches_sv_arbeta_4": {
+   "storlek": [
+    20,
+    38
+   ],
+   "farger": 10
+  },
+  "doll_cj0_legs_breeches_sv_attack_1": {
+   "storlek": [
+    29,
+    37
+   ],
+   "farger": 10
+  },
+  "doll_cj0_legs_breeches_sv_attack_2": {
+   "storlek": [
+    32,
+    34
+   ],
+   "farger": 9
+  },
+  "doll_cj0_legs_breeches_sv_attack_3": {
+   "storlek": [
+    34,
+    33
+   ],
+   "farger": 11
+  },
+  "doll_cj0_legs_breeches_sv_attack_4": {
+   "storlek": [
+    31,
+    34
+   ],
+   "farger": 10
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.0
+}

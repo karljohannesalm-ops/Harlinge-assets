@@ -1,0 +1,56 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_021.png",
+ "rutor": {
+  "item_cons_knackebrod": {
+   "storlek": [
+    24,
+    24
+   ],
+   "farger": 16
+  },
+  "item_cons_pike_balls": {
+   "storlek": [
+    24,
+    24
+   ],
+   "farger": 17
+  },
+  "item_cons_mirror_fish": {
+   "storlek": [
+    24,
+    23
+   ],
+   "farger": 29
+  },
+  "item_cons_pea_soup": {
+   "storlek": [
+    23,
+    24
+   ],
+   "farger": 30
+  },
+  "item_cons_memory_porridge": {
+   "storlek": [
+    21,
+    23
+   ],
+   "farger": 13
+  },
+  "item_cons_reflection_soup": {
+   "storlek": [
+    23,
+    21
+   ],
+   "farger": 22
+  },
+  "item_cons_recursive_pasta": {
+   "storlek": [
+    48,
+    25
+   ],
+   "farger": 38
+  }
+ },
+ "varningar": [],
+ "konstpixel": 13.021
+}

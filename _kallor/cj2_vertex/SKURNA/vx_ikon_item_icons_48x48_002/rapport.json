@@ -1,0 +1,91 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_002.png",
+ "rutor": {
+  "item_set_milk_order_body": {
+   "storlek": [
+    32,
+    48
+   ],
+   "farger": 13
+  },
+  "item_set_milk_order_legs": {
+   "storlek": [
+    30,
+    47
+   ],
+   "farger": 12
+  },
+  "item_set_milk_order_feet": {
+   "storlek": [
+    38,
+    27
+   ],
+   "farger": 12
+  },
+  "item_set_milk_order_hands": {
+   "storlek": [
+    39,
+    29
+   ],
+   "farger": 12
+  },
+  "item_set_1997_head": {
+   "storlek": [
+    36,
+    27
+   ],
+   "farger": 12
+  },
+  "item_set_1997_body": {
+   "storlek": [
+    38,
+    37
+   ],
+   "farger": 7
+  },
+  "item_set_1997_legs": {
+   "storlek": [
+    29,
+    44
+   ],
+   "farger": 8
+  },
+  "item_set_1997_feet": {
+   "storlek": [
+    38,
+    27
+   ],
+   "farger": 12
+  },
+  "item_set_1997_hands": {
+   "storlek": [
+    38,
+    29
+   ],
+   "farger": 9
+  },
+  "item_set_1847_body": {
+   "storlek": [
+    38,
+    42
+   ],
+   "farger": 17
+  },
+  "item_set_1847_legs": {
+   "storlek": [
+    30,
+    43
+   ],
+   "farger": 14
+  },
+  "item_set_1847_feet": {
+   "storlek": [
+    39,
+    25
+   ],
+   "farger": 20
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.104
+}

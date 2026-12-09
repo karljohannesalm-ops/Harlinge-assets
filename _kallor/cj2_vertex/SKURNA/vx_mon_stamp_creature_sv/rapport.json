@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_stamp_creature_sv.png",
+ "rutor": {
+  "mon_stamp_creature_sv_idle": {
+   "storlek": [
+    30,
+    44
+   ],
+   "farger": 13
+  },
+  "mon_stamp_creature_sv_attack_1": {
+   "storlek": [
+    28,
+    40
+   ],
+   "farger": 14
+  },
+  "mon_stamp_creature_sv_attack_2": {
+   "storlek": [
+    42,
+    34
+   ],
+   "farger": 19
+  },
+  "mon_stamp_creature_sv_attack_3": {
+   "storlek": [
+    34,
+    39
+   ],
+   "farger": 13
+  },
+  "mon_stamp_creature_sv_attack_4": {
+   "storlek": [
+    30,
+    44
+   ],
+   "farger": 12
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.0
+}

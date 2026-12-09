@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_recursion_carl_battle_sv.png",
+ "rutor": {
+  "char_recursion_carl_battle_sv_idle": {
+   "storlek": [
+    45,
+    72
+   ],
+   "farger": 37
+  },
+  "char_recursion_carl_battle_sv_ga_1": {
+   "storlek": [
+    44,
+    72
+   ],
+   "farger": 35
+  },
+  "char_recursion_carl_battle_sv_ga_2": {
+   "storlek": [
+    44,
+    71
+   ],
+   "farger": 37
+  },
+  "char_recursion_carl_battle_sv_ga_3": {
+   "storlek": [
+    44,
+    72
+   ],
+   "farger": 38
+  },
+  "char_recursion_carl_battle_sv_ga_4": {
+   "storlek": [
+    45,
+    71
+   ],
+   "farger": 37
+  },
+  "char_recursion_carl_battle_sv_arbeta_1": {
+   "storlek": [
+    44,
+    72
+   ],
+   "farger": 38
+  },
+  "char_recursion_carl_battle_sv_arbeta_2": {
+   "storlek": [
+    44,
+    72
+   ],
+   "farger": 36
+  },
+  "char_recursion_carl_battle_sv_arbeta_3": {
+   "storlek": [
+    44,
+    72
+   ],
+   "farger": 39
+  },
+  "char_recursion_carl_battle_sv_arbeta_4": {
+   "storlek": [
+    44,
+    72
+   ],
+   "farger": 36
+  },
+  "char_recursion_carl_battle_sv_attack_1": {
+   "storlek": [
+    46,
+    71
+   ],
+   "farger": 35
+  },
+  "char_recursion_carl_battle_sv_attack_2": {
+   "storlek": [
+    48,
+    70
+   ],
+   "farger": 35
+  },
+  "char_recursion_carl_battle_sv_attack_3": {
+   "storlek": [
+    48,
+    70
+   ],
+   "farger": 35
+  },
+  "char_recursion_carl_battle_sv_attack_4": {
+   "storlek": [
+    45,
+    71
+   ],
+   "farger": 37
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.083
+}

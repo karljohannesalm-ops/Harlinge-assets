@@ -1,0 +1,84 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_terrain_tiles_64x48_001.png",
+ "rutor": {
+  "tile_grass_gravel_00": {
+   "storlek": [
+    51,
+    47
+   ],
+   "farger": 16
+  },
+  "tile_grass_gravel_15": {
+   "storlek": [
+    52,
+    46
+   ],
+   "farger": 16
+  },
+  "tile_grass_field_15": {
+   "storlek": [
+    52,
+    46
+   ],
+   "farger": 8
+  },
+  "tile_grass_asphalt_15": {
+   "storlek": [
+    51,
+    46
+   ],
+   "farger": 15
+  },
+  "tile_grass_var_1": {
+   "storlek": [
+    51,
+    46
+   ],
+   "farger": 18
+  },
+  "tile_grass_var_2": {
+   "storlek": [
+    51,
+    46
+   ],
+   "farger": 14
+  },
+  "tile_grass_var_3": {
+   "storlek": [
+    52,
+    48
+   ],
+   "farger": 17
+  },
+  "tile_gravel_var_1": {
+   "storlek": [
+    52,
+    46
+   ],
+   "farger": 12
+  },
+  "tile_gravel_var_2": {
+   "storlek": [
+    51,
+    46
+   ],
+   "farger": 14
+  },
+  "tile_asphalt_line_h": {
+   "storlek": [
+    51,
+    46
+   ],
+   "farger": 13
+  },
+  "tile_asphalt_line_v": {
+   "storlek": [
+    51,
+    45
+   ],
+   "farger": 13
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.125
+}

@@ -1,0 +1,84 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_boss_hydro_apostle.png",
+ "rutor": {
+  "boss_hydro_apostle_idle": {
+   "storlek": [
+    89,
+    112
+   ],
+   "farger": 26
+  },
+  "boss_hydro_apostle_attack_1": {
+   "storlek": [
+    105,
+    111
+   ],
+   "farger": 29
+  },
+  "boss_hydro_apostle_attack_2": {
+   "storlek": [
+    111,
+    107
+   ],
+   "farger": 28
+  },
+  "boss_hydro_apostle_attack_3": {
+   "storlek": [
+    112,
+    107
+   ],
+   "farger": 29
+  },
+  "boss_hydro_apostle_attack_4": {
+   "storlek": [
+    115,
+    109
+   ],
+   "farger": 27
+  },
+  "boss_hydro_apostle_attack_5": {
+   "storlek": [
+    114,
+    123
+   ],
+   "farger": 28
+  },
+  "boss_hydro_apostle_attack_6": {
+   "storlek": [
+    88,
+    107
+   ],
+   "farger": 28
+  },
+  "boss_hydro_apostle_fasbyte_1": {
+   "storlek": [
+    89,
+    112
+   ],
+   "farger": 28
+  },
+  "boss_hydro_apostle_fasbyte_2": {
+   "storlek": [
+    128,
+    115
+   ],
+   "farger": 27
+  },
+  "boss_hydro_apostle_fasbyte_3": {
+   "storlek": [
+    97,
+    118
+   ],
+   "farger": 3
+  },
+  "boss_hydro_apostle_fasbyte_4": {
+   "storlek": [
+    128,
+    122
+   ],
+   "farger": 26
+  }
+ },
+ "varningar": [],
+ "konstpixel": 3.555
+}

@@ -1,0 +1,15 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_bg_bedroom.png",
+ "rutor": {
+  "bg_bedroom": {
+   "storlek": [
+    268,
+    480
+   ],
+   "farger": 41
+  }
+ },
+ "varningar": [],
+ "fel": "bara 0% magenta: bakgrunden är inte #FF00FF",
+ "konstpixel": 5.733
+}

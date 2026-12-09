@@ -1,0 +1,91 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_006.png",
+ "rutor": {
+  "item_ab_sweep": {
+   "storlek": [
+    41,
+    41
+   ],
+   "farger": 13
+  },
+  "item_ab_milk_break": {
+   "storlek": [
+    36,
+    41
+   ],
+   "farger": 17
+  },
+  "item_ab_supply": {
+   "storlek": [
+    40,
+    40
+   ],
+   "farger": 22
+  },
+  "item_ab_overtime": {
+   "storlek": [
+    43,
+    33
+   ],
+   "farger": 27
+  },
+  "item_ab_harvest": {
+   "storlek": [
+    40,
+    41
+   ],
+   "farger": 25
+  },
+  "item_ab_analyse": {
+   "storlek": [
+    40,
+    41
+   ],
+   "farger": 14
+  },
+  "item_ab_calculate": {
+   "storlek": [
+    35,
+    36
+   ],
+   "farger": 21
+  },
+  "item_ab_interrupt_theory": {
+   "storlek": [
+    40,
+    36
+   ],
+   "farger": 22
+  },
+  "item_ab_time_slow": {
+   "storlek": [
+    41,
+    39
+   ],
+   "farger": 30
+  },
+  "item_ab_scout": {
+   "storlek": [
+    40,
+    41
+   ],
+   "farger": 25
+  },
+  "item_ab_shortcut": {
+   "storlek": [
+    40,
+    41
+   ],
+   "farger": 15
+  },
+  "item_ab_bait": {
+   "storlek": [
+    37,
+    41
+   ],
+   "farger": 19
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.0
+}

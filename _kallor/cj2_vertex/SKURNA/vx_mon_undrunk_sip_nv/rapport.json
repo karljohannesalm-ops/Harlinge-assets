@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_undrunk_sip_nv.png",
+ "rutor": {
+  "mon_undrunk_sip_nv_idle": {
+   "storlek": [
+    27,
+    28
+   ],
+   "farger": 11
+  },
+  "mon_undrunk_sip_nv_attack_1": {
+   "storlek": [
+    30,
+    29
+   ],
+   "farger": 12
+  },
+  "mon_undrunk_sip_nv_attack_2": {
+   "storlek": [
+    36,
+    28
+   ],
+   "farger": 13
+  },
+  "mon_undrunk_sip_nv_attack_3": {
+   "storlek": [
+    30,
+    29
+   ],
+   "farger": 11
+  },
+  "mon_undrunk_sip_nv_attack_4": {
+   "storlek": [
+    28,
+    28
+   ],
+   "farger": 12
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.0
+}

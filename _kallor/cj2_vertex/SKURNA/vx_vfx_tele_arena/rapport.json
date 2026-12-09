@@ -1,0 +1,37 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_tele_arena.png",
+ "rutor": {
+  "vfx_tele_arena_1": {
+   "storlek": [
+    30,
+    31
+   ],
+   "farger": 9
+  },
+  "vfx_tele_arena_2": {
+   "storlek": [
+    31,
+    31
+   ],
+   "farger": 10
+  },
+  "vfx_tele_arena_3": {
+   "storlek": [
+    30,
+    31
+   ],
+   "farger": 13
+  },
+  "vfx_tele_arena_4": {
+   "storlek": [
+    30,
+    31
+   ],
+   "farger": 21
+  }
+ },
+ "varningar": [
+  "modellen ritade 3 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 5.0
+}

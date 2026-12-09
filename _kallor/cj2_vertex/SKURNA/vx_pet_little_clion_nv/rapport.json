@@ -1,0 +1,27 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_pet_little_clion_nv.png",
+ "rutor": {
+  "pet_little_clion_nv_idle": {
+   "storlek": [
+    44,
+    35
+   ],
+   "farger": 20
+  },
+  "pet_little_clion_nv_attack_1": {
+   "fel": "hittade 2 rader med [1, 3] motiv, beställt [1, 4]: modellen ritade fel antal, rita om bilden"
+  },
+  "pet_little_clion_nv_attack_2": {
+   "fel": "hittade 2 rader med [1, 3] motiv, beställt [1, 4]: modellen ritade fel antal, rita om bilden"
+  },
+  "pet_little_clion_nv_attack_3": {
+   "fel": "hittade 2 rader med [1, 3] motiv, beställt [1, 4]: modellen ritade fel antal, rita om bilden"
+  },
+  "pet_little_clion_nv_attack_4": {
+   "fel": "hittade 2 rader med [1, 3] motiv, beställt [1, 4]: modellen ritade fel antal, rita om bilden"
+  }
+ },
+ "varningar": [],
+ "fel": "hittade 2 rader med [1, 3] motiv, beställt [1, 4]: modellen ritade fel antal, rita om bilden",
+ "konstpixel": 6.0
+}

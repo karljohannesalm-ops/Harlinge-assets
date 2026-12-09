@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_backdated_clerk_nv.png",
+ "rutor": {
+  "mon_backdated_clerk_nv_idle": {
+   "storlek": [
+    28,
+    68
+   ],
+   "farger": 27
+  },
+  "mon_backdated_clerk_nv_attack_1": {
+   "storlek": [
+    39,
+    69
+   ],
+   "farger": 25
+  },
+  "mon_backdated_clerk_nv_attack_2": {
+   "storlek": [
+    44,
+    69
+   ],
+   "farger": 26
+  },
+  "mon_backdated_clerk_nv_attack_3": {
+   "storlek": [
+    46,
+    69
+   ],
+   "farger": 26
+  },
+  "mon_backdated_clerk_nv_attack_4": {
+   "storlek": [
+    31,
+    69
+   ],
+   "farger": 23
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.0
+}

@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_pensioner_carl_battle_nv.png",
+ "rutor": {
+  "char_pensioner_carl_battle_nv_ga_1": {
+   "storlek": [
+    30,
+    57
+   ],
+   "farger": 29
+  },
+  "char_pensioner_carl_battle_nv_ga_2": {
+   "storlek": [
+    26,
+    57
+   ],
+   "farger": 31
+  },
+  "char_pensioner_carl_battle_nv_ga_3": {
+   "storlek": [
+    31,
+    57
+   ],
+   "farger": 31
+  },
+  "char_pensioner_carl_battle_nv_ga_4": {
+   "storlek": [
+    26,
+    57
+   ],
+   "farger": 30
+  },
+  "char_pensioner_carl_battle_nv_idle": {
+   "storlek": [
+    30,
+    58
+   ],
+   "farger": 33
+  },
+  "char_pensioner_carl_battle_nv_arbeta_1": {
+   "storlek": [
+    31,
+    59
+   ],
+   "farger": 31
+  },
+  "char_pensioner_carl_battle_nv_arbeta_2": {
+   "storlek": [
+    32,
+    59
+   ],
+   "farger": 32
+  },
+  "char_pensioner_carl_battle_nv_arbeta_3": {
+   "storlek": [
+    35,
+    59
+   ],
+   "farger": 30
+  },
+  "char_pensioner_carl_battle_nv_arbeta_4": {
+   "storlek": [
+    31,
+    59
+   ],
+   "farger": 30
+  },
+  "char_pensioner_carl_battle_nv_attack_1": {
+   "storlek": [
+    35,
+    59
+   ],
+   "farger": 29
+  },
+  "char_pensioner_carl_battle_nv_attack_2": {
+   "storlek": [
+    42,
+    59
+   ],
+   "farger": 29
+  },
+  "char_pensioner_carl_battle_nv_attack_3": {
+   "storlek": [
+    48,
+    59
+   ],
+   "farger": 30
+  },
+  "char_pensioner_carl_battle_nv_attack_4": {
+   "storlek": [
+    30,
+    59
+   ],
+   "farger": 29
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.333
+}

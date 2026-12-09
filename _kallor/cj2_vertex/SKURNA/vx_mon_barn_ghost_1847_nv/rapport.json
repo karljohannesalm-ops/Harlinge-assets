@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_barn_ghost_1847_nv.png",
+ "rutor": {
+  "mon_barn_ghost_1847_nv_idle": {
+   "storlek": [
+    32,
+    60
+   ],
+   "farger": 20
+  },
+  "mon_barn_ghost_1847_nv_attack_1": {
+   "storlek": [
+    40,
+    66
+   ],
+   "farger": 22
+  },
+  "mon_barn_ghost_1847_nv_attack_2": {
+   "storlek": [
+    45,
+    56
+   ],
+   "farger": 21
+  },
+  "mon_barn_ghost_1847_nv_attack_3": {
+   "storlek": [
+    42,
+    67
+   ],
+   "farger": 21
+  },
+  "mon_barn_ghost_1847_nv_attack_4": {
+   "storlek": [
+    41,
+    57
+   ],
+   "farger": 19
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.0
+}

@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_stream_spirit_sv.png",
+ "rutor": {
+  "mon_stream_spirit_sv_idle": {
+   "storlek": [
+    45,
+    94
+   ],
+   "farger": 33
+  },
+  "mon_stream_spirit_sv_attack_1": {
+   "storlek": [
+    76,
+    6
+   ],
+   "farger": 2
+  },
+  "mon_stream_spirit_sv_attack_2": {
+   "storlek": [
+    23,
+    5
+   ],
+   "farger": 2
+  },
+  "mon_stream_spirit_sv_attack_3": {
+   "storlek": [
+    23,
+    5
+   ],
+   "farger": 3
+  },
+  "mon_stream_spirit_sv_attack_4": {
+   "storlek": [
+    23,
+    5
+   ],
+   "farger": 2
+  }
+ },
+ "varningar": [
+  "modellen ritade 4 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 6.0
+}

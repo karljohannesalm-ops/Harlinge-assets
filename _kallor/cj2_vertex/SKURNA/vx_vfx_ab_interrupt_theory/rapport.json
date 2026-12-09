@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_ab_interrupt_theory.png",
+ "rutor": {
+  "vfx_ab_interrupt_theory_1": {
+   "storlek": [
+    28,
+    28
+   ],
+   "farger": 22
+  },
+  "vfx_ab_interrupt_theory_2": {
+   "storlek": [
+    31,
+    32
+   ],
+   "farger": 24
+  },
+  "vfx_ab_interrupt_theory_3": {
+   "storlek": [
+    51,
+    53
+   ],
+   "farger": 26
+  },
+  "vfx_ab_interrupt_theory_4": {
+   "storlek": [
+    62,
+    63
+   ],
+   "farger": 29
+  },
+  "vfx_ab_interrupt_theory_5": {
+   "storlek": [
+    53,
+    56
+   ],
+   "farger": 15
+  },
+  "vfx_ab_interrupt_theory_6": {
+   "storlek": [
+    15,
+    47
+   ],
+   "farger": 2
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 7.0
+}

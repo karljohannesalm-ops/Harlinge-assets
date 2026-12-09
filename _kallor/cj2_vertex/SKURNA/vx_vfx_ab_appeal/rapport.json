@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_ab_appeal.png",
+ "rutor": {
+  "vfx_ab_appeal_1": {
+   "storlek": [
+    8,
+    8
+   ],
+   "farger": 7
+  },
+  "vfx_ab_appeal_2": {
+   "storlek": [
+    15,
+    22
+   ],
+   "farger": 11
+  },
+  "vfx_ab_appeal_3": {
+   "storlek": [
+    15,
+    19
+   ],
+   "farger": 11
+  },
+  "vfx_ab_appeal_4": {
+   "storlek": [
+    22,
+    22
+   ],
+   "farger": 15
+  },
+  "vfx_ab_appeal_5": {
+   "storlek": [
+    64,
+    22
+   ],
+   "farger": 30
+  },
+  "vfx_ab_appeal_6": {
+   "storlek": [
+    14,
+    22
+   ],
+   "farger": 0
+  }
+ },
+ "varningar": [
+  "modellen ritade 3 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 18.875
+}

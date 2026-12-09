@@ -1,0 +1,49 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_ab_cj0_original.png",
+ "rutor": {
+  "vfx_ab_cj0_original_1": {
+   "storlek": [
+    36,
+    35
+   ],
+   "farger": 17
+  },
+  "vfx_ab_cj0_original_2": {
+   "storlek": [
+    17,
+    14
+   ],
+   "farger": 20
+  },
+  "vfx_ab_cj0_original_3": {
+   "storlek": [
+    21,
+    19
+   ],
+   "farger": 23
+  },
+  "vfx_ab_cj0_original_4": {
+   "storlek": [
+    64,
+    30
+   ],
+   "farger": 28
+  },
+  "vfx_ab_cj0_original_5": {
+   "storlek": [
+    32,
+    35
+   ],
+   "farger": 17
+  },
+  "vfx_ab_cj0_original_6": {
+   "storlek": [
+    2,
+    2
+   ],
+   "farger": 0
+  }
+ },
+ "varningar": [],
+ "konstpixel": 12.062
+}

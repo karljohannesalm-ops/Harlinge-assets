@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_doll_cj0_feet_clogs_sv.png",
+ "rutor": {
+  "doll_cj0_feet_clogs_sv_ga_1": {
+   "storlek": [
+    46,
+    30
+   ],
+   "farger": 15
+  },
+  "doll_cj0_feet_clogs_sv_ga_2": {
+   "storlek": [
+    46,
+    29
+   ],
+   "farger": 14
+  },
+  "doll_cj0_feet_clogs_sv_ga_3": {
+   "storlek": [
+    46,
+    30
+   ],
+   "farger": 13
+  },
+  "doll_cj0_feet_clogs_sv_ga_4": {
+   "storlek": [
+    46,
+    33
+   ],
+   "farger": 13
+  },
+  "doll_cj0_feet_clogs_sv_idle": {
+   "storlek": [
+    46,
+    30
+   ],
+   "farger": 14
+  },
+  "doll_cj0_feet_clogs_sv_arbeta_1": {
+   "storlek": [
+    46,
+    30
+   ],
+   "farger": 13
+  },
+  "doll_cj0_feet_clogs_sv_arbeta_2": {
+   "storlek": [
+    46,
+    30
+   ],
+   "farger": 13
+  },
+  "doll_cj0_feet_clogs_sv_arbeta_3": {
+   "storlek": [
+    46,
+    30
+   ],
+   "farger": 13
+  },
+  "doll_cj0_feet_clogs_sv_arbeta_4": {
+   "storlek": [
+    46,
+    32
+   ],
+   "farger": 13
+  },
+  "doll_cj0_feet_clogs_sv_attack_1": {
+   "storlek": [
+    46,
+    32
+   ],
+   "farger": 16
+  },
+  "doll_cj0_feet_clogs_sv_attack_2": {
+   "storlek": [
+    45,
+    31
+   ],
+   "farger": 11
+  },
+  "doll_cj0_feet_clogs_sv_attack_3": {
+   "storlek": [
+    46,
+    32
+   ],
+   "farger": 13
+  },
+  "doll_cj0_feet_clogs_sv_attack_4": {
+   "storlek": [
+    45,
+    31
+   ],
+   "farger": 11
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.0
+}

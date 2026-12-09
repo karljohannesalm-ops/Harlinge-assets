@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_pet_thursday_morning_sv.png",
+ "rutor": {
+  "pet_thursday_morning_sv_idle": {
+   "storlek": [
+    17,
+    18
+   ],
+   "farger": 17
+  },
+  "pet_thursday_morning_sv_attack_1": {
+   "storlek": [
+    20,
+    21
+   ],
+   "farger": 18
+  },
+  "pet_thursday_morning_sv_attack_2": {
+   "storlek": [
+    24,
+    25
+   ],
+   "farger": 21
+  },
+  "pet_thursday_morning_sv_attack_3": {
+   "storlek": [
+    23,
+    22
+   ],
+   "farger": 22
+  },
+  "pet_thursday_morning_sv_attack_4": {
+   "storlek": [
+    18,
+    19
+   ],
+   "farger": 21
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.0
+}

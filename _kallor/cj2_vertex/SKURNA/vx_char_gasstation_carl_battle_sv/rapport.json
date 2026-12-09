@@ -1,0 +1,100 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_gasstation_carl_battle_sv.png",
+ "rutor": {
+  "char_gasstation_carl_battle_sv_idle": {
+   "storlek": [
+    36,
+    61
+   ],
+   "farger": 38
+  },
+  "char_gasstation_carl_battle_sv_ga_1": {
+   "storlek": [
+    45,
+    58
+   ],
+   "farger": 39
+  },
+  "char_gasstation_carl_battle_sv_ga_2": {
+   "storlek": [
+    32,
+    60
+   ],
+   "farger": 39
+  },
+  "char_gasstation_carl_battle_sv_ga_3": {
+   "storlek": [
+    34,
+    58
+   ],
+   "farger": 34
+  },
+  "char_gasstation_carl_battle_sv_ga_4": {
+   "storlek": [
+    32,
+    60
+   ],
+   "farger": 35
+  },
+  "char_gasstation_carl_battle_sv_arbeta_1": {
+   "storlek": [
+    34,
+    3
+   ],
+   "farger": 7
+  },
+  "char_gasstation_carl_battle_sv_arbeta_2": {
+   "storlek": [
+    13,
+    3
+   ],
+   "farger": 6
+  },
+  "char_gasstation_carl_battle_sv_arbeta_3": {
+   "storlek": [
+    4,
+    3
+   ],
+   "farger": 5
+  },
+  "char_gasstation_carl_battle_sv_arbeta_4": {
+   "storlek": [
+    4,
+    3
+   ],
+   "farger": 5
+  },
+  "char_gasstation_carl_battle_sv_attack_1": {
+   "storlek": [
+    43,
+    61
+   ],
+   "farger": 37
+  },
+  "char_gasstation_carl_battle_sv_attack_2": {
+   "storlek": [
+    45,
+    61
+   ],
+   "farger": 39
+  },
+  "char_gasstation_carl_battle_sv_attack_3": {
+   "storlek": [
+    48,
+    61
+   ],
+   "farger": 39
+  },
+  "char_gasstation_carl_battle_sv_attack_4": {
+   "storlek": [
+    31,
+    61
+   ],
+   "farger": 39
+  }
+ },
+ "varningar": [
+  "modellen ritade 6 rader, beställt 4: de första som passar togs"
+ ],
+ "konstpixel": 4.125
+}

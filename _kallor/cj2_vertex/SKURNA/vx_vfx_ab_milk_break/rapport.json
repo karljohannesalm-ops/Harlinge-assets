@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_ab_milk_break.png",
+ "rutor": {
+  "vfx_ab_milk_break_1": {
+   "storlek": [
+    15,
+    16
+   ],
+   "farger": 6
+  },
+  "vfx_ab_milk_break_2": {
+   "storlek": [
+    23,
+    34
+   ],
+   "farger": 8
+  },
+  "vfx_ab_milk_break_3": {
+   "storlek": [
+    35,
+    40
+   ],
+   "farger": 13
+  },
+  "vfx_ab_milk_break_4": {
+   "storlek": [
+    40,
+    42
+   ],
+   "farger": 14
+  },
+  "vfx_ab_milk_break_5": {
+   "storlek": [
+    38,
+    42
+   ],
+   "farger": 12
+  },
+  "vfx_ab_milk_break_6": {
+   "storlek": [
+    4,
+    21
+   ],
+   "farger": 2
+  }
+ },
+ "varningar": [
+  "modellen ritade 4 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 7.0
+}

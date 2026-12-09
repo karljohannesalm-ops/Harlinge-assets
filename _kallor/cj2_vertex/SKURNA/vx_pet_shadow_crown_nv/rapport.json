@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_pet_shadow_crown_nv.png",
+ "rutor": {
+  "pet_shadow_crown_nv_idle": {
+   "storlek": [
+    34,
+    30
+   ],
+   "farger": 23
+  },
+  "pet_shadow_crown_nv_attack_1": {
+   "storlek": [
+    36,
+    31
+   ],
+   "farger": 19
+  },
+  "pet_shadow_crown_nv_attack_2": {
+   "storlek": [
+    34,
+    29
+   ],
+   "farger": 21
+  },
+  "pet_shadow_crown_nv_attack_3": {
+   "storlek": [
+    37,
+    30
+   ],
+   "farger": 22
+  },
+  "pet_shadow_crown_nv_attack_4": {
+   "storlek": [
+    34,
+    30
+   ],
+   "farger": 21
+  }
+ },
+ "varningar": [
+  "modellen ritade 3 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 6.0
+}

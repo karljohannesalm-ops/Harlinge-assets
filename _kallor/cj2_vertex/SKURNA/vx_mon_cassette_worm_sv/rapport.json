@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_cassette_worm_sv.png",
+ "rutor": {
+  "mon_cassette_worm_sv_idle": {
+   "storlek": [
+    63,
+    64
+   ],
+   "farger": 31
+  },
+  "mon_cassette_worm_sv_attack_1": {
+   "storlek": [
+    62,
+    55
+   ],
+   "farger": 29
+  },
+  "mon_cassette_worm_sv_attack_2": {
+   "storlek": [
+    72,
+    61
+   ],
+   "farger": 27
+  },
+  "mon_cassette_worm_sv_attack_3": {
+   "storlek": [
+    72,
+    53
+   ],
+   "farger": 28
+  },
+  "mon_cassette_worm_sv_attack_4": {
+   "storlek": [
+    62,
+    64
+   ],
+   "farger": 31
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.458
+}

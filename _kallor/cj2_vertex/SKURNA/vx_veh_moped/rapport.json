@@ -1,0 +1,35 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_veh_moped.png",
+ "rutor": {
+  "veh_moped_sv_kor_1": {
+   "storlek": [
+    64,
+    62
+   ],
+   "farger": 26
+  },
+  "veh_moped_sv_kor_2": {
+   "storlek": [
+    64,
+    62
+   ],
+   "farger": 25
+  },
+  "veh_moped_nv_kor_1": {
+   "storlek": [
+    64,
+    67
+   ],
+   "farger": 24
+  },
+  "veh_moped_nv_kor_2": {
+   "storlek": [
+    74,
+    72
+   ],
+   "farger": 29
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.667
+}

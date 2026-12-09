@@ -1,0 +1,84 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_boss_form_k0.png",
+ "rutor": {
+  "boss_form_k0_idle": {
+   "storlek": [
+    76,
+    96
+   ],
+   "farger": 35
+  },
+  "boss_form_k0_attack_1": {
+   "storlek": [
+    75,
+    97
+   ],
+   "farger": 29
+  },
+  "boss_form_k0_attack_2": {
+   "storlek": [
+    93,
+    97
+   ],
+   "farger": 27
+  },
+  "boss_form_k0_attack_3": {
+   "storlek": [
+    96,
+    97
+   ],
+   "farger": 27
+  },
+  "boss_form_k0_attack_4": {
+   "storlek": [
+    70,
+    97
+   ],
+   "farger": 28
+  },
+  "boss_form_k0_attack_5": {
+   "storlek": [
+    73,
+    97
+   ],
+   "farger": 28
+  },
+  "boss_form_k0_attack_6": {
+   "storlek": [
+    76,
+    97
+   ],
+   "farger": 29
+  },
+  "boss_form_k0_fasbyte_1": {
+   "storlek": [
+    79,
+    97
+   ],
+   "farger": 26
+  },
+  "boss_form_k0_fasbyte_2": {
+   "storlek": [
+    82,
+    97
+   ],
+   "farger": 26
+  },
+  "boss_form_k0_fasbyte_3": {
+   "storlek": [
+    82,
+    98
+   ],
+   "farger": 18
+  },
+  "boss_form_k0_fasbyte_4": {
+   "storlek": [
+    75,
+    86
+   ],
+   "farger": 19
+  }
+ },
+ "varningar": [],
+ "konstpixel": 3.0
+}

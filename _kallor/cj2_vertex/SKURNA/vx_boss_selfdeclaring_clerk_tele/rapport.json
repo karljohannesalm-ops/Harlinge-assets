@@ -1,0 +1,35 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_boss_selfdeclaring_clerk_tele.png",
+ "rutor": {
+  "boss_selfdeclaring_clerk_tele_varning_1": {
+   "storlek": [
+    72,
+    108
+   ],
+   "farger": 29
+  },
+  "boss_selfdeclaring_clerk_tele_varning_2": {
+   "storlek": [
+    72,
+    124
+   ],
+   "farger": 33
+  },
+  "boss_selfdeclaring_clerk_tele_varning_3": {
+   "storlek": [
+    75,
+    128
+   ],
+   "farger": 33
+  },
+  "boss_selfdeclaring_clerk_tele_varning_4": {
+   "storlek": [
+    75,
+    124
+   ],
+   "farger": 14
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.094
+}

@@ -1,0 +1,91 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_018.png",
+ "rutor": {
+  "item_tool_parsonage_stamp_pad": {
+   "storlek": [
+    40,
+    41
+   ],
+   "farger": 30
+  },
+  "item_tool_parsonage_guestbook": {
+   "storlek": [
+    42,
+    32
+   ],
+   "farger": 18
+  },
+  "item_anomaly_small": {
+   "storlek": [
+    18,
+    29
+   ],
+   "farger": 9
+  },
+  "item_anomaly_large": {
+   "storlek": [
+    31,
+    42
+   ],
+   "farger": 18
+  },
+  "item_anomaly_mythic": {
+   "storlek": [
+    34,
+    41
+   ],
+   "farger": 36
+  },
+  "item_mat_advance_milk": {
+   "storlek": [
+    21,
+    48
+   ],
+   "farger": 16
+  },
+  "item_mat_advance_ruling": {
+   "storlek": [
+    39,
+    39
+   ],
+   "farger": 19
+  },
+  "item_mat_uncast_sheet": {
+   "storlek": [
+    38,
+    30
+   ],
+   "farger": 12
+  },
+  "item_mat_approved_ink": {
+   "storlek": [
+    24,
+    33
+   ],
+   "farger": 19
+  },
+  "item_mat_rapids_water": {
+   "storlek": [
+    26,
+    41
+   ],
+   "farger": 15
+  },
+  "item_mat_double_dated_nail": {
+   "storlek": [
+    30,
+    35
+   ],
+   "farger": 23
+  },
+  "item_mat_stopped_hand": {
+   "storlek": [
+    33,
+    25
+   ],
+   "farger": 26
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.542
+}

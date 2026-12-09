@@ -1,0 +1,3 @@
+# Rutor eller assets (ett id per rad) som är skurna men ska göras om i Vertex. Rader med # är kommentarer.
+item_art_form_k77  # C ark 2 r5c2: texten "Approva" ska bort (granskningen 2026-12-08)
+prop_tree_oak      # B ark 96x128_001 r1c3: eken blev 104 px bred i en 96-ruta (granskningen 2026-12-08)

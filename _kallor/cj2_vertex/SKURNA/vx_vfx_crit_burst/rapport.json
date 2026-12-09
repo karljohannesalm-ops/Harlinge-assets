@@ -1,0 +1,35 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_crit_burst.png",
+ "rutor": {
+  "vfx_crit_burst_1": {
+   "storlek": [
+    17,
+    16
+   ],
+   "farger": 11
+  },
+  "vfx_crit_burst_2": {
+   "storlek": [
+    61,
+    33
+   ],
+   "farger": 13
+  },
+  "vfx_crit_burst_3": {
+   "storlek": [
+    5,
+    20
+   ],
+   "farger": 5
+  },
+  "vfx_crit_burst_4": {
+   "storlek": [
+    5,
+    20
+   ],
+   "farger": 5
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.0
+}

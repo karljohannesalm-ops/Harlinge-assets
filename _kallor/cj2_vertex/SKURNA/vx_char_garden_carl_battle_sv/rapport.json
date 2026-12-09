@@ -1,0 +1,70 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_garden_carl_battle_sv.png",
+ "rutor": {
+  "char_garden_carl_battle_sv_idle": {
+   "storlek": [
+    48,
+    65
+   ],
+   "farger": 39
+  },
+  "char_garden_carl_battle_sv_arbeta_1": {
+   "storlek": [
+    45,
+    64
+   ],
+   "farger": 42
+  },
+  "char_garden_carl_battle_sv_arbeta_2": {
+   "storlek": [
+    46,
+    65
+   ],
+   "farger": 44
+  },
+  "char_garden_carl_battle_sv_arbeta_3": {
+   "storlek": [
+    47,
+    65
+   ],
+   "farger": 44
+  },
+  "char_garden_carl_battle_sv_arbeta_4": {
+   "storlek": [
+    44,
+    64
+   ],
+   "farger": 44
+  },
+  "char_garden_carl_battle_sv_attack_1": {
+   "storlek": [
+    33,
+    64
+   ],
+   "farger": 43
+  },
+  "char_garden_carl_battle_sv_attack_2": {
+   "storlek": [
+    47,
+    64
+   ],
+   "farger": 42
+  },
+  "char_garden_carl_battle_sv_attack_3": {
+   "storlek": [
+    44,
+    64
+   ],
+   "farger": 41
+  },
+  "char_garden_carl_battle_sv_attack_4": {
+   "storlek": [
+    33,
+    64
+   ],
+   "farger": 41
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.167
+}

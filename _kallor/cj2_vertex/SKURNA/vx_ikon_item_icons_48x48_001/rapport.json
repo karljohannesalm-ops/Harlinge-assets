@@ -1,0 +1,91 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_001.png",
+ "rutor": {
+  "item_art_form_k77": {
+   "storlek": [
+    27,
+    36
+   ],
+   "farger": 14
+  },
+  "item_wpn_pitchfork_1847": {
+   "storlek": [
+    34,
+    38
+   ],
+   "farger": 11
+  },
+  "item_off_clion_key": {
+   "storlek": [
+    31,
+    30
+   ],
+   "farger": 18
+  },
+  "item_art_only_card": {
+   "storlek": [
+    25,
+    32
+   ],
+   "farger": 15
+  },
+  "item_rapids_ring": {
+   "storlek": [
+    26,
+    29
+   ],
+   "farger": 20
+  },
+  "item_inkwell_amulet": {
+   "storlek": [
+    25,
+    33
+   ],
+   "farger": 29
+  },
+  "item_foam_crown": {
+   "storlek": [
+    32,
+    25
+   ],
+   "farger": 13
+  },
+  "item_memory_beam": {
+   "storlek": [
+    31,
+    31
+   ],
+   "farger": 24
+  },
+  "item_mirror_scale_ring": {
+   "storlek": [
+    26,
+    30
+   ],
+   "farger": 13
+  },
+  "item_silent_phone": {
+   "storlek": [
+    31,
+    35
+   ],
+   "farger": 21
+  },
+  "item_archive_key": {
+   "storlek": [
+    31,
+    33
+   ],
+   "farger": 21
+  },
+  "item_set_milk_order_head": {
+   "storlek": [
+    31,
+    36
+   ],
+   "farger": 15
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.0
+}

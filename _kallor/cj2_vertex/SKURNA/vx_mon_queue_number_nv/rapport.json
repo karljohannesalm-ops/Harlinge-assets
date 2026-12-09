@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_queue_number_nv.png",
+ "rutor": {
+  "mon_queue_number_nv_idle": {
+   "storlek": [
+    23,
+    41
+   ],
+   "farger": 8
+  },
+  "mon_queue_number_nv_attack_1": {
+   "storlek": [
+    27,
+    42
+   ],
+   "farger": 8
+  },
+  "mon_queue_number_nv_attack_2": {
+   "storlek": [
+    34,
+    42
+   ],
+   "farger": 7
+  },
+  "mon_queue_number_nv_attack_3": {
+   "storlek": [
+    34,
+    42
+   ],
+   "farger": 7
+  },
+  "mon_queue_number_nv_attack_4": {
+   "storlek": [
+    22,
+    42
+   ],
+   "farger": 7
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.0
+}

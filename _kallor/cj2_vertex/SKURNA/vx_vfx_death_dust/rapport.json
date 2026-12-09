@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_death_dust.png",
+ "rutor": {
+  "vfx_death_dust_1": {
+   "storlek": [
+    36,
+    30
+   ],
+   "farger": 11
+  },
+  "vfx_death_dust_2": {
+   "storlek": [
+    48,
+    43
+   ],
+   "farger": 13
+  },
+  "vfx_death_dust_3": {
+   "storlek": [
+    59,
+    56
+   ],
+   "farger": 17
+  },
+  "vfx_death_dust_4": {
+   "storlek": [
+    63,
+    55
+   ],
+   "farger": 13
+  },
+  "vfx_death_dust_5": {
+   "storlek": [
+    53,
+    55
+   ],
+   "farger": 14
+  },
+  "vfx_death_dust_6": {
+   "storlek": [
+    33,
+    27
+   ],
+   "farger": 10
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 7.0
+}

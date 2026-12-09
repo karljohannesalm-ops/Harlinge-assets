@@ -1,0 +1,51 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_ab_next_cj.png",
+ "rutor": {
+  "vfx_ab_next_cj_1": {
+   "storlek": [
+    14,
+    14
+   ],
+   "farger": 4
+  },
+  "vfx_ab_next_cj_2": {
+   "storlek": [
+    31,
+    31
+   ],
+   "farger": 1
+  },
+  "vfx_ab_next_cj_3": {
+   "storlek": [
+    48,
+    48
+   ],
+   "farger": 2
+  },
+  "vfx_ab_next_cj_4": {
+   "storlek": [
+    53,
+    54
+   ],
+   "farger": 4
+  },
+  "vfx_ab_next_cj_5": {
+   "storlek": [
+    53,
+    54
+   ],
+   "farger": 2
+  },
+  "vfx_ab_next_cj_6": {
+   "storlek": [
+    59,
+    60
+   ],
+   "farger": 6
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 7.0
+}

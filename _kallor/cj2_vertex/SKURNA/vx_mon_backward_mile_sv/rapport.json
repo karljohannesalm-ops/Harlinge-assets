@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_backward_mile_sv.png",
+ "rutor": {
+  "mon_backward_mile_sv_idle": {
+   "storlek": [
+    72,
+    66
+   ],
+   "farger": 20
+  },
+  "mon_backward_mile_sv_attack_1": {
+   "storlek": [
+    70,
+    64
+   ],
+   "farger": 20
+  },
+  "mon_backward_mile_sv_attack_2": {
+   "storlek": [
+    70,
+    68
+   ],
+   "farger": 19
+  },
+  "mon_backward_mile_sv_attack_3": {
+   "storlek": [
+    70,
+    65
+   ],
+   "farger": 20
+  },
+  "mon_backward_mile_sv_attack_4": {
+   "storlek": [
+    59,
+    68
+   ],
+   "farger": 19
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.167
+}

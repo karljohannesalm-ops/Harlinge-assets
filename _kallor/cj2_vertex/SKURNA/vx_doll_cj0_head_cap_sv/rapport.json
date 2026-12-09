@@ -1,0 +1,100 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_doll_cj0_head_cap_sv.png",
+ "rutor": {
+  "doll_cj0_head_cap_sv_ga_1": {
+   "storlek": [
+    10,
+    1
+   ],
+   "farger": 1
+  },
+  "doll_cj0_head_cap_sv_ga_2": {
+   "storlek": [
+    11,
+    1
+   ],
+   "farger": 1
+  },
+  "doll_cj0_head_cap_sv_ga_3": {
+   "storlek": [
+    10,
+    1
+   ],
+   "farger": 2
+  },
+  "doll_cj0_head_cap_sv_ga_4": {
+   "storlek": [
+    10,
+    1
+   ],
+   "farger": 2
+  },
+  "doll_cj0_head_cap_sv_idle": {
+   "storlek": [
+    48,
+    16
+   ],
+   "farger": 12
+  },
+  "doll_cj0_head_cap_sv_arbeta_1": {
+   "storlek": [
+    10,
+    1
+   ],
+   "farger": 2
+  },
+  "doll_cj0_head_cap_sv_arbeta_2": {
+   "storlek": [
+    6,
+    1
+   ],
+   "farger": 2
+  },
+  "doll_cj0_head_cap_sv_arbeta_3": {
+   "storlek": [
+    6,
+    1
+   ],
+   "farger": 1
+  },
+  "doll_cj0_head_cap_sv_arbeta_4": {
+   "storlek": [
+    6,
+    1
+   ],
+   "farger": 2
+  },
+  "doll_cj0_head_cap_sv_attack_1": {
+   "storlek": [
+    1,
+    1
+   ],
+   "farger": 1
+  },
+  "doll_cj0_head_cap_sv_attack_2": {
+   "storlek": [
+    1,
+    1
+   ],
+   "farger": 1
+  },
+  "doll_cj0_head_cap_sv_attack_3": {
+   "storlek": [
+    2,
+    1
+   ],
+   "farger": 1
+  },
+  "doll_cj0_head_cap_sv_attack_4": {
+   "storlek": [
+    1,
+    1
+   ],
+   "farger": 1
+  }
+ },
+ "varningar": [
+  "modellen ritade 11 rader, beställt 4: de första som passar togs"
+ ],
+ "konstpixel": 16.458
+}

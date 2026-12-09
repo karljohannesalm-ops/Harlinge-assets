@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_milk_shadow_sv.png",
+ "rutor": {
+  "mon_milk_shadow_sv_idle": {
+   "storlek": [
+    63,
+    47
+   ],
+   "farger": 21
+  },
+  "mon_milk_shadow_sv_attack_1": {
+   "storlek": [
+    60,
+    53
+   ],
+   "farger": 21
+  },
+  "mon_milk_shadow_sv_attack_2": {
+   "storlek": [
+    72,
+    54
+   ],
+   "farger": 26
+  },
+  "mon_milk_shadow_sv_attack_3": {
+   "storlek": [
+    72,
+    39
+   ],
+   "farger": 23
+  },
+  "mon_milk_shadow_sv_attack_4": {
+   "storlek": [
+    63,
+    47
+   ],
+   "farger": 21
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.097
+}

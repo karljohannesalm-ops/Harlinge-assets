@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_stamp_creature_nv.png",
+ "rutor": {
+  "mon_stamp_creature_nv_idle": {
+   "storlek": [
+    27,
+    40
+   ],
+   "farger": 10
+  },
+  "mon_stamp_creature_nv_attack_1": {
+   "storlek": [
+    29,
+    39
+   ],
+   "farger": 10
+  },
+  "mon_stamp_creature_nv_attack_2": {
+   "storlek": [
+    29,
+    48
+   ],
+   "farger": 15
+  },
+  "mon_stamp_creature_nv_attack_3": {
+   "storlek": [
+    31,
+    32
+   ],
+   "farger": 7
+  },
+  "mon_stamp_creature_nv_attack_4": {
+   "storlek": [
+    29,
+    42
+   ],
+   "farger": 8
+  }
+ },
+ "varningar": [
+  "modellen ritade 4 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 6.188
+}

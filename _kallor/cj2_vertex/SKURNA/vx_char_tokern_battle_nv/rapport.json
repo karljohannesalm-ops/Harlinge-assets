@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_tokern_battle_nv.png",
+ "rutor": {
+  "char_tokern_battle_nv_idle": {
+   "storlek": [
+    38,
+    66
+   ],
+   "farger": 26
+  },
+  "char_tokern_battle_nv_ga_1": {
+   "storlek": [
+    35,
+    66
+   ],
+   "farger": 20
+  },
+  "char_tokern_battle_nv_ga_2": {
+   "storlek": [
+    32,
+    65
+   ],
+   "farger": 21
+  },
+  "char_tokern_battle_nv_ga_3": {
+   "storlek": [
+    35,
+    66
+   ],
+   "farger": 20
+  },
+  "char_tokern_battle_nv_ga_4": {
+   "storlek": [
+    31,
+    65
+   ],
+   "farger": 23
+  },
+  "char_tokern_battle_nv_arbeta_1": {
+   "storlek": [
+    36,
+    65
+   ],
+   "farger": 24
+  },
+  "char_tokern_battle_nv_arbeta_2": {
+   "storlek": [
+    34,
+    65
+   ],
+   "farger": 24
+  },
+  "char_tokern_battle_nv_arbeta_3": {
+   "storlek": [
+    36,
+    65
+   ],
+   "farger": 23
+  },
+  "char_tokern_battle_nv_arbeta_4": {
+   "storlek": [
+    34,
+    65
+   ],
+   "farger": 21
+  },
+  "char_tokern_battle_nv_attack_1": {
+   "storlek": [
+    36,
+    66
+   ],
+   "farger": 24
+  },
+  "char_tokern_battle_nv_attack_2": {
+   "storlek": [
+    40,
+    64
+   ],
+   "farger": 27
+  },
+  "char_tokern_battle_nv_attack_3": {
+   "storlek": [
+    43,
+    66
+   ],
+   "farger": 24
+  },
+  "char_tokern_battle_nv_attack_4": {
+   "storlek": [
+    33,
+    65
+   ],
+   "farger": 22
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.0
+}

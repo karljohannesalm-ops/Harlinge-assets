@@ -1,0 +1,28 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_tokern_portrait.png",
+ "rutor": {
+  "char_tokern_portrait_neutral": {
+   "storlek": [
+    72,
+    91
+   ],
+   "farger": 17
+  },
+  "char_tokern_portrait_talar_1": {
+   "storlek": [
+    72,
+    91
+   ],
+   "farger": 17
+  },
+  "char_tokern_portrait_talar_2": {
+   "storlek": [
+    72,
+    91
+   ],
+   "farger": 17
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.0
+}

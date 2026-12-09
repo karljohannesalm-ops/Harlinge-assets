@@ -1,0 +1,100 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_doll_cj0_feet_clogs_nv.png",
+ "rutor": {
+  "doll_cj0_feet_clogs_nv_ga_1": {
+   "storlek": [
+    48,
+    51
+   ],
+   "farger": 15
+  },
+  "doll_cj0_feet_clogs_nv_ga_2": {
+   "storlek": [
+    48,
+    48
+   ],
+   "farger": 15
+  },
+  "doll_cj0_feet_clogs_nv_ga_3": {
+   "storlek": [
+    48,
+    51
+   ],
+   "farger": 15
+  },
+  "doll_cj0_feet_clogs_nv_ga_4": {
+   "storlek": [
+    48,
+    51
+   ],
+   "farger": 15
+  },
+  "doll_cj0_feet_clogs_nv_idle": {
+   "storlek": [
+    4,
+    3
+   ],
+   "farger": 2
+  },
+  "doll_cj0_feet_clogs_nv_arbeta_1": {
+   "storlek": [
+    48,
+    51
+   ],
+   "farger": 15
+  },
+  "doll_cj0_feet_clogs_nv_arbeta_2": {
+   "storlek": [
+    48,
+    51
+   ],
+   "farger": 15
+  },
+  "doll_cj0_feet_clogs_nv_arbeta_3": {
+   "storlek": [
+    48,
+    51
+   ],
+   "farger": 16
+  },
+  "doll_cj0_feet_clogs_nv_arbeta_4": {
+   "storlek": [
+    48,
+    51
+   ],
+   "farger": 15
+  },
+  "doll_cj0_feet_clogs_nv_attack_1": {
+   "storlek": [
+    48,
+    53
+   ],
+   "farger": 15
+  },
+  "doll_cj0_feet_clogs_nv_attack_2": {
+   "storlek": [
+    48,
+    53
+   ],
+   "farger": 15
+  },
+  "doll_cj0_feet_clogs_nv_attack_3": {
+   "storlek": [
+    48,
+    53
+   ],
+   "farger": 16
+  },
+  "doll_cj0_feet_clogs_nv_attack_4": {
+   "storlek": [
+    48,
+    53
+   ],
+   "farger": 16
+  }
+ },
+ "varningar": [
+  "modellen ritade 6 rader, beställt 4: de första som passar togs"
+ ],
+ "konstpixel": 4.125
+}

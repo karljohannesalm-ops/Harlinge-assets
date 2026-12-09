@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_barn_ghost_1847_sv.png",
+ "rutor": {
+  "mon_barn_ghost_1847_sv_idle": {
+   "storlek": [
+    37,
+    50
+   ],
+   "farger": 17
+  },
+  "mon_barn_ghost_1847_sv_attack_1": {
+   "storlek": [
+    30,
+    59
+   ],
+   "farger": 20
+  },
+  "mon_barn_ghost_1847_sv_attack_2": {
+   "storlek": [
+    41,
+    49
+   ],
+   "farger": 18
+  },
+  "mon_barn_ghost_1847_sv_attack_3": {
+   "storlek": [
+    48,
+    48
+   ],
+   "farger": 20
+  },
+  "mon_barn_ghost_1847_sv_attack_4": {
+   "storlek": [
+    37,
+    59
+   ],
+   "farger": 20
+  }
+ },
+ "varningar": [
+  "modellen ritade 3 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 5.354
+}

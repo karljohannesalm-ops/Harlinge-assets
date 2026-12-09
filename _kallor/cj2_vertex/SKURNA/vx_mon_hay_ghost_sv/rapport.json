@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_hay_ghost_sv.png",
+ "rutor": {
+  "mon_hay_ghost_sv_idle": {
+   "storlek": [
+    24,
+    28
+   ],
+   "farger": 22
+  },
+  "mon_hay_ghost_sv_attack_1": {
+   "storlek": [
+    24,
+    34
+   ],
+   "farger": 23
+  },
+  "mon_hay_ghost_sv_attack_2": {
+   "storlek": [
+    34,
+    32
+   ],
+   "farger": 24
+  },
+  "mon_hay_ghost_sv_attack_3": {
+   "storlek": [
+    34,
+    32
+   ],
+   "farger": 25
+  },
+  "mon_hay_ghost_sv_attack_4": {
+   "storlek": [
+    22,
+    34
+   ],
+   "farger": 24
+  }
+ },
+ "varningar": [
+  "modellen ritade 4 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 4.0
+}

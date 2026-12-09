@@ -1,0 +1,91 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_004.png",
+ "rutor": {
+  "item_tokern_hat": {
+   "storlek": [
+    37,
+    25
+   ],
+   "farger": 17
+  },
+  "item_clion_time_engine": {
+   "storlek": [
+    38,
+    36
+   ],
+   "farger": 27
+  },
+  "item_cape_farming": {
+   "storlek": [
+    38,
+    48
+   ],
+   "farger": 11
+  },
+  "item_cape_milking": {
+   "storlek": [
+    38,
+    48
+   ],
+   "farger": 23
+  },
+  "item_cape_mechanics": {
+   "storlek": [
+    38,
+    48
+   ],
+   "farger": 12
+  },
+  "item_cape_crafting": {
+   "storlek": [
+    38,
+    48
+   ],
+   "farger": 13
+  },
+  "item_cape_combat": {
+   "storlek": [
+    38,
+    47
+   ],
+   "farger": 23
+  },
+  "item_cape_fishing": {
+   "storlek": [
+    37,
+    47
+   ],
+   "farger": 16
+  },
+  "item_cape_archaeology": {
+   "storlek": [
+    38,
+    47
+   ],
+   "farger": 16
+  },
+  "item_cape_administration": {
+   "storlek": [
+    38,
+    47
+   ],
+   "farger": 17
+  },
+  "item_cape_time_physics": {
+   "storlek": [
+    38,
+    47
+   ],
+   "farger": 25
+  },
+  "item_cape_recursion": {
+   "storlek": [
+    38,
+    47
+   ],
+   "farger": 7
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.396
+}

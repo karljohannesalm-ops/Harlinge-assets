@@ -1,0 +1,26 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_vfx_ab_selfdeclared.png",
+ "rutor": {
+  "vfx_ab_selfdeclared_1": {
+   "fel": "hittade 1 rader med [1] motiv, beställt [6]: modellen ritade fel antal, rita om bilden"
+  },
+  "vfx_ab_selfdeclared_2": {
+   "fel": "hittade 1 rader med [1] motiv, beställt [6]: modellen ritade fel antal, rita om bilden"
+  },
+  "vfx_ab_selfdeclared_3": {
+   "fel": "hittade 1 rader med [1] motiv, beställt [6]: modellen ritade fel antal, rita om bilden"
+  },
+  "vfx_ab_selfdeclared_4": {
+   "fel": "hittade 1 rader med [1] motiv, beställt [6]: modellen ritade fel antal, rita om bilden"
+  },
+  "vfx_ab_selfdeclared_5": {
+   "fel": "hittade 1 rader med [1] motiv, beställt [6]: modellen ritade fel antal, rita om bilden"
+  },
+  "vfx_ab_selfdeclared_6": {
+   "fel": "hittade 1 rader med [1] motiv, beställt [6]: modellen ritade fel antal, rita om bilden"
+  }
+ },
+ "varningar": [],
+ "fel": "hittade 1 rader med [1] motiv, beställt [6]: modellen ritade fel antal, rita om bilden",
+ "konstpixel": 7.0
+}

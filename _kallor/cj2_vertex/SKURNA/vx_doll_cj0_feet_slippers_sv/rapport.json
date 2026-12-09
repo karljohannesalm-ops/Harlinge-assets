@@ -1,0 +1,83 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_doll_cj0_feet_slippers_sv.png",
+ "rutor": {
+  "doll_cj0_feet_slippers_sv_ga_1": {
+   "storlek": [
+    48,
+    51
+   ],
+   "farger": 12
+  },
+  "doll_cj0_feet_slippers_sv_ga_2": {
+   "storlek": [
+    46,
+    20
+   ],
+   "farger": 11
+  },
+  "doll_cj0_feet_slippers_sv_ga_3": {
+   "storlek": [
+    44,
+    22
+   ],
+   "farger": 12
+  },
+  "doll_cj0_feet_slippers_sv_ga_4": {
+   "storlek": [
+    44,
+    26
+   ],
+   "farger": 14
+  },
+  "doll_cj0_feet_slippers_sv_idle": {
+   "storlek": [
+    43,
+    25
+   ],
+   "farger": 13
+  },
+  "doll_cj0_feet_slippers_sv_arbeta_1": {
+   "storlek": [
+    46,
+    52
+   ],
+   "farger": 16
+  },
+  "doll_cj0_feet_slippers_sv_arbeta_2": {
+   "storlek": [
+    46,
+    52
+   ],
+   "farger": 18
+  },
+  "doll_cj0_feet_slippers_sv_arbeta_3": {
+   "storlek": [
+    46,
+    52
+   ],
+   "farger": 17
+  },
+  "doll_cj0_feet_slippers_sv_arbeta_4": {
+   "storlek": [
+    46,
+    52
+   ],
+   "farger": 14
+  },
+  "doll_cj0_feet_slippers_sv_attack_1": {
+   "fel": "hittade 4 rader med [4, 1, 3, 4] motiv, beställt [4, 1, 4, 4]: modellen ritade fel antal, rita om bilden"
+  },
+  "doll_cj0_feet_slippers_sv_attack_2": {
+   "fel": "hittade 4 rader med [4, 1, 3, 4] motiv, beställt [4, 1, 4, 4]: modellen ritade fel antal, rita om bilden"
+  },
+  "doll_cj0_feet_slippers_sv_attack_3": {
+   "fel": "hittade 4 rader med [4, 1, 3, 4] motiv, beställt [4, 1, 4, 4]: modellen ritade fel antal, rita om bilden"
+  },
+  "doll_cj0_feet_slippers_sv_attack_4": {
+   "fel": "hittade 4 rader med [4, 1, 3, 4] motiv, beställt [4, 1, 4, 4]: modellen ritade fel antal, rita om bilden"
+  }
+ },
+ "varningar": [],
+ "fel": "hittade 4 rader med [4, 1, 3, 4] motiv, beställt [4, 1, 4, 4]: modellen ritade fel antal, rita om bilden",
+ "konstpixel": 4.0
+}

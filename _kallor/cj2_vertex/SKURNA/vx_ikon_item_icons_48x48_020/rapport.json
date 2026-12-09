@@ -1,0 +1,91 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_020.png",
+ "rutor": {
+  "item_cons_coffee_vending": {
+   "storlek": [
+    27,
+    44
+   ],
+   "farger": 11
+  },
+  "item_cons_coffee_yesterday": {
+   "storlek": [
+    36,
+    41
+   ],
+   "farger": 15
+  },
+  "item_cons_advance_fil": {
+   "storlek": [
+    38,
+    42
+   ],
+   "farger": 11
+  },
+  "item_cons_coffee_1847": {
+   "storlek": [
+    38,
+    48
+   ],
+   "farger": 26
+  },
+  "item_cons_coffee_rapids": {
+   "storlek": [
+    39,
+    34
+   ],
+   "farger": 21
+  },
+  "item_cons_holy_milk": {
+   "storlek": [
+    25,
+    46
+   ],
+   "farger": 17
+  },
+  "item_cons_dream_cocoa": {
+   "storlek": [
+    30,
+    44
+   ],
+   "farger": 13
+  },
+  "item_cons_pixel_coffee": {
+   "storlek": [
+    28,
+    39
+   ],
+   "farger": 5
+  },
+  "item_cons_sandwich": {
+   "storlek": [
+    39,
+    34
+   ],
+   "farger": 16
+  },
+  "item_cons_cinnamon_bun": {
+   "storlek": [
+    39,
+    36
+   ],
+   "farger": 23
+  },
+  "item_cons_pytt": {
+   "storlek": [
+    39,
+    37
+   ],
+   "farger": 32
+  },
+  "item_cons_perch_fried": {
+   "storlek": [
+    39,
+    38
+   ],
+   "farger": 25
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.104
+}

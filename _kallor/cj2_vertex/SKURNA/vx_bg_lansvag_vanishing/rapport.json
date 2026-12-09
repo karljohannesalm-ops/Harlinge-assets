@@ -1,0 +1,16 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_bg_lansvag_vanishing.png",
+ "rutor": {
+  "bg_lansvag_vanishing": {
+   "storlek": [
+    189,
+    7
+   ],
+   "farger": 3
+  }
+ },
+ "varningar": [
+  "modellen ritade 2 rader, beställt 1: de första som passar togs"
+ ],
+ "konstpixel": 5.0
+}

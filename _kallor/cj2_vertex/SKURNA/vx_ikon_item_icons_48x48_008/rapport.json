@@ -1,0 +1,91 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_ikon_item_icons_48x48_008.png",
+ "rutor": {
+  "item_ab_next_cj": {
+   "storlek": [
+    35,
+    37
+   ],
+   "farger": 13
+  },
+  "item_ab_cj77": {
+   "storlek": [
+    40,
+    48
+   ],
+   "farger": 22
+  },
+  "item_ab_team_97": {
+   "storlek": [
+    43,
+    40
+   ],
+   "farger": 49
+  },
+  "item_gear_t1_knife": {
+   "storlek": [
+    33,
+    40
+   ],
+   "farger": 25
+  },
+  "item_gear_t1_sledge": {
+   "storlek": [
+    44,
+    48
+   ],
+   "farger": 23
+  },
+  "item_gear_t1_lamp": {
+   "storlek": [
+    36,
+    46
+   ],
+   "farger": 31
+  },
+  "item_gear_t2_wrench": {
+   "storlek": [
+    37,
+    39
+   ],
+   "farger": 13
+  },
+  "item_gear_t2_crowbar": {
+   "storlek": [
+    38,
+    40
+   ],
+   "farger": 22
+  },
+  "item_gear_t2_sledge": {
+   "storlek": [
+    37,
+    40
+   ],
+   "farger": 19
+  },
+  "item_gear_t2_shield": {
+   "storlek": [
+    39,
+    39
+   ],
+   "farger": 15
+  },
+  "item_gear_t2_lamp": {
+   "storlek": [
+    29,
+    35
+   ],
+   "farger": 17
+  },
+  "item_gear_t2_head": {
+   "storlek": [
+    36,
+    36
+   ],
+   "farger": 24
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.104
+}

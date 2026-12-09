@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_mirror_perch_nv.png",
+ "rutor": {
+  "mon_mirror_perch_nv_idle": {
+   "storlek": [
+    37,
+    44
+   ],
+   "farger": 23
+  },
+  "mon_mirror_perch_nv_attack_1": {
+   "storlek": [
+    35,
+    39
+   ],
+   "farger": 22
+  },
+  "mon_mirror_perch_nv_attack_2": {
+   "storlek": [
+    37,
+    41
+   ],
+   "farger": 23
+  },
+  "mon_mirror_perch_nv_attack_3": {
+   "storlek": [
+    48,
+    42
+   ],
+   "farger": 26
+  },
+  "mon_mirror_perch_nv_attack_4": {
+   "storlek": [
+    36,
+    39
+   ],
+   "farger": 22
+  }
+ },
+ "varningar": [],
+ "konstpixel": 6.271
+}

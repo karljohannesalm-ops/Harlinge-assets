@@ -1,0 +1,28 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_char_milk_king_portrait.png",
+ "rutor": {
+  "char_milk_king_portrait_neutral": {
+   "storlek": [
+    40,
+    48
+   ],
+   "farger": 44
+  },
+  "char_milk_king_portrait_talar_1": {
+   "storlek": [
+    41,
+    48
+   ],
+   "farger": 47
+  },
+  "char_milk_king_portrait_talar_2": {
+   "storlek": [
+    41,
+    48
+   ],
+   "farger": 47
+  }
+ },
+ "varningar": [],
+ "konstpixel": 5.0
+}

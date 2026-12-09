@@ -1,0 +1,98 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_doll_cj0_legs_trousers_sv.png",
+ "rutor": {
+  "doll_cj0_legs_trousers_sv_ga_1": {
+   "storlek": [
+    42,
+    72
+   ],
+   "farger": 11
+  },
+  "doll_cj0_legs_trousers_sv_ga_2": {
+   "storlek": [
+    44,
+    71
+   ],
+   "farger": 13
+  },
+  "doll_cj0_legs_trousers_sv_ga_3": {
+   "storlek": [
+    44,
+    71
+   ],
+   "farger": 11
+  },
+  "doll_cj0_legs_trousers_sv_ga_4": {
+   "storlek": [
+    44,
+    71
+   ],
+   "farger": 11
+  },
+  "doll_cj0_legs_trousers_sv_idle": {
+   "storlek": [
+    36,
+    72
+   ],
+   "farger": 12
+  },
+  "doll_cj0_legs_trousers_sv_arbeta_1": {
+   "storlek": [
+    47,
+    72
+   ],
+   "farger": 13
+  },
+  "doll_cj0_legs_trousers_sv_arbeta_2": {
+   "storlek": [
+    47,
+    72
+   ],
+   "farger": 13
+  },
+  "doll_cj0_legs_trousers_sv_arbeta_3": {
+   "storlek": [
+    47,
+    72
+   ],
+   "farger": 12
+  },
+  "doll_cj0_legs_trousers_sv_arbeta_4": {
+   "storlek": [
+    47,
+    72
+   ],
+   "farger": 11
+  },
+  "doll_cj0_legs_trousers_sv_attack_1": {
+   "storlek": [
+    47,
+    72
+   ],
+   "farger": 11
+  },
+  "doll_cj0_legs_trousers_sv_attack_2": {
+   "storlek": [
+    47,
+    72
+   ],
+   "farger": 12
+  },
+  "doll_cj0_legs_trousers_sv_attack_3": {
+   "storlek": [
+    47,
+    72
+   ],
+   "farger": 12
+  },
+  "doll_cj0_legs_trousers_sv_attack_4": {
+   "storlek": [
+    47,
+    72
+   ],
+   "farger": 11
+  }
+ },
+ "varningar": [],
+ "konstpixel": 4.222
+}

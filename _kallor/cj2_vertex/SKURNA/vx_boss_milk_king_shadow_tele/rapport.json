@@ -1,0 +1,35 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_boss_milk_king_shadow_tele.png",
+ "rutor": {
+  "boss_milk_king_shadow_tele_varning_1": {
+   "storlek": [
+    42,
+    56
+   ],
+   "farger": 19
+  },
+  "boss_milk_king_shadow_tele_varning_2": {
+   "storlek": [
+    43,
+    56
+   ],
+   "farger": 20
+  },
+  "boss_milk_king_shadow_tele_varning_3": {
+   "storlek": [
+    44,
+    57
+   ],
+   "farger": 22
+  },
+  "boss_milk_king_shadow_tele_varning_4": {
+   "storlek": [
+    44,
+    57
+   ],
+   "farger": 18
+  }
+ },
+ "varningar": [],
+ "konstpixel": 3.0
+}

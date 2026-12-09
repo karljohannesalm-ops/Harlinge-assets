@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_dream_machine_nv.png",
+ "rutor": {
+  "mon_dream_machine_nv_idle": {
+   "storlek": [
+    79,
+    96
+   ],
+   "farger": 33
+  },
+  "mon_dream_machine_nv_attack_1": {
+   "storlek": [
+    78,
+    89
+   ],
+   "farger": 33
+  },
+  "mon_dream_machine_nv_attack_2": {
+   "storlek": [
+    82,
+    74
+   ],
+   "farger": 30
+  },
+  "mon_dream_machine_nv_attack_3": {
+   "storlek": [
+    83,
+    85
+   ],
+   "farger": 30
+  },
+  "mon_dream_machine_nv_attack_4": {
+   "storlek": [
+    78,
+    85
+   ],
+   "farger": 34
+  }
+ },
+ "varningar": [],
+ "konstpixel": 7.802
+}

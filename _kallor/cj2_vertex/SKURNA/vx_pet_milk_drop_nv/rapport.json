@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_pet_milk_drop_nv.png",
+ "rutor": {
+  "pet_milk_drop_nv_idle": {
+   "storlek": [
+    43,
+    48
+   ],
+   "farger": 15
+  },
+  "pet_milk_drop_nv_attack_1": {
+   "storlek": [
+    19,
+    25
+   ],
+   "farger": 13
+  },
+  "pet_milk_drop_nv_attack_2": {
+   "storlek": [
+    25,
+    22
+   ],
+   "farger": 16
+  },
+  "pet_milk_drop_nv_attack_3": {
+   "storlek": [
+    21,
+    24
+   ],
+   "farger": 15
+  },
+  "pet_milk_drop_nv_attack_4": {
+   "storlek": [
+    21,
+    26
+   ],
+   "farger": 16
+  }
+ },
+ "varningar": [],
+ "konstpixel": 7.667
+}

@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_sepia_carl_sv.png",
+ "rutor": {
+  "mon_sepia_carl_sv_idle": {
+   "storlek": [
+    48,
+    12
+   ],
+   "farger": 11
+  },
+  "mon_sepia_carl_sv_attack_1": {
+   "storlek": [
+    6,
+    12
+   ],
+   "farger": 8
+  },
+  "mon_sepia_carl_sv_attack_2": {
+   "storlek": [
+    8,
+    12
+   ],
+   "farger": 8
+  },
+  "mon_sepia_carl_sv_attack_3": {
+   "storlek": [
+    8,
+    12
+   ],
+   "farger": 10
+  },
+  "mon_sepia_carl_sv_attack_4": {
+   "storlek": [
+    6,
+    12
+   ],
+   "farger": 8
+  }
+ },
+ "varningar": [],
+ "konstpixel": 27.021
+}

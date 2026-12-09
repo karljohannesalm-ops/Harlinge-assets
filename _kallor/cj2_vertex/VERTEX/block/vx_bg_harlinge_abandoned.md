@@ -1,0 +1,4 @@
+SHEET vx_bg_harlinge_abandoned
+NATIVE_W = 270, NATIVE_H = 480, SCALE = 5, GUTTER = 8, GRID = 1 columns x 1 rows = 1 cells, grid size = 1390 x 2440 px (top-left of the image)
+Cells (row by row, left to right):
+r1c1 bg_harlinge_abandoned: Abandoned Harlinge: the same farm overgrown, broken windows, rusty roofs, tall grass and young birches in the yard, nobody around. Full 270x480 portrait illustration filling the whole cell, no magenta, no text.

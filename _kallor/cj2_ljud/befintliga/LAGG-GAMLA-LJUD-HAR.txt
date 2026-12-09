@@ -1,0 +1,4 @@
+Lägg ljuden från första CJA-spelet i den här mappen (mp3, wav, ogg, m4a, flac, opus, webm; undermappar går bra).
+Kör sedan:  python elevenlabs_kor.py --matcha
+Det föreslår vilket id varje gammal fil kan täcka. Lyssna och markera de som duger:
+            python elevenlabs_kor.py --tackt sfx_milk_gulp_1 klunk1.wav

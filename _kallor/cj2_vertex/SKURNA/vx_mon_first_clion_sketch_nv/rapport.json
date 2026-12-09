@@ -1,0 +1,42 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_mon_first_clion_sketch_nv.png",
+ "rutor": {
+  "mon_first_clion_sketch_nv_idle": {
+   "storlek": [
+    84,
+    72
+   ],
+   "farger": 26
+  },
+  "mon_first_clion_sketch_nv_attack_1": {
+   "storlek": [
+    71,
+    48
+   ],
+   "farger": 25
+  },
+  "mon_first_clion_sketch_nv_attack_2": {
+   "storlek": [
+    71,
+    48
+   ],
+   "farger": 24
+  },
+  "mon_first_clion_sketch_nv_attack_3": {
+   "storlek": [
+    71,
+    48
+   ],
+   "farger": 25
+  },
+  "mon_first_clion_sketch_nv_attack_4": {
+   "storlek": [
+    71,
+    48
+   ],
+   "farger": 25
+  }
+ },
+ "varningar": [],
+ "konstpixel": 9.236
+}

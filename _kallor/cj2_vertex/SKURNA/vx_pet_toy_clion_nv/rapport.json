@@ -1,0 +1,44 @@
+{
+ "kalla": "C:\\Users\\Johannes\\Desktop\\SpelAssets\\cj2-vertex\\assets\\VERTEX\\ut\\vx_pet_toy_clion_nv.png",
+ "rutor": {
+  "pet_toy_clion_nv_idle": {
+   "storlek": [
+    48,
+    1
+   ],
+   "farger": 2
+  },
+  "pet_toy_clion_nv_attack_1": {
+   "storlek": [
+    9,
+    1
+   ],
+   "farger": 0
+  },
+  "pet_toy_clion_nv_attack_2": {
+   "storlek": [
+    3,
+    1
+   ],
+   "farger": 0
+  },
+  "pet_toy_clion_nv_attack_3": {
+   "storlek": [
+    15,
+    1
+   ],
+   "farger": 0
+  },
+  "pet_toy_clion_nv_attack_4": {
+   "storlek": [
+    10,
+    1
+   ],
+   "farger": 0
+  }
+ },
+ "varningar": [
+  "modellen ritade 4 rader, beställt 2: de första som passar togs"
+ ],
+ "konstpixel": 28.271
+}
