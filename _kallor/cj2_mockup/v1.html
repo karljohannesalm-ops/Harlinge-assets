@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CJ2 menymockup</title>
+<meta name="claude:search" content="Mockup av menyer och gränssnitt för ett pixelkonstspel om en svensk gård, byggd av färdiga UI-ramar, knappar, mätare och ikoner. Visar två mobilskärmar och en datorskärm med toppfält, målpanel, flikar och kontextpanel ovanpå en spelvy, plus en lista över vilka bilder som användes och om de håller.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Overpass:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: en arbetsyta för ett stilbeslut, saklig runt omkring, spelets egen värld inuti ramarna
+   IDEA: en provtryckning: skärmarna monterade sida vid sida som på ett korrekturbord
+   PICTURE: själva skärmarna, i riktig storlek, med REF-stilens gård som spelvy
+   COLOUR and TYPE: mörk kolbotten (UI:t är mörkblått och koppar), Pixelify Sans i spelet, Overpass utanför
+   LAYOUT: två telefoner + en datorskärm, sedan bedömningen och tabellen över bilderna */
+:root{color-scheme:dark;--bg:#16181d;--ink:#e9e6df;--mut:#a7a39a;--cu:#d08a4a;--gold:#f3c24a;--navy:#141a33}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(4vw,16px);max-width:1400px;margin:0 auto}
+h1{font:800 clamp(30px,4vw,46px)/1.05 Overpass,sans-serif;margin:0 0 10px;text-wrap:balance}
+h2{font:800 26px/1.1 Overpass,sans-serif;margin:0 0 14px}
+.lead{color:var(--mut);max-width:72ch;margin:0}
+.note{font-size:13px;color:var(--mut)}
+img{display:block}
+.phones{display:flex;flex-wrap:wrap;gap:32px;justify-content:center;margin-top:28px}
+.cap{font-size:14px;color:var(--mut);margin:10px 0 0;text-align:center}
+
+/* ===== spel-UI ===== */
+.ui{font-family:VT323,monospace;color:#f4ecd8;position:relative;overflow:hidden;background:#0c1022}
+.phone{width:390px;height:844px;border-radius:44px;box-shadow:0 0 0 10px #050608,0 30px 60px #0008;flex:none}
+.r9{border-style:solid;border-width:9px 10px;border-image:url(a/b_rektangel_normal.png) 22 24 fill/9px 10px stretch}
+.r9.off{border-image-source:url(a/b_rektangel_inaktiv.png);color:#9a97a6}
+.r9.sel{border-image-source:url(a/b_rektangel_markerad.png)}
+.wood{border-style:solid;border-width:14px;border-image:url(a/f_tra.png) 30 fill/14px stretch}
+.land{border-style:solid;border-width:16px 18px;border-image:url(a/f_landsbygd.png) 34 36 fill/16px 18px stretch}
+.gold{border-style:solid;border-width:12px;border-image:url(a/f_guld.png) 26 fill/12px stretch}
+.bronze{border-style:solid;border-width:12px;border-image:url(a/f_brons.png) 26 fill/12px stretch}
+.ico{width:22px;height:22px;object-fit:contain;flex:none}
+.num{font-weight:700;white-space:nowrap}
+/* HUD */
+.hud{position:absolute;inset:0 0 auto;padding:46px 8px 6px;display:flex;gap:4px;align-items:center;background:linear-gradient(#0c1022,#0c1022ee);z-index:3}
+.chip{display:flex;align-items:center;gap:4px;padding:0 2px;font-size:20px;line-height:1}
+.chip small{font-size:14px;color:#b8d58a;display:block}
+.ring{position:relative;width:30px;height:30px}.ring img{width:30px;height:30px}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:12px}
+.bell{position:relative;margin-left:auto}
+.badge{position:absolute;right:-8px;top:-10px;width:22px;height:26px;background:url(a/r_notisbricka.png) center/contain no-repeat;display:grid;place-items:center;font-size:14px;font-weight:700;padding-bottom:6px}
+.clock{font-size:16px;line-height:1.15;text-align:right;color:#e6d7b0}
+/* målpanel */
+.goal{position:absolute;left:4px;right:4px;top:90px;z-index:3;display:flex;gap:8px;align-items:center;font-size:17px;line-height:1.2}
+.goal .pt{width:40px;height:40px;border-radius:4px;object-fit:cover;flex:none}
+.bar{position:relative;height:24px;margin-top:4px}
+.bar>i,.bar>b{position:absolute;inset:0;border-style:solid;border-width:9px 14px;border-image:url(a/m_tom_gron.png) 34 46 fill/9px 14px stretch}
+.bar>b{border-image-source:url(a/m_fylld_gron.png);clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.bar.bl>i{border-image-source:url(a/m_tom_bla.png)}.bar.bl>b{border-image-source:url(a/m_fylld_bla.png)}
+.bar span{position:absolute;inset:0;display:grid;place-items:center;font-size:14px;font-weight:700;text-shadow:0 1px 0 #000}
+/* spelvy */
+.world{position:absolute;left:0;right:0;background:url(a/ref.jpg) center/cover;image-rendering:auto}
+.tag{position:absolute;font-size:17px;padding:0 4px}
+.drink{position:absolute;right:18px;width:132px;height:132px;background:url(a/b_cirkel_guld_klar.png) center/contain no-repeat;display:grid;place-items:center;border:0;color:#fff;font:400 20px VT323;padding-top:6px;cursor:pointer;filter:drop-shadow(0 6px 8px #0009)}
+.drink img{width:46px;height:46px;margin:0 auto -2px}
+.drink span{display:block;text-shadow:0 2px 0 #000}
+.float{position:absolute;font:400 26px VT323;color:#fff7c4;text-shadow:0 2px 0 #000;animation:up 1.6s ease-out infinite}
+@keyframes up{from{transform:translateY(0);opacity:1}to{transform:translateY(-40px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.float{animation:none}}
+/* bottenark */
+.sheet{overflow:hidden;position:absolute;left:0;right:0;bottom:78px;z-index:2;padding:6px 8px 8px;background:#0c1022;border-top:2px solid #6b4426}
+.grip{width:44px;height:5px;border-radius:3px;background:#6b5a48;margin:0 auto 6px}
+.sh-h{display:flex;align-items:center;justify-content:space-between;font-size:21px;font-weight:700;margin:2px 4px 6px}
+.qty{display:flex;gap:3px}.qty .r9{font-size:16px;padding:0 2px;min-width:38px;text-align:center}
+.row{display:flex;align-items:center;gap:8px;margin-bottom:5px;padding:2px 0}
+.row .ico{width:34px;height:34px}
+.row .t{flex:1;font-size:18px;line-height:1.15}.row .t small{display:block;font-size:14px;color:#b5ad98}
+.buy{font-size:17px;display:flex;align-items:center;gap:3px;min-width:84px;justify-content:center;padding:1px 0}
+.buy .ico{width:15px;height:15px}
+.lock{width:34px;height:40px;object-fit:contain}
+.divi{height:16px;background:url(a/r_avdelare.png) center/auto 100% no-repeat;margin:2px 0 4px}
+/* bottenrad */
+.tabs{position:absolute;left:0;right:0;bottom:0;height:78px;z-index:3;display:grid;grid-template-columns:repeat(6,1fr);gap:2px;padding:4px 4px 16px;background:#090c18}
+.tab{border-style:solid;border-width:8px 8px 4px;border-image:url(a/b_flik_normal.png) 18 18 10 fill/8px 8px 4px stretch;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;line-height:1;gap:2px;color:#d8ccb0}
+.tab img{width:28px;height:28px;object-fit:contain}
+.tab.on{border-image-source:url(a/b_flik_markerad.png);color:#fff}
+.dots{width:28px;height:28px;display:flex;gap:3px;align-items:center;justify-content:center}.dots i{width:5px;height:5px;background:#d08a4a;box-shadow:0 0 0 1px #000}
+/* gården */
+.node{position:absolute;display:flex;flex-direction:column;align-items:center;font-size:16px;gap:2px}
+.node .tag{position:static}.node .k{width:40px;height:40px;background:url(a/b_kvadrat_normal.png) center/100% 100%;display:grid;place-items:center}
+.node .k img{width:26px;height:26px}
+.node.on .k{background-image:url(a/b_kvadrat_markerad.png)}
+.toast{position:absolute;z-index:4;display:flex;gap:8px;align-items:center;font-size:17px;line-height:1.2}
+.toast img{width:40px;height:40px}
+.slot{width:52px;height:64px;position:relative;flex:none}
+.slot img{position:absolute}
+.slot .pf{inset:5px 6px 6px;width:40px;height:52px;object-fit:cover;border-radius:3px}
+.slot .fr{inset:0;width:52px;height:64px}
+.empty{width:52px;height:64px;background:url(a/r_common.png) center/100% 100%;display:grid;place-items:center;color:#8c8a95;font-size:29px;flex:none}
+.rcp{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.rcp .t{flex:1;font-size:17px;line-height:1.2}.rcp .t small{color:#b5ad98;font-size:14px}
+/* desktop */
+.deskwrap{width:100%;aspect-ratio:1280/800;position:relative;margin-top:24px;border-radius:10px;box-shadow:0 0 0 8px #050608,0 30px 60px #0008;overflow:hidden}
+.desk{width:1280px;height:800px;transform-origin:0 0;position:absolute;left:0;top:0}
+.desk .hud{padding:10px 16px;height:58px;gap:14px}
+.desk .chip{font-size:23px}.desk .ico{width:28px;height:28px}
+.side{position:absolute;left:0;top:58px;bottom:0;width:92px;background:#090c18;padding:10px 8px;display:flex;flex-direction:column;gap:6px;z-index:3}
+.side .tab{height:64px;font-size:14px}
+.side .tab img{width:30px;height:30px}
+.desk .goal{left:104px;top:70px;right:auto;width:330px;font-size:18px}
+.desk .world{left:92px;right:380px;top:58px;bottom:0}
+.ctx{position:absolute;right:0;top:58px;bottom:0;width:380px;padding:12px;z-index:3;background:#0c1022;border-left:2px solid #6b4426;overflow:hidden}
+.desk .drink{right:auto;left:40%;width:150px;height:150px}
+.desk .toast{right:392px;bottom:18px;width:300px}
+/* bedömning */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;margin-top:10px}
+.verdict{border-left:4px solid var(--cu);padding:2px 0 2px 16px}
+.verdict p{margin:0 0 10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #2c2f37;vertical-align:top}
+th{color:var(--mut);font-weight:700}
+td code{font-size:12.5px;color:#e5c49a;overflow-wrap:anywhere}
+.ok{color:#9bd27a;font-weight:700}.mid{color:#f3c24a;font-weight:700}.no{color:#f08a7a;font-weight:700}
+.thumbs{display:flex;gap:4px;flex-wrap:wrap}.thumbs img{width:28px;height:28px;object-fit:contain;background:#262a35;border-radius:3px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="band">
+  <h1>Menyerna byggda av det UI-material som redan finns</h1>
+  <p class="lead">Mobil 390 × 844 och dator 1280 × 800 enligt designens avsnitt 3. Varje ram, knapp, mätare och ikon är en bild ur Harlinge-assets (commit ca038b3), inget är ritat på nytt. Spelvyn i mitten är REF-stil-bilden, så kontrasten mellan menyer och spelgrafik syns direkt. Talen följer 6.1 för ett läge i kapitel 1: 12 Mjölkpaket, 4 Kylskåp, Ladugården nivå 2.</p>
+  <div class="phones">
+    <div><div class="ui phone" id="m1"></div><p class="cap">Mobil, fliken Köket med bottenarket uppdraget</p></div>
+    <div><div class="ui phone" id="m2"></div><p class="cap">Mobil, fliken Gården med Ladugården vald</p></div>
+  </div>
+</section>
+<section class="band">
+  <h2>Dator</h2>
+  <p class="lead">Vänster sidomeny med flikikoner, målpanelen uppe till vänster, kontextpanelen i höger kolumn och toasts nere till höger.</p>
+  <div class="deskwrap" id="dw"><div class="ui desk" id="d1"></div></div>
+</section>
+<section class="band">
+  <h2>Håller materialet?</h2>
+  <div class="grid2">
+    <div class="verdict">
+      <p><b>Ja, som grund för menystilen.</b> Knapparna, panelerna och mätarna i <code>cja2_40</code>–<code>cja2_42</code> hör ihop: mörkblå botten, kopparkant och en tydlig tillståndsserie (normal, markerad, nedtryckt, inaktiv, låst, guld). De klarar 9-slice, så samma bild sträcker sig från en köpknapp till en hel panel, och de syns tydligt mot den ljusa sommargrafiken.</p>
+      <p><b>Det som skaver:</b> bilderna är pixelstilsmålningar på 160–260 px, inte ritade på designens rutnät (16 px-hörn, heltalsskala). Nedskalade blir kanterna mjuka i stället för knivskarpa. Ikonerna i <code>cja2_03</code> och <code>cja2_17</code> är vackra men detaljrika; vid 22–28 px i HUD:en blir flera av dem grumliga.</p>
+      <p><b>Krock mot spelgrafiken:</b> porträtten i <code>cja2_05</code> är realistiska, medan REF-stilens Carl-Johan är chibi med vit keps bakfram. I UI:t ser det ut som två olika personer.</p>
+    </div>
+    <div class="verdict">
+      <p><b>Saknas för den här layouten:</b> en VP-ikon (här lånad från <i>originalisering</i>), en telefonikon för fliken Telefonen (här <i>inkorg</i>), ett mjölkpaket (bara flaskan finns), en ikon för Kylskåpet (här <i>mjölksilon</i>), en ikon för "Mer" (ritad med tre rutor) och en ikon för djupet.</p>
+      <p><b>Underkänt:</b> <code>ui_kit_rarity_frames_buttons_boss_bars_popups</code> har engelsk text inbränd (VICTORY, CANCEL, UPGRADE, CLAIM). Den användes inte.</p>
+      <p><b>Förslag:</b> behåll ramarna och knapparna som de är för menyerna, och beställ om bara 24 × 24-ikonerna för HUD och flikar i REF-stilens palett, plus ett porträttset i chibi-stil.</p>
+    </div>
+  </div>
+</section>
+<section class="band">
+  <h2>Bilderna som användes</h2>
+  <table class="stack">
+    <thead><tr><th>Sort</th><th>Mapp i Harlinge-assets</th><th>Filer</th><th>Används till</th><th>Bedömning</th></tr></thead>
+    <tbody id="tb"></tbody>
+  </table>
+  <p class="note">Typsnittet i mockupen är VT323 (fri licens) som provtypsnitt; ett eget pixeltypsnitt med å, ä och ö finns inte bland bilderna. Alla mappar ligger under <code>pixel_art/hd_sliced/ui/</code>. Siffror och texter är provdata ur designdokumentet för ett tänkt läge i kapitel 1.</p>
+</section>
+<script>
+{
+const A='a/';
+const tabsM=(on)=>[['Köket','i_mjolk'],['Telefonen','i_inkorg'],['Gården','i_hem'],['Clion','i_clio'],['Skills','i_mekanik'],['Mer','']].map(([n,i])=>`<div class="tab${n===on?' on':''}">${i?`<img src="${A}${i}.png" alt="">`:'<div class="dots"><i></i><i></i><i></i></div>'}${n}</div>`).join('');
+const hud=`<div class="hud">
+ <div class="chip"><img class="ico" src="${A}i_originalisering.png" alt=""><div><span class="num">1 248</span><small>+38/s</small></div></div>
+ <div class="chip"><img class="ico" src="${A}i_mjolk.png" alt=""><div><span class="num">38</span><small>+0,8/s</small></div></div>
+ <div class="chip ring"><img src="${A}m_ring_6.png" alt=""><b>60%</b></div>
+ <div class="chip"><img class="ico" src="${A}i_rekursion.png" alt=""><span class="num">0</span></div>
+ <div class="clock">Dag 3<br>07:42</div>
+ <div class="bell"><img class="ico" src="${A}i_inkorg.png" alt="" style="width:30px;height:30px"><span class="badge">2</span></div>
+</div>`;
+const goal=(c)=>`<div class="goal land${c?' '+c:''}"><img class="pt" src="${A}c_1997.png" alt=""><div style="flex:1">Tjäna 5 000 VP totalt för att låsa upp Garaget<div class="bar" style="--p:68%"><i></i><b></b><span>3 410 / 5 000</span></div></div></div>`;
+const prod=[
+ ['p_forsta_mjolken','Mjölkpaketet','12 st · 12 VP/s','80',1],
+ ['p_mjolksilon','Kylskåpet','4 st · 12 VP/s · 0,8 mjölk/s','175',1],
+ ['p_ladugarden','Ladugården','nivå 2 · 24 VP/s · 2 råmat./s','1 455',0]];
+const buy=(c,ok)=>`<div class="r9 buy${ok?'':' off'}"><img class="ico" src="${A}i_originalisering.png" alt="">${c}</div>`;
+const rows=prod.map(([i,n,s,c,ok])=>`<div class="row"><img class="ico" src="${A}${i}.png" alt=""><div class="t">${n}<small>${s}</small></div>${buy(c,ok)}</div>`).join('')+
+ `<div class="row"><img class="lock" src="${A}r_lasbricka.png" alt=""><div class="t" style="color:#9a97a6">Garaget<small>Låses upp vid 5 000 VP totalt</small></div></div>`;
+const clicks=`<div class="row"><img class="ico" src="${A}s_mjolkdrickande.png" alt=""><div class="t">Helmjölk<small>+5 VP per klick</small></div>${buy('500',1)}</div>
+<div class="row"><img class="ico" src="${A}s_mjolkproduktion.png" alt=""><div class="t">Mjölkmustasch<small>Klick ger 1 % av VP/s</small></div>${buy('5 000',0)}</div>`;
+const qty=`<div class="qty"><span class="r9 sel">×1</span><span class="r9">×10</span><span class="r9">×100</span><span class="r9">max</span></div>`;
+const drink=(b)=>`<button class="drink" style="bottom:${b}px"><span><img src="${A}i_mjolk.png" alt="">Drick mjölk</span></button>`;
+
+document.getElementById('m1').innerHTML=hud+goal()+
+ `<div class="world" style="top:168px;height:286px;background-position:40% 62%">
+   ${drink(12)}<div class="float" style="left:200px;bottom:150px">+3 VP</div>
+   </div>
+ <div class="sheet" style="top:452px"><div class="grip"></div>
+  <div class="sh-h">Klickuppgraderingar</div>${clicks}
+  <div class="divi"></div>
+  <div class="sh-h">Producenter ${qty}</div>${rows.split('<div class="row">').slice(0,3).join('<div class="row">')}</div>
+ <div class="tabs">${tabsM('Köket')}</div>`;
+
+document.getElementById('m2').innerHTML=hud+
+ `<div class="toast gold" style="left:10px;right:10px;top:92px"><img src="${A}p_forsta_mjolken.png" alt=""><div><b>Achievement</b><br>Första mjölken</div></div>
+ <div class="world" style="top:150px;height:290px;background-position:62% 40%">
+   <div class="node on" style="left:16px;top:160px"><div class="k"><img src="${A}p_ladugarden.png" alt=""></div><span class="tag wood">Ladugården</span></div>
+   <div class="node" style="left:170px;top:20px"><div class="k"><img src="${A}p_prastgarden.png" alt=""></div><span class="tag wood">Prästgården</span></div>
+   <div class="node" style="left:280px;top:170px;opacity:.6"><div class="k"><img class="lock" src="${A}r_lasbricka.png" alt="" style="width:24px;height:28px"></div><span class="tag wood">Garaget</span></div>
+ </div>
+ <div class="sheet" style="top:432px"><div class="grip"></div>
+  <div class="sh-h">Ladugården nivå 2 <span style="font-size:17px;color:#b8d58a">24 VP/s</span></div>
+  <div class="rcp"><img class="ico" src="${A}s_stapla_ho.png" alt="" style="width:34px;height:34px"><div class="t">Höbal <small>· aktivt · 2 råmaterial / 10 s</small><div class="bar bl" style="--p:60%"><i></i><b></b><span>6 / 10 s</span></div></div></div>
+  <div class="rcp" style="opacity:.75"><img class="ico" src="${A}s_mjolka.png" alt="" style="width:34px;height:34px"><div class="t">Morgonmjölkning<br><small>2 råmaterial → 5 mjölk / 15 s</small></div>${buy('Välj',1).replace(/<img[^>]*>/,'')}</div>
+  <div class="divi"></div>
+  <div class="sh-h" style="font-size:18px">Bemanning 1 / 1 <span style="font-size:16px;color:#b5ad98">tränar Jordbruk</span></div>
+  <div style="display:flex;gap:8px;align-items:center;margin:0 4px 8px">
+   <div class="slot"><img class="pf" src="${A}c_glad.png" alt=""><img class="fr" src="${A}r_uncommon.png" alt=""></div>
+   <div class="empty">+</div><div style="font-size:16px;color:#b5ad98;line-height:1.25">Fler platser vid nivå 25</div></div>
+  <div style="display:flex;gap:6px">${qty}<div class="r9 off buy" style="flex:1"><img class="ico" src="${A}i_originalisering.png" alt="">Uppgradera 1 455</div></div>
+ </div>
+ <div class="tabs">${tabsM('Gården')}</div>`;
+
+const side=[['Köket','i_mjolk'],['Telefonen','i_inkorg'],['Gården','i_hem'],['Clion','i_clio'],['Skills','i_mekanik'],['Prestige','i_timglas'],['Samlingar','i_forskningsbok']].map(([n,i])=>`<div class="tab${n==='Köket'?' on':''}"><img src="${A}${i}.png" alt="">${n}</div>`).join('')+`<div style="flex:1"></div><div class="tab"><img src="${A}i_installningar.png" alt="">Inställn.</div>`;
+document.getElementById('d1').innerHTML=hud.replace('class="hud"','class="hud" style="padding:10px 16px"')+
+ `<div class="side">${side}</div>
+ <div class="world">${drink(36)}<div class="float" style="left:440px;bottom:190px">+3 VP</div></div>
+ ${goal()}
+ <div class="ctx"><div class="sh-h">Köket ${qty}</div>
+  <div class="divi"></div><div class="sh-h" style="font-size:20px">Klickuppgraderingar</div>${clicks}
+  <div class="divi"></div><div class="sh-h" style="font-size:20px">Producenter</div>${rows}
+  <div class="bronze" style="margin-top:8px;font-size:17px;line-height:1.3;color:#e6d7b0">Ladugården · nivå 2<br>Nästa milstolpe vid nivå 10: produktionen ×2</div>
+ </div>
+ <div class="toast gold"><img src="${A}p_forsta_mjolken.png" alt=""><div><b>Achievement</b><br>Första mjölken</div></div>`;
+document.querySelector('#d1 .hud').style.cssText='padding:10px 16px;height:58px';
+
+const dw=document.getElementById('dw'),d1=document.getElementById('d1');
+const fit=()=>{d1.style.transform=`scale(${dw.clientWidth/1280})`};
+const ro=new ResizeObserver(fit);ro.observe(dw);
+
+const T=[
+ ['Knappar','buttons/cja2_41_ui_knappar','rektangel_normal, _inaktiv, _markerad, flik_normal, flik_markerad, kvadrat_normal, kvadrat_markerad, cirkel_guld_klar',['b_rektangel_normal','b_flik_markerad','b_kvadrat_normal','b_cirkel_guld_klar'],'Köpknappar, ×1/×10/max, flikar, kartnoder, Drick mjölk','ok','Håller. Hel tillståndsserie, fungerar som 9-slice.'],
+ ['Paneler','frames_panels/cja2_40_ui_paneler','tra, landsbygd, guld, brons',['f_tra','f_landsbygd','f_guld','f_brons'],'Målpanel, platsetiketter, toast, infoplatta','ok','Håller. Landsbygd och trä passar gården; kosmos och urverk sparas till senare lager.'],
+ ['Mätare','bars/cja2_42_ui_mataren','tom_/fylld_ gron, guld, bla, ring_6',['m_tom_gron','m_fylld_gron','m_ring_6'],'Målets förlopp, receptets cykel, stabilitetsringen','mid','Håller, men fyllningen måste klippas i koden (tom + fylld i lager). Ringen har bara 8 steg.'],
+ ['Ramar och brickor','frames_panels/cja2_42_ui_mataren','notisbricka, lasbricka, avdelare, uncommon, common',['r_notisbricka','r_lasbricka','r_avdelare','r_uncommon'],'Notis på telefonen, låst producent, avdelare, bemanningsplats','ok','Håller. Rarityramarna följer designens färger.'],
+ ['UI-ikoner','icons/cja2_03_ui_prestige','mjolk, inkorg, hem, mekanik, timglas, forskningsbok, installningar, rekursion, originalisering',['i_mjolk','i_inkorg','i_hem','i_mekanik','i_installningar'],'HUD och flikar','mid','Tydliga i 28 px och uppåt, grumliga i 22 px. VP, telefon, mjölkpaket och djup saknas.'],
+ ['Valuta','icons/cja2_43_valutor','clioorden',['i_clio'],'Fliken Clion','mid','Medaljongform, tung som flikikon.'],
+ ['Achievements','icons/cja2_17_achievements','forsta_mjolken, mjolksilon, ladugarden, prastgarden',['p_forsta_mjolken','p_ladugarden','p_prastgarden'],'Producenternas ikoner, kartnoder, toast','mid','Fina som achievements. Som producentikoner för lika varandra (samma lagerkrans).'],
+ ['Skills och aktiviteter','icons/cja2_12_skills, cja2_39_skillaktiviteter','mjolkdrickande, mjolkproduktion, stapla_ho, mjolka',['s_mjolkdrickande','s_stapla_ho','s_mjolka'],'Klickuppgraderingar och recept','mid','Rätt motiv, men figuren i aktiviteterna är en annan Carl-Johan än i REF-stilen.'],
+ ['Porträtt','portraits/cja2_05_carl_portratt','1997, glad',['c_1997','c_glad'],'Målpanelen och bemanningsplatsen','no','Realistisk stil, krockar med chibi-figuren och den vita kepsen i spelgrafiken.'],
+ ['UI-kit (ej använt)','frames_panels/ui_kit_rarity_frames_buttons_boss_bars_popups','48 filer',[],'Inget','no','Underkänt: engelsk text inbränd i knappar och banderoller.']];
+const V={ok:'Håller',mid:'Håller delvis',no:'Håller inte'};
+document.getElementById('tb').innerHTML=T.map(([s,m,f,th,u,v,c])=>`<tr><td>${s}</td><td><code>${m}</code></td><td><div class="thumbs">${th.map(x=>`<img src="${A}${x}.png" alt="">`).join('')}</div><span class="note">${f}</span></td><td>${u}</td><td><span class="${v}">${V[v]}</span><br>${c}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
