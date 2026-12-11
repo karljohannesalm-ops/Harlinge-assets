@@ -1,0 +1,6503 @@
+{
+ "om": "johannes GPT-ark 2026-12-11 (magenta), ett id och ett svenskt namn per ruta i läsordning. Läses av tools/gpt_ark.py.",
+ "saker": [
+  {
+   "id": "by_lanthandel",
+   "namn": "Lanthandel med markis",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/by_byggnader/by_lanthandel.png",
+   "storlek": [
+    186,
+    206
+   ],
+   "sha256": "5b2f3a8790e04246bb5c8430c45cf44cd3dc6dad8ebce86d0292d2dbae669409"
+  },
+  {
+   "id": "by_gul_bod",
+   "namn": "Gul handelsbod",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/by_byggnader/by_gul_bod.png",
+   "storlek": [
+    179,
+    205
+   ],
+   "sha256": "e9d393f16e714d48baeebf0dfca15efa583ecedd6afa061aafae7cc94dc43385"
+  },
+  {
+   "id": "by_bageri_ljust",
+   "namn": "Bageri, ljust",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/by_byggnader/by_bageri_ljust.png",
+   "storlek": [
+    178,
+    201
+   ],
+   "sha256": "1c6c8ea92f6236d339f028e4d0787b461c68c01de5cc7ac941f60ba6859651eb"
+  },
+  {
+   "id": "by_bageri_rott",
+   "namn": "Bageri, rött",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/by_byggnader/by_bageri_rott.png",
+   "storlek": [
+    177,
+    204
+   ],
+   "sha256": "f8ac96efa7d32baab4b680d9879b7e87b6af83c26091818ea19f86aa85d9cd8f"
+  },
+  {
+   "id": "by_bageri_gult",
+   "namn": "Gult bageri med kringla",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/by_byggnader/by_bageri_gult.png",
+   "storlek": [
+    177,
+    196
+   ],
+   "sha256": "f73eed766362185e760034088e6a494c241d41eee1cf940e1d865f6fbd52b8a1"
+  },
+  {
+   "id": "by_mejeri",
+   "namn": "Mejeri med mjölkkrukor",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/by_byggnader/by_mejeri.png",
+   "storlek": [
+    183,
+    208
+   ],
+   "sha256": "9c7d66f8e399dcbb5f6c7ca645041ba247acc686bae0713cc5267cfa6ec76f4c"
+  },
+  {
+   "id": "by_vindskydd",
+   "namn": "Vindskydd",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/by_byggnader/by_vindskydd.png",
+   "storlek": [
+    180,
+    161
+   ],
+   "sha256": "094a163b2ba498dc8e3aac2bd8eb2f5a118d2d7504c92f93c5768b082876735d"
+  },
+  {
+   "id": "by_busshallplats",
+   "namn": "Busshållplats",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/by_byggnader/by_busshallplats.png",
+   "storlek": [
+    176,
+    144
+   ],
+   "sha256": "fb0f1909d8eb93b0fc1615459396a15b7d23617a275e0c6714cf99cd6c63e118"
+  },
+  {
+   "id": "by_station_liten",
+   "namn": "Liten station",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/by_byggnader/by_station_liten.png",
+   "storlek": [
+    195,
+    159
+   ],
+   "sha256": "0d5566763d03d603d3a0719852d653e802fe7675b382257a4ef2d29e6c88face"
+  },
+  {
+   "id": "by_vantsal",
+   "namn": "Väntsal med glas",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/by_byggnader/by_vantsal.png",
+   "storlek": [
+    174,
+    165
+   ],
+   "sha256": "8731452307a483d04fe7b6bc062c0e911c7c844b8c20023a1e5489f4651c8f03"
+  },
+  {
+   "id": "by_station_klocka",
+   "namn": "Station med klocka",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/by_byggnader/by_station_klocka.png",
+   "storlek": [
+    189,
+    167
+   ],
+   "sha256": "b49fffb49ee0c94c475a1299e5c12f475ef65cc57db3b34ada68867c6e5ae9d2"
+  },
+  {
+   "id": "by_stationshus",
+   "namn": "Gult stationshus",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/by_byggnader/by_stationshus.png",
+   "storlek": [
+    184,
+    155
+   ],
+   "sha256": "7933343b779fbbbe1242e988b57bb3dbfae3a11ee80bae546a75e09de686c473"
+  },
+  {
+   "id": "by_hus_portik",
+   "namn": "Rött hus med portik",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/by_byggnader/by_hus_portik.png",
+   "storlek": [
+    188,
+    176
+   ],
+   "sha256": "9f3480bccfc847d7aed0bb9a775856991fbf82b4805faca1b5ddbc484be80920"
+  },
+  {
+   "id": "by_skola_gul",
+   "namn": "Gul skola",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/by_byggnader/by_skola_gul.png",
+   "storlek": [
+    180,
+    170
+   ],
+   "sha256": "0ea63775b3a655007f46271975ffe2f322a2dbde72f7758d2f1ca3ce8353765f"
+  },
+  {
+   "id": "by_kommunhus_sten",
+   "namn": "Kommunhus i sten",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/by_byggnader/by_kommunhus_sten.png",
+   "storlek": [
+    171,
+    205
+   ],
+   "sha256": "24c5f19dc59b8e726ae7e37eabcd0d223711c7fab17239230a080c75403f575b"
+  },
+  {
+   "id": "by_skola_rod",
+   "namn": "Röd skola",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/by_byggnader/by_skola_rod.png",
+   "storlek": [
+    185,
+    159
+   ],
+   "sha256": "beaca4b1e6749a8c45b36b12891364d13c4fdb0134776c124b97c891c3906fe6"
+  },
+  {
+   "id": "by_skola_lang",
+   "namn": "Lång gul skola",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/by_byggnader/by_skola_lang.png",
+   "storlek": [
+    173,
+    187
+   ],
+   "sha256": "89b7d6cce6cad04108d8880aa90d47f93652f43a083e9b3d04d12d06b2f6b50e"
+  },
+  {
+   "id": "by_radhus_klocka",
+   "namn": "Rådhus med klocka",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/by_byggnader/by_radhus_klocka.png",
+   "storlek": [
+    185,
+    209
+   ],
+   "sha256": "82b8401c5d6076da76fb6063936fb02e2cfc4d31ead6a0f6d28e0ca7fd13f532"
+  },
+  {
+   "id": "by_kapell",
+   "namn": "Vitt kapell",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/by_byggnader/by_kapell.png",
+   "storlek": [
+    182,
+    206
+   ],
+   "sha256": "4365025c63b955b6ab6493fc88b5adab85efb40e0e137f1df30c1c9933175ef3"
+  },
+  {
+   "id": "by_kyrka_rod",
+   "namn": "Röd kyrka med spira",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/by_byggnader/by_kyrka_rod.png",
+   "storlek": [
+    166,
+    223
+   ],
+   "sha256": "35bd0f9d6c5a4cbe75716aefbb8f38cff37205c34816d23f44b8500632a646bc"
+  },
+  {
+   "id": "by_kyrka_sten",
+   "namn": "Stenkyrka",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/by_byggnader/by_kyrka_sten.png",
+   "storlek": [
+    189,
+    176
+   ],
+   "sha256": "794ebb17e5dbd5c1fd67a868115d9678594a2f5a9302b48e149633083a41aabd"
+  },
+  {
+   "id": "by_kyrka_vit",
+   "namn": "Vit kyrka",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/by_byggnader/by_kyrka_vit.png",
+   "storlek": [
+    190,
+    240
+   ],
+   "sha256": "64bd44957e1a846b0ab7d9b51678c99c1a2a9acdde7b775192bf807b7e3c832d"
+  },
+  {
+   "id": "by_klockstapel",
+   "namn": "Klockstapel",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/by_byggnader/by_klockstapel.png",
+   "storlek": [
+    122,
+    222
+   ],
+   "sha256": "cd3251b01f4f623b10bdcb66cb1c34e1cb660c080c7b74cb6cf2ee19f7d4b321"
+  },
+  {
+   "id": "by_klocktorn",
+   "namn": "Klocktorn",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/by_byggnader/by_klocktorn.png",
+   "storlek": [
+    99,
+    226
+   ],
+   "sha256": "1d1402e8fe8e3c32d379941c64fa53584996a7985c96a4868af90c5c8c563892"
+  },
+  {
+   "id": "by_brandstation",
+   "namn": "Brandstation",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/by_byggnader/by_brandstation.png",
+   "storlek": [
+    185,
+    190
+   ],
+   "sha256": "da8a7233107a46c778dd1a1801d782715a942197a916f54bf25f80831f1c6fbd"
+  },
+  {
+   "id": "by_smedja_tegel",
+   "namn": "Smedja i tegel",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/by_byggnader/by_smedja_tegel.png",
+   "storlek": [
+    180,
+    184
+   ],
+   "sha256": "e3ecfcb71b8419b3b5485b2f2b3a6452220f6ed737a32e02ad3fd73f8461ec9b"
+  },
+  {
+   "id": "by_verkstad_gul",
+   "namn": "Gul verkstad",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/by_byggnader/by_verkstad_gul.png",
+   "storlek": [
+    176,
+    140
+   ],
+   "sha256": "d5cbc8816ea62d33b08c056b4024fa006cb46e5d9e0da3bf0d7a70d09482920b"
+  },
+  {
+   "id": "by_smedja_rod",
+   "namn": "Röd smedja",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/by_byggnader/by_smedja_rod.png",
+   "storlek": [
+    181,
+    147
+   ],
+   "sha256": "222bc19da4800c185b2fea89e3ed335f4a04d3315b2146c7888348dee59841a0"
+  },
+  {
+   "id": "by_verkstad_stuga",
+   "namn": "Gul verkstadsstuga",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/by_byggnader/by_verkstad_stuga.png",
+   "storlek": [
+    183,
+    137
+   ],
+   "sha256": "d0c07c2bfc2f735a5758d7885e0fab601c892cfcfbb8475184108009bf189c2f"
+  },
+  {
+   "id": "by_vedbod",
+   "namn": "Röd bod med ved",
+   "kategori": "byggnad",
+   "ark": "by_byggnader",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/by_byggnader/by_vedbod.png",
+   "storlek": [
+    180,
+    157
+   ],
+   "sha256": "291066bee951808acc8d0a8922f002115d9bb6dad8f32aa8e3dc025ac83d5151"
+  },
+  {
+   "id": "trad_apel",
+   "namn": "Äppelträd",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/tradgard/trad_apel.png",
+   "storlek": [
+    175,
+    205
+   ],
+   "sha256": "a451ef4ea86d9377eb7c7e7d012269e5f42a875e7826531aa2a21d8357c2a290"
+  },
+  {
+   "id": "trad_paron",
+   "namn": "Päronträd",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/tradgard/trad_paron.png",
+   "storlek": [
+    172,
+    206
+   ],
+   "sha256": "2398e55c9ef42d4bf664874c7affb0c6b9f822ada92949a421c538397d5f26cf"
+  },
+  {
+   "id": "trad_korsbar",
+   "namn": "Körsbärsträd",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/tradgard/trad_korsbar.png",
+   "storlek": [
+    170,
+    206
+   ],
+   "sha256": "f863a8636b0f87e22ecdfa6d7aaff348fcf6882f68dc9d44ca5b6e5d26ac39f0"
+  },
+  {
+   "id": "trad_plommon",
+   "namn": "Plommonträd",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/tradgard/trad_plommon.png",
+   "storlek": [
+    172,
+    206
+   ],
+   "sha256": "0642a7c1ce2d44c745132082c2aa0a91acf499def08194ee0f7c21705cf4f43c"
+  },
+  {
+   "id": "trad_kvitten",
+   "namn": "Kvitten",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/tradgard/trad_kvitten.png",
+   "storlek": [
+    175,
+    207
+   ],
+   "sha256": "5a2b5e06afca65a90b186c8bc73b7b385d1342a2457ea415a034b33089f2fdf8"
+  },
+  {
+   "id": "trad_ronn_bar",
+   "namn": "Rönn med bär",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/tradgard/trad_ronn_bar.png",
+   "storlek": [
+    176,
+    207
+   ],
+   "sha256": "95141fd3d0e1d6c434620fdbbe12dde24e70af169bd6a6cbdd41fcf5297b3612"
+  },
+  {
+   "id": "odling_kal",
+   "namn": "Odlingslåda, kål",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/tradgard/odling_kal.png",
+   "storlek": [
+    171,
+    182
+   ],
+   "sha256": "e6881f94e87b0ab76c085d4814208702b3fd8087a4c91e93590e1b10876530c9"
+  },
+  {
+   "id": "odling_rodbeta",
+   "namn": "Odlingslåda, rödbetor",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/tradgard/odling_rodbeta.png",
+   "storlek": [
+    170,
+    185
+   ],
+   "sha256": "a1636edbaf18dcd1e92a7bc8548612413a28d7a373f251ac0046e6544d5f4ed8"
+  },
+  {
+   "id": "odling_sallad",
+   "namn": "Odlingslåda, sallad",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/tradgard/odling_sallad.png",
+   "storlek": [
+    167,
+    182
+   ],
+   "sha256": "d2a173260d8bbb879f246e6f963f480699645fc3000b49a9e1dedb8eea8f8a40"
+  },
+  {
+   "id": "odling_jordgubbar",
+   "namn": "Odlingslåda, jordgubbar",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/tradgard/odling_jordgubbar.png",
+   "storlek": [
+    172,
+    181
+   ],
+   "sha256": "131d7b1be978745ae54723fd9806e2f1ccbfd84f99dfd360adec5af41e4da30c"
+  },
+  {
+   "id": "odling_blommor",
+   "namn": "Odlingslåda, blommor",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/tradgard/odling_blommor.png",
+   "storlek": [
+    174,
+    202
+   ],
+   "sha256": "51ec3a53919df342d2e75c8ffe75cb941860a4cc18babf71e73677ef1a9e45f7"
+  },
+  {
+   "id": "odling_orter",
+   "namn": "Odlingslåda, örter",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/tradgard/odling_orter.png",
+   "storlek": [
+    171,
+    183
+   ],
+   "sha256": "491af97d12a9e92f97c9f4c993a9396aac609ee1e5cb1c24ddc119287abfeade"
+  },
+  {
+   "id": "vaxthus_vitt",
+   "namn": "Växthus, vitt",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/tradgard/vaxthus_vitt.png",
+   "storlek": [
+    177,
+    220
+   ],
+   "sha256": "cdc7d099601ccd5260232d5feecedad5bd0244279ccecc7c8e9112b15e1eddf8"
+  },
+  {
+   "id": "vaxthus_rott",
+   "namn": "Växthus, rött",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/tradgard/vaxthus_rott.png",
+   "storlek": [
+    176,
+    225
+   ],
+   "sha256": "32782b1a3702c1c31c9025216705f299aeec1d3f27048c7c600c33881abf152e"
+  },
+  {
+   "id": "vaxthus_tegel",
+   "namn": "Växthus på tegel",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/tradgard/vaxthus_tegel.png",
+   "storlek": [
+    175,
+    210
+   ],
+   "sha256": "3a01f39d6eb7ff01c52b386697c310733a6208b29ea506ec5bfe1d1f08a2143d"
+  },
+  {
+   "id": "vaxthus_vagg",
+   "namn": "Växthus mot vägg",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/tradgard/vaxthus_vagg.png",
+   "storlek": [
+    178,
+    184
+   ],
+   "sha256": "f89820c8091645a51e65984acadb42d9289bdbdad9d35a876831da6a902eebf4"
+  },
+  {
+   "id": "drivbank",
+   "namn": "Drivbänk",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/tradgard/drivbank.png",
+   "storlek": [
+    176,
+    162
+   ],
+   "sha256": "1195170ca16549ed553b63cf8dd7214ef8f22c378111c60c68d0f77d5d685c01"
+  },
+  {
+   "id": "odlingstunnel",
+   "namn": "Odlingstunnel",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/tradgard/odlingstunnel.png",
+   "storlek": [
+    181,
+    168
+   ],
+   "sha256": "dc9bf8b2563ccd5cb276e31423e95d332e873a0fd865410294ab5e9ec06c9e15"
+  },
+  {
+   "id": "bikupa_rod",
+   "namn": "Bikupa, röd",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/tradgard/bikupa_rod.png",
+   "storlek": [
+    172,
+    223
+   ],
+   "sha256": "2f74ca2508e8e5b1e1e35ac10427dab2fa4338653ed03fd0ce8df4be9bae5a60"
+  },
+  {
+   "id": "bikupa_gul",
+   "namn": "Bikupa, gul",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/tradgard/bikupa_gul.png",
+   "storlek": [
+    154,
+    218
+   ],
+   "sha256": "c87be2a7895d2cf87c400e14d2db99557aff0ccefa144a7d926d4bc74d1dcb41"
+  },
+  {
+   "id": "bikupa_halm",
+   "namn": "Halmkupa",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/tradgard/bikupa_halm.png",
+   "storlek": [
+    152,
+    202
+   ],
+   "sha256": "7fbf7cdb7651ee0d1d3146f54222cdf4468e3609de632534166e945d26cb450f"
+  },
+  {
+   "id": "kompost",
+   "namn": "Kompost",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/tradgard/kompost.png",
+   "storlek": [
+    172,
+    200
+   ],
+   "sha256": "c9371a62a8f42586d330946185b1a7eac8287adf06c27576dfe5ab1fedbc5edc"
+  },
+  {
+   "id": "planteringsbord",
+   "namn": "Planteringsbord",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/tradgard/planteringsbord.png",
+   "storlek": [
+    180,
+    233
+   ],
+   "sha256": "7b8065792029ab23ecaa68985d2d8316dc8b555ab4381b2cbd5befff0f538e98"
+  },
+  {
+   "id": "regntunna",
+   "namn": "Regntunna",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/tradgard/regntunna.png",
+   "storlek": [
+    148,
+    219
+   ],
+   "sha256": "fb0ed4e4cd03cb6dcf80a246775b56a0b1c790353ef12e8f83c2153250e4247d"
+  },
+  {
+   "id": "korg_apple",
+   "namn": "Korg med äpplen",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/tradgard/korg_apple.png",
+   "storlek": [
+    174,
+    171
+   ],
+   "sha256": "3cb71537e19a9d28cd5e8a69eb5514db15b4b1d0d145365267dff9778ca29f81"
+  },
+  {
+   "id": "korg_paron",
+   "namn": "Korg med päron",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/tradgard/korg_paron.png",
+   "storlek": [
+    176,
+    179
+   ],
+   "sha256": "63dd54e99893f7fee4e104190ca48b94c2bff4a85be69048fc34060408cbc3a6"
+  },
+  {
+   "id": "korg_plommon",
+   "namn": "Korg med plommon",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/tradgard/korg_plommon.png",
+   "storlek": [
+    172,
+    169
+   ],
+   "sha256": "a74f582cca74055e07d8c73367472faa6ff6c15221e308057e503737e29ae8c4"
+  },
+  {
+   "id": "korg_bar",
+   "namn": "Korg med bär",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/tradgard/korg_bar.png",
+   "storlek": [
+    175,
+    163
+   ],
+   "sha256": "15ce6bd35351ae54fd28c1b1e52cc00f59b4a865cbf521e679096c47f1f66502"
+  },
+  {
+   "id": "torkstallning_orter",
+   "namn": "Torkställning, örter",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/tradgard/torkstallning_orter.png",
+   "storlek": [
+    184,
+    214
+   ],
+   "sha256": "bae24800a57f005d975ba020eb86580ade017213879e41433fca5fca38ec2940"
+  },
+  {
+   "id": "torkstallning_frukt",
+   "namn": "Torkställning, frukt",
+   "kategori": "rekvisita",
+   "ark": "tradgard",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/tradgard/torkstallning_frukt.png",
+   "storlek": [
+    179,
+    214
+   ],
+   "sha256": "72bb328778d05ea4cb378b586adbc78223d90992dc2245ffe115cca68ce8df3a"
+  },
+  {
+   "id": "skottkarra_plat",
+   "namn": "Skottkärra i plåt",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/redskap/skottkarra_plat.png",
+   "storlek": [
+    177,
+    178
+   ],
+   "sha256": "74055651f3eec586f4366a58a3cc3798a4f0383bb30cc564dde11808c5dae713"
+  },
+  {
+   "id": "skottkarra_ho",
+   "namn": "Skottkärra med hö",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/redskap/skottkarra_ho.png",
+   "storlek": [
+    179,
+    185
+   ],
+   "sha256": "a467a35cbf64b99cb4c611cadcc2b0ce048b9c70ed30b9be704a76ba14dbd7bf"
+  },
+  {
+   "id": "skottkarra_blommor",
+   "namn": "Skottkärra med blommor",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/redskap/skottkarra_blommor.png",
+   "storlek": [
+    175,
+    168
+   ],
+   "sha256": "d110032e6fa5e18dbc35bea845a34568b591dae71c29b034313102d045e6b7c3"
+  },
+  {
+   "id": "dragkarra",
+   "namn": "Dragkärra",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/redskap/dragkarra.png",
+   "storlek": [
+    166,
+    209
+   ],
+   "sha256": "e4c55f9c0d91e245911462ab9151bfe51265b980b5319ba4cf02e9b84cecf2e5"
+  },
+  {
+   "id": "hokarra",
+   "namn": "Hökärra",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/redskap/hokarra.png",
+   "storlek": [
+    178,
+    175
+   ],
+   "sha256": "8b27ec1c7b9a0532e0c5e14d4f9d65d6316003b91ee74d2dabc0c35dd2174d5a"
+  },
+  {
+   "id": "mjolkkarra",
+   "namn": "Kärra med mjölkkrukor",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/redskap/mjolkkarra.png",
+   "storlek": [
+    170,
+    192
+   ],
+   "sha256": "c568781e1478befc90f37d8f845148a02cb8ed6f8f7ba844502c4faf01966a87"
+  },
+  {
+   "id": "traktor_rod",
+   "namn": "Traktor, röd",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/redskap/traktor_rod.png",
+   "storlek": [
+    188,
+    187
+   ],
+   "sha256": "46d7f80fd61b9d11fd51876b3f1aedee635fc9f63e2a9fb9fe92bb5816e5d5b0"
+  },
+  {
+   "id": "traktor_gra",
+   "namn": "Traktor, grå",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/redskap/traktor_gra.png",
+   "storlek": [
+    178,
+    187
+   ],
+   "sha256": "fdfee2d16b5e90fa2fe7fd4c19013b863fa87edeac8ccce782953bcba6689670"
+  },
+  {
+   "id": "traktor_gron",
+   "namn": "Traktor, grön",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/redskap/traktor_gron.png",
+   "storlek": [
+    173,
+    174
+   ],
+   "sha256": "d35904a2037d7e5d55688ae9d9e2bf9a97e947de4b2e0831b20f77fd4cdd7957"
+  },
+  {
+   "id": "jordfras",
+   "namn": "Jordfräs",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/redskap/jordfras.png",
+   "storlek": [
+    167,
+    178
+   ],
+   "sha256": "0d9b12c24666ddbe67fa02e48c90a21daa7cc0b3447dbb5c605ba40922b0090a"
+  },
+  {
+   "id": "sasmaskin",
+   "namn": "Såmaskin",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/redskap/sasmaskin.png",
+   "storlek": [
+    179,
+    143
+   ],
+   "sha256": "dfd1b2814a05a9a1fe43c55697a6f21fbc2b1256d31c8ffc22c7c7567186d0fc"
+  },
+  {
+   "id": "hastrafsa",
+   "namn": "Hästräfsa",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/redskap/hastrafsa.png",
+   "storlek": [
+    182,
+    171
+   ],
+   "sha256": "179c3c09b1a6665003d68b7c4004adebcdbd02c6b64c1f860fdc3034102be06b"
+  },
+  {
+   "id": "hyvelbank",
+   "namn": "Hyvelbänk",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/redskap/hyvelbank.png",
+   "storlek": [
+    188,
+    173
+   ],
+   "sha256": "d8fe143389a7c10153ecc3bf6eaa0823259a28e649c2aed044638d90c7c1e16f"
+  },
+  {
+   "id": "verktygsbank",
+   "namn": "Verktygsbänk",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/redskap/verktygsbank.png",
+   "storlek": [
+    170,
+    215
+   ],
+   "sha256": "109f4f893edaea0a96c0333c1c24c47b5040f616de6a45ba6ec486b97653fef0"
+  },
+  {
+   "id": "stad",
+   "namn": "Städ",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/redskap/stad.png",
+   "storlek": [
+    149,
+    176
+   ],
+   "sha256": "c5483fbb5041833ca39da640817aeb6a5b24870cde6a4e2754630ea146d4c6a3"
+  },
+  {
+   "id": "essja",
+   "namn": "Ässja",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/redskap/essja.png",
+   "storlek": [
+    171,
+    224
+   ],
+   "sha256": "942e30bd70977c0050d19345f902b1c5626c28ee24f093022e38124c9a14574c"
+  },
+  {
+   "id": "slipsten",
+   "namn": "Slipsten",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/redskap/slipsten.png",
+   "storlek": [
+    171,
+    181
+   ],
+   "sha256": "992035578767236c9c742e3b305a54c0179965540df259613208830ab887dd92"
+  },
+  {
+   "id": "byra_skruvstad",
+   "namn": "Bänk med skruvstäd",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/redskap/byra_skruvstad.png",
+   "storlek": [
+    182,
+    212
+   ],
+   "sha256": "c07a15f15e679e14ce62910935b823adeeff94802a644e92ea93ca6555dd60f6"
+  },
+  {
+   "id": "picknickbord",
+   "namn": "Picknickbord",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/redskap/picknickbord.png",
+   "storlek": [
+    190,
+    178
+   ],
+   "sha256": "888728396d6b70c5b6d190ad18b8c60cd7ef7ea35fb2997adfbae049cf038a3b"
+  },
+  {
+   "id": "tradgardssoffa",
+   "namn": "Trädgårdssoffa",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/redskap/tradgardssoffa.png",
+   "storlek": [
+    170,
+    157
+   ],
+   "sha256": "960abbb4f19b0863c4296cdf77a80a0d1ca2ec4f44a5146311a761bc784caf5a"
+  },
+  {
+   "id": "cafebord",
+   "namn": "Cafébord med stolar",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/redskap/cafebord.png",
+   "storlek": [
+    176,
+    168
+   ],
+   "sha256": "8c2c198c53b2016d89940c602744b0d6c6eca4e6d1546b54898fc87129fa6c99"
+  },
+  {
+   "id": "hammock",
+   "namn": "Hammock",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/redskap/hammock.png",
+   "storlek": [
+    196,
+    191
+   ],
+   "sha256": "e02eb115c71b397a96e0db8f679282a925dfae1b849c377ce41d9bc1f1f27433"
+  },
+  {
+   "id": "rosenbage",
+   "namn": "Rosenbåge",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/redskap/rosenbage.png",
+   "storlek": [
+    176,
+    214
+   ],
+   "sha256": "36194cde49781f01b46486e5907d71054be53da73c0b9653b13ceebac8ffdba4"
+  },
+  {
+   "id": "klastreck",
+   "namn": "Klädstreck",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/redskap/klastreck.png",
+   "storlek": [
+    177,
+    190
+   ],
+   "sha256": "5b83d776385f3eae3ef84e93cc11795e91a766b80fd865c24a1697c2de823470"
+  },
+  {
+   "id": "vagvisare",
+   "namn": "Vägvisare",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/redskap/vagvisare.png",
+   "storlek": [
+    134,
+    231
+   ],
+   "sha256": "2d729cfb94de4f4c0046a01ea73502ef4a0bda90fa452211ac441430884a6d24"
+  },
+  {
+   "id": "anslagstavla",
+   "namn": "Anslagstavla",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/redskap/anslagstavla.png",
+   "storlek": [
+    174,
+    219
+   ],
+   "sha256": "a590c05f7afbc686decd5dc62c3a6c5c8a7c572fabf983e6a33de6ac71ca90ee"
+  },
+  {
+   "id": "skylt_hastsko",
+   "namn": "Skylt med hästsko",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/redskap/skylt_hastsko.png",
+   "storlek": [
+    155,
+    217
+   ],
+   "sha256": "034dd579b3b9019bb352c2396c3774bc7eb270585e775a35416b6394e32584fe"
+  },
+  {
+   "id": "skylt_ko",
+   "namn": "Skylt med ko",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/redskap/skylt_ko.png",
+   "storlek": [
+    161,
+    215
+   ],
+   "sha256": "dd8470d317c6f54951c42c4745bf502629205ea985750de58e543c142847f999"
+  },
+  {
+   "id": "brevlada_rod",
+   "namn": "Röd brevlåda",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/redskap/brevlada_rod.png",
+   "storlek": [
+    112,
+    222
+   ],
+   "sha256": "b111a67d0cf38deae7404db5b7529d8f15aceff35a55374a2d398d7d104cdc3d"
+  },
+  {
+   "id": "brevlada_plat",
+   "namn": "Brevlåda i plåt",
+   "kategori": "rekvisita",
+   "ark": "redskap",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/redskap/brevlada_plat.png",
+   "storlek": [
+    116,
+    218
+   ],
+   "sha256": "7f38d162adba7a06570b8f2a593e00c53905e9809f3252038d34df0a0d6f4d9a"
+  },
+  {
+   "id": "vapen_svard_horn",
+   "namn": "Hornsvärd",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/vapen/vapen_svard_horn.png",
+   "storlek": [
+    191,
+    210
+   ],
+   "sha256": "6741c819c07357c2f0db966d71d6bc9684b82addf804d57edd42cdc7e7bf0b71"
+  },
+  {
+   "id": "vapen_svard_is",
+   "namn": "Issvärd",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/vapen/vapen_svard_is.png",
+   "storlek": [
+    190,
+    212
+   ],
+   "sha256": "d50deca227a12f293b001f7319fb6b9a6540119d925a20ee498aea7aa634fb4a"
+  },
+  {
+   "id": "vapen_svard_liljekonvalj",
+   "namn": "Liljekonvaljsvärd",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/vapen/vapen_svard_liljekonvalj.png",
+   "storlek": [
+    207,
+    209
+   ],
+   "sha256": "19c22b8ff4fceb1f8e310aec29e6dce536875cc27c4fadba8ed216f2807172c5"
+  },
+  {
+   "id": "vapen_svard_norrsken",
+   "namn": "Norrskenssvärd",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/vapen/vapen_svard_norrsken.png",
+   "storlek": [
+    203,
+    211
+   ],
+   "sha256": "9277346aaf3174018e696cc69fa6e93165bf9a79d91055cbbfad964c873f6c80"
+  },
+  {
+   "id": "vapen_svard_runsten",
+   "namn": "Runstenssvärd",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/vapen/vapen_svard_runsten.png",
+   "storlek": [
+    201,
+    211
+   ],
+   "sha256": "d4f2ea506f9a47e9df11844f04fb17788f67ce9c23c79339079804503dbfa95c"
+  },
+  {
+   "id": "vapen_svard_jarnek",
+   "namn": "Järneksvärd",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/vapen/vapen_svard_jarnek.png",
+   "storlek": [
+    203,
+    214
+   ],
+   "sha256": "07634e7f96b095604629ac70379fb16b4b39ceb4653c4486ecaf74a6a6426cd1"
+  },
+  {
+   "id": "vapen_skiftnyckel",
+   "namn": "Skiftnyckel",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/vapen/vapen_skiftnyckel.png",
+   "storlek": [
+    189,
+    209
+   ],
+   "sha256": "9dee3cdf451482228a3e0006ce20ee09649397791ae71dfe65164f84d946552f"
+  },
+  {
+   "id": "vapen_mjolkkruka",
+   "namn": "Mjölkkrukeklubba",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/vapen/vapen_mjolkkruka.png",
+   "storlek": [
+    196,
+    214
+   ],
+   "sha256": "fa4b44d0997812478f60534cc7ba7ab948584d7e2715cf8a6055222ed8808d1d"
+  },
+  {
+   "id": "vapen_klover_skara",
+   "namn": "Klöverskära",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/vapen/vapen_klover_skara.png",
+   "storlek": [
+    211,
+    211
+   ],
+   "sha256": "0c9b50a11c1a3b910e725a0a750de0f77b26436b6cece0bda5f767516636a6b3"
+  },
+  {
+   "id": "vapen_osthammare",
+   "namn": "Osthammare",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/vapen/vapen_osthammare.png",
+   "storlek": [
+    198,
+    207
+   ],
+   "sha256": "21cd8ae29a198fd96230a75cbdb08bbbae1cb91767b09e942e7decb71eddadd8"
+  },
+  {
+   "id": "vapen_hogaffel",
+   "namn": "Högaffel",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/vapen/vapen_hogaffel.png",
+   "storlek": [
+    199,
+    216
+   ],
+   "sha256": "065d6155d040447b0506c520af15e9142f84adedd7712b2f07b540be4f1c5840"
+  },
+  {
+   "id": "vapen_smorkerna",
+   "namn": "Smörkärna",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/vapen/vapen_smorkerna.png",
+   "storlek": [
+    213,
+    205
+   ],
+   "sha256": "bfeb6c7a276079efd4b1d3afd2d72f3169c0cd26ce9d14c213ac63e919deb0de"
+  },
+  {
+   "id": "vapen_stav_sol",
+   "namn": "Solstav",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/vapen/vapen_stav_sol.png",
+   "storlek": [
+    191,
+    217
+   ],
+   "sha256": "1958f43cabbdfc2b7cf2bcb28621a9e940856bab481e8c67df9f4f22f0977cd3"
+  },
+  {
+   "id": "vapen_stav_is",
+   "namn": "Isstav",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/vapen/vapen_stav_is.png",
+   "storlek": [
+    183,
+    217
+   ],
+   "sha256": "0225236ab9ae80fa52c4dd714fafb5cc3b046711e35c386d2a4f4d2589045add"
+  },
+  {
+   "id": "vapen_stav_klover",
+   "namn": "Klöverstav",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/vapen/vapen_stav_klover.png",
+   "storlek": [
+    184,
+    216
+   ],
+   "sha256": "6ac3efa7a05f87aff288c7f301c5eac8c7d649289b53453e216fa30f350f1e79"
+  },
+  {
+   "id": "vapen_stav_stjarna",
+   "namn": "Stjärnstav",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/vapen/vapen_stav_stjarna.png",
+   "storlek": [
+    176,
+    217
+   ],
+   "sha256": "8ee1e6f32da18bd4447bd90951036d33f60be6732ea3cb7b2c5b702f7b830f0e"
+  },
+  {
+   "id": "vapen_stav_glod",
+   "namn": "Glödstav",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/vapen/vapen_stav_glod.png",
+   "storlek": [
+    171,
+    217
+   ],
+   "sha256": "ad912c791752b7392a17563306c12fb1fcadb90170c44d2226ef23d2f469bc0f"
+  },
+  {
+   "id": "vapen_stav_ljung",
+   "namn": "Ljungstav",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/vapen/vapen_stav_ljung.png",
+   "storlek": [
+    183,
+    216
+   ],
+   "sha256": "a6cb169f235540b3caf86335bdf18000d00645ba0129204d116e68133eea34de"
+  },
+  {
+   "id": "vapen_yxa_horn",
+   "namn": "Hornyxa",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/vapen/vapen_yxa_horn.png",
+   "storlek": [
+    203,
+    210
+   ],
+   "sha256": "a56d770305f3dd4ebce47b981e2b39a8b65847e4d92d64756339de18ad99128a"
+  },
+  {
+   "id": "vapen_spjut_snoflinga",
+   "namn": "Snöflingespjut",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/vapen/vapen_spjut_snoflinga.png",
+   "storlek": [
+    205,
+    211
+   ],
+   "sha256": "148dd5d11902e37e50f40c658ba8bee29ab1d30c64c492cd3c6ea6c86d8fa9a5"
+  },
+  {
+   "id": "vapen_spjut_liljekonvalj",
+   "namn": "Liljekonvaljspjut",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/vapen/vapen_spjut_liljekonvalj.png",
+   "storlek": [
+    205,
+    209
+   ],
+   "sha256": "85640aa5fcae4064c1d40c6bfe4da00e2cc615ab73b28b42dfd1ad9844578a7f"
+  },
+  {
+   "id": "vapen_yxa_mane",
+   "namn": "Måneyxa",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/vapen/vapen_yxa_mane.png",
+   "storlek": [
+    214,
+    209
+   ],
+   "sha256": "cd3ceeb8a3211ba23ca8a93c461f59835c3d4a117df85d14974e74bded37c3ab"
+  },
+  {
+   "id": "vapen_yxa_runa",
+   "namn": "Runyxa",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/vapen/vapen_yxa_runa.png",
+   "storlek": [
+    208,
+    209
+   ],
+   "sha256": "fcda9e7f0198678ff3d9d0c3a93bf736bfa22807602ef22bd32444992a36b383"
+  },
+  {
+   "id": "vapen_spjut_vinge",
+   "namn": "Vingspjut",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/vapen/vapen_spjut_vinge.png",
+   "storlek": [
+    213,
+    209
+   ],
+   "sha256": "bb7afe9bf7590c301dda4e50b2704aca373705cc90a97be07db07d4476adbee5"
+  },
+  {
+   "id": "vapen_klubba_svamp",
+   "namn": "Svampklubba",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/vapen/vapen_klubba_svamp.png",
+   "storlek": [
+    196,
+    217
+   ],
+   "sha256": "3cc181937aba53d09133ef93c14f6e6b157fb5f69fc5487c3654d92c211789d4"
+  },
+  {
+   "id": "vapen_hammare_sno",
+   "namn": "Snöhammare",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/vapen/vapen_hammare_sno.png",
+   "storlek": [
+    188,
+    226
+   ],
+   "sha256": "a51de27e1c9d0c62472eb8ae17d19582184ca9fb17e4f83aa8916a97ab9b5183"
+  },
+  {
+   "id": "vapen_klubba_bikupa",
+   "namn": "Bikupeklubba",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/vapen/vapen_klubba_bikupa.png",
+   "storlek": [
+    194,
+    223
+   ],
+   "sha256": "cec6170e27450bd07237569bc27c7abef2d6fa3f684c4bab4ef5fb5f3624105f"
+  },
+  {
+   "id": "vapen_klubba_klockor",
+   "namn": "Klockklubba",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/vapen/vapen_klubba_klockor.png",
+   "storlek": [
+    190,
+    223
+   ],
+   "sha256": "609646f0f7641996a50c49229faccc0a959c0c55c49a37de95bb03a23d1c0d15"
+  },
+  {
+   "id": "vapen_klubba_kristall",
+   "namn": "Kristallklubba",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/vapen/vapen_klubba_kristall.png",
+   "storlek": [
+    184,
+    217
+   ],
+   "sha256": "2a757f091ab1fea84b26ccea7d18b1aed4cc93b81631d7a48f1ad2af66cff396"
+  },
+  {
+   "id": "vapen_klubba_blommor",
+   "namn": "Blomsterklubba",
+   "kategori": "ikon",
+   "ark": "vapen",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/vapen/vapen_klubba_blommor.png",
+   "storlek": [
+    193,
+    219
+   ],
+   "sha256": "7caa4c4edadab4954e37c6e6f70c9f20212e4b36c360801e561b3983dfc96715"
+  },
+  {
+   "id": "del_glasveranda",
+   "namn": "Glasveranda",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/husdelar/del_glasveranda.png",
+   "storlek": [
+    192,
+    256
+   ],
+   "sha256": "f7bd946b14b6bdaea5746277ef4dfe09f4ffb1fed3466da50a90668e12c60687"
+  },
+  {
+   "id": "del_farstukvist_blommor",
+   "namn": "Farstukvist med blommor",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/husdelar/del_farstukvist_blommor.png",
+   "storlek": [
+    180,
+    248
+   ],
+   "sha256": "62e9e90ae25cd8f13d1e16b12ec969b01409dd3da396739d68df8fb7115f95be"
+  },
+  {
+   "id": "del_veranda_vaxthus",
+   "namn": "Veranda med glastak",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/husdelar/del_veranda_vaxthus.png",
+   "storlek": [
+    174,
+    240
+   ],
+   "sha256": "43f86daf0e69b2f24bd9e348abebcbe77d9b77e3c7ce9bc52eaed4f5ec945ef7"
+  },
+  {
+   "id": "del_lusthus_veranda",
+   "namn": "Veranda med valmat tak",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/husdelar/del_lusthus_veranda.png",
+   "storlek": [
+    172,
+    250
+   ],
+   "sha256": "a96d2ae9acd742bf27c1a398137f3111a8db05945f1f41ea2b9ac8f2b3b42d38"
+  },
+  {
+   "id": "del_oppen_veranda",
+   "namn": "Öppen veranda",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/husdelar/del_oppen_veranda.png",
+   "storlek": [
+    189,
+    249
+   ],
+   "sha256": "92f03577d083cfa0e197d573604eefe9b28551232163ecee514326dd779457e0"
+  },
+  {
+   "id": "del_bursprak_atta",
+   "namn": "Åttkantigt burspråk",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/husdelar/del_bursprak_atta.png",
+   "storlek": [
+    168,
+    247
+   ],
+   "sha256": "81916d2e71324ffaf84355a4dd53ae7caddc94ea5bbddbee120eb2bddc7db950"
+  },
+  {
+   "id": "del_trappa_racke",
+   "namn": "Trappa med räcke",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/husdelar/del_trappa_racke.png",
+   "storlek": [
+    161,
+    225
+   ],
+   "sha256": "25037325c5032b0f7fd17f6f810d2147f41b5e9b20394bbf7a23c94d69e45351"
+  },
+  {
+   "id": "del_trappa_farstu",
+   "namn": "Farstutrappa",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/husdelar/del_trappa_farstu.png",
+   "storlek": [
+    164,
+    195
+   ],
+   "sha256": "bf38a959f68df61de38353f83a1a13f9555a60e3544a596adfda7c66295e306a"
+  },
+  {
+   "id": "del_trappa_sten",
+   "namn": "Stentrappa",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/husdelar/del_trappa_sten.png",
+   "storlek": [
+    168,
+    183
+   ],
+   "sha256": "11bd67f65cbdae0dc067328896b08705d0ece60442847915bae6fb8ecf52be88"
+  },
+  {
+   "id": "del_grund_sten",
+   "namn": "Stengrund",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/husdelar/del_grund_sten.png",
+   "storlek": [
+    165,
+    165
+   ],
+   "sha256": "591d059be1f69fc2b21bf02d8da1d07b3e627536477e905bc856f7c71d72b520"
+  },
+  {
+   "id": "del_grund_fonster",
+   "namn": "Stengrund med fönster",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/husdelar/del_grund_fonster.png",
+   "storlek": [
+    174,
+    156
+   ],
+   "sha256": "3466484f2c3b94af12b0d4cc9a6f0ccbd673027b8a62e2f354de711f9dfa5ead"
+  },
+  {
+   "id": "del_grund_plintar",
+   "namn": "Plintar",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/husdelar/del_grund_plintar.png",
+   "storlek": [
+    168,
+    158
+   ],
+   "sha256": "66363a6228972f4ea1d22f71b0176b428a9c051f5af6188978e2d613a93d7e78"
+  },
+  {
+   "id": "del_dorr_gron",
+   "namn": "Grön pardörr",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/husdelar/del_dorr_gron.png",
+   "storlek": [
+    171,
+    226
+   ],
+   "sha256": "fbf134c817b24c5ab0cf064ba783948de06e331fc81407f55c0c5e53e808d09e"
+  },
+  {
+   "id": "del_dorr_rod",
+   "namn": "Röd plankdörr",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/husdelar/del_dorr_rod.png",
+   "storlek": [
+    136,
+    206
+   ],
+   "sha256": "ef4501f5da0241a680ecc646ffa687fe775ea8226d4e65d8bf2e5f95f73c84bb"
+  },
+  {
+   "id": "del_dorr_bla",
+   "namn": "Blå pardörr",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/husdelar/del_dorr_bla.png",
+   "storlek": [
+    147,
+    203
+   ],
+   "sha256": "09141fb305c57f7fad73b5ec70c70adaaf081ccf74edda86373bdbf3b5a3fe4a"
+  },
+  {
+   "id": "del_fonster_grona_luckor",
+   "namn": "Fönster med gröna luckor",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/husdelar/del_fonster_grona_luckor.png",
+   "storlek": [
+    175,
+    176
+   ],
+   "sha256": "8a5a6f24699a7c57759091d9fb6644eb7bdd66691501e73322e1b02517197f4f"
+  },
+  {
+   "id": "del_fonster_bla_luckor",
+   "namn": "Fönster med blå luckor",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/husdelar/del_fonster_bla_luckor.png",
+   "storlek": [
+    167,
+    173
+   ],
+   "sha256": "bc49255cfca57260d65394181aa639c13568c493ec13de8a218dfb0a23eb23a1"
+  },
+  {
+   "id": "del_fonster_bage",
+   "namn": "Bågfönster",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/husdelar/del_fonster_bage.png",
+   "storlek": [
+    164,
+    188
+   ],
+   "sha256": "37c10492724ca38efecf4f2548253a0cd7b8c8d40900d7706f271a6cea6dd9e4"
+  },
+  {
+   "id": "del_skorsten_tegel",
+   "namn": "Skorsten i tegel",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/husdelar/del_skorsten_tegel.png",
+   "storlek": [
+    117,
+    228
+   ],
+   "sha256": "b56208496bce75dd4634af3e3e284da430a7516288380796a8df8e42f7efbebf"
+  },
+  {
+   "id": "del_skorsten_puts",
+   "namn": "Putsad skorsten",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/husdelar/del_skorsten_puts.png",
+   "storlek": [
+    117,
+    219
+   ],
+   "sha256": "558ee83f0531fa54be3a26be44ea992ffe3a18feef2f628b78e17ad4c7ad0ac1"
+  },
+  {
+   "id": "del_skorsten_sten",
+   "namn": "Stenskorsten",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/husdelar/del_skorsten_sten.png",
+   "storlek": [
+    120,
+    221
+   ],
+   "sha256": "d2d049bc463e97380737c061e352e333186f341fa1c7e4df9a7d4fba9acffbb1"
+  },
+  {
+   "id": "del_lanternin_flojel",
+   "namn": "Lanternin med flöjel",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/husdelar/del_lanternin_flojel.png",
+   "storlek": [
+    139,
+    240
+   ],
+   "sha256": "7d3249fa13cba314c1a8133200152139f65d0fb77c9afb60d9ab50a708d7edad"
+  },
+  {
+   "id": "del_lanternin_glas",
+   "namn": "Lanternin i glas",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/husdelar/del_lanternin_glas.png",
+   "storlek": [
+    149,
+    219
+   ],
+   "sha256": "ecae5917e2b591cfee355f034908c7aa4f93ace502da03d6233ce9ce8bea4593"
+  },
+  {
+   "id": "del_klockgavel",
+   "namn": "Klocktorn",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/husdelar/del_klockgavel.png",
+   "storlek": [
+    147,
+    235
+   ],
+   "sha256": "228a7b49fe9a2a50c515ca280ece671791cf2aa45db918d55c1965774a8c3604"
+  },
+  {
+   "id": "del_balkong",
+   "namn": "Balkong",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/husdelar/del_balkong.png",
+   "storlek": [
+    179,
+    230
+   ],
+   "sha256": "7a76f8f03f64a0a943da02c240da50065f882b506d3b2d7c965290e19a8e5926"
+  },
+  {
+   "id": "del_skjul_tunna",
+   "namn": "Skjul med tunna",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/husdelar/del_skjul_tunna.png",
+   "storlek": [
+    171,
+    182
+   ],
+   "sha256": "e5212b15690d5f06aad9918eea2c9eeaafaba2f3b3d173c124079a6cb856ba58"
+  },
+  {
+   "id": "del_entretak",
+   "namn": "Entrétak",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/husdelar/del_entretak.png",
+   "storlek": [
+    179,
+    185
+   ],
+   "sha256": "60f1ab235a015dd98d568f9e03e8813e658da599f41274951edadd552e06985f"
+  },
+  {
+   "id": "del_vedskjul",
+   "namn": "Vedskjul",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/husdelar/del_vedskjul.png",
+   "storlek": [
+    180,
+    186
+   ],
+   "sha256": "2a84ab0f0127effa2b973479002150f5020e4b0c8fb6dc0e96680b1ccc7a1d4a"
+  },
+  {
+   "id": "del_bursprak",
+   "namn": "Burspråk",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/husdelar/del_bursprak.png",
+   "storlek": [
+    163,
+    219
+   ],
+   "sha256": "39653a989f59c63f7bd8a191679816db25003b89c6258cfdcaed863f0a1a4244"
+  },
+  {
+   "id": "del_pergola",
+   "namn": "Pergola",
+   "kategori": "husdel",
+   "ark": "husdelar",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/husdelar/del_pergola.png",
+   "storlek": [
+    182,
+    211
+   ],
+   "sha256": "db140a66d2e641c8c14b601d3d81c6946a23ea64ccd67fc80b44895d8f178531"
+  },
+  {
+   "id": "utr_glasogon_mek",
+   "namn": "Mekaniska glasögon",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/utrustning/utr_glasogon_mek.png",
+   "storlek": [
+    205,
+    137
+   ],
+   "sha256": "5c62f3abc0d7e7b0a49e36a9e3e2d2912ea49cb6cf722b164378c023f59b4a9e"
+  },
+  {
+   "id": "utr_glasogon_dubbla",
+   "namn": "Dubbla glasögon",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/utrustning/utr_glasogon_dubbla.png",
+   "storlek": [
+    201,
+    158
+   ],
+   "sha256": "71cf90c1bfccf290fce3236fb04c64dac44f17b8fe57f94efa58ca0b3ef70b34"
+  },
+  {
+   "id": "utr_sixpence",
+   "namn": "Sixpence",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/utrustning/utr_sixpence.png",
+   "storlek": [
+    206,
+    155
+   ],
+   "sha256": "32af4bf1502fa9eb6d6a70e93bb93af6b8f0d9c018c45021e0690e42da891c60"
+  },
+  {
+   "id": "utr_skarmmossa",
+   "namn": "Skärmmössa",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/utrustning/utr_skarmmossa.png",
+   "storlek": [
+    196,
+    148
+   ],
+   "sha256": "24d765f9cf86efa6c77c85a08767418e7e983b710b26380d3f4749318010c7f3"
+  },
+  {
+   "id": "utr_gruvhjalm",
+   "namn": "Gruvhjälm",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/utrustning/utr_gruvhjalm.png",
+   "storlek": [
+    206,
+    161
+   ],
+   "sha256": "3ac670b5e7650855f1d02aba206ea870da1c413ed3d9520be977d4bbc09f2d7d"
+  },
+  {
+   "id": "utr_pickelhuva",
+   "namn": "Pickelhuva",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/utrustning/utr_pickelhuva.png",
+   "storlek": [
+    197,
+    207
+   ],
+   "sha256": "c5468413ce7c3bfbbd3a257a138561f5a098c16743bb863f3e8d4eb929259d58"
+  },
+  {
+   "id": "utr_arbetsjacka",
+   "namn": "Arbetsjacka",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/utrustning/utr_arbetsjacka.png",
+   "storlek": [
+    211,
+    196
+   ],
+   "sha256": "f964077d53069439f3ff7ef55b6a059e244ec71dd7ba58810c5f39fb8dfde71a"
+  },
+  {
+   "id": "utr_blajacka",
+   "namn": "Blåjacka",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/utrustning/utr_blajacka.png",
+   "storlek": [
+    200,
+    203
+   ],
+   "sha256": "10a5151b72fa0cb45a5a17176646821c7e4c22d9f8f6520ad308bad7449190dc"
+  },
+  {
+   "id": "utr_uniform",
+   "namn": "Uniformsjacka",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/utrustning/utr_uniform.png",
+   "storlek": [
+    205,
+    205
+   ],
+   "sha256": "0ce0123e2f5d6239ea2ef16497f40d46947ec97d9ebd7f005c473389c875846e"
+  },
+  {
+   "id": "utr_folkdraktsvast",
+   "namn": "Folkdräktsväst",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/utrustning/utr_folkdraktsvast.png",
+   "storlek": [
+    203,
+    197
+   ],
+   "sha256": "d3118a8a40944cc88fc6b8dba4c88bdd0ab2b67aa2b7cc70434af913fcaacb02"
+  },
+  {
+   "id": "utr_ladervast",
+   "namn": "Läderväst",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/utrustning/utr_ladervast.png",
+   "storlek": [
+    156,
+    199
+   ],
+   "sha256": "8198ef3d1d349610ed0fa548b445cc4262a06a7e5124a78a8e3f95560a37c168"
+  },
+  {
+   "id": "utr_stickad_vast",
+   "namn": "Stickad väst",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/utrustning/utr_stickad_vast.png",
+   "storlek": [
+    158,
+    200
+   ],
+   "sha256": "0917df2dc3bc6094334377db8cce28cbed936a56017d96b2b5f2cf383e7e77f1"
+  },
+  {
+   "id": "utr_kangor",
+   "namn": "Kängor",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/utrustning/utr_kangor.png",
+   "storlek": [
+    194,
+    181
+   ],
+   "sha256": "da1fcde4db75bc6a25c56e4242fcf9cdc3dcf2e4239224fae8e653312b2da4ce"
+  },
+  {
+   "id": "utr_snorkangor",
+   "namn": "Snörkängor",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/utrustning/utr_snorkangor.png",
+   "storlek": [
+    185,
+    193
+   ],
+   "sha256": "91823a76f103c27ba2861a468f8e96932394d3850cd5fd73ca4d014cd08a5884"
+  },
+  {
+   "id": "utr_traskor",
+   "namn": "Träskor",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/utrustning/utr_traskor.png",
+   "storlek": [
+    203,
+    149
+   ],
+   "sha256": "14aa810ac22c1b124b2097ce43fc9f1adfc29a56663b110aa592dba9f9249982"
+  },
+  {
+   "id": "utr_pals",
+   "namn": "Pälsstövlar",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/utrustning/utr_pals.png",
+   "storlek": [
+    197,
+    204
+   ],
+   "sha256": "1ca3fded56e4e72be7422f5cb5c8756d6270edd11216487aad30329015295c16"
+  },
+  {
+   "id": "utr_gummistovlar",
+   "namn": "Gummistövlar",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/utrustning/utr_gummistovlar.png",
+   "storlek": [
+    178,
+    203
+   ],
+   "sha256": "f155ae920caf171406e534bc8c02274ba30da8eddacb9496e6c4160749768df6"
+  },
+  {
+   "id": "utr_brodd",
+   "namn": "Kängor med brodd",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/utrustning/utr_brodd.png",
+   "storlek": [
+    200,
+    194
+   ],
+   "sha256": "63d2d23f81b4e9d9dbbc6c0feaacf18b937639eba5c21f5fcde4ec506144e324"
+  },
+  {
+   "id": "utr_handskar",
+   "namn": "Läderhandskar",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/utrustning/utr_handskar.png",
+   "storlek": [
+    206,
+    195
+   ],
+   "sha256": "8f13f40766318dbb0f6049608c02660bb17aaf7ca68d58045a88d347109230a3"
+  },
+  {
+   "id": "utr_tumvantar",
+   "namn": "Tumvantar",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/utrustning/utr_tumvantar.png",
+   "storlek": [
+    197,
+    197
+   ],
+   "sha256": "10396c0c7d1b7a26cd76d7d3e26cce8a699e3290aa052d7749d87facba74a1bd"
+  },
+  {
+   "id": "utr_pansarhandskar",
+   "namn": "Pansarhandskar",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/utrustning/utr_pansarhandskar.png",
+   "storlek": [
+    206,
+    199
+   ],
+   "sha256": "a0ebf11183deed221bd17b3943573442cb2f06c94828d224c6a88e2e7ded3e28"
+  },
+  {
+   "id": "utr_balte_fickor",
+   "namn": "Bälte med fickor",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/utrustning/utr_balte_fickor.png",
+   "storlek": [
+    207,
+    148
+   ],
+   "sha256": "3c54737d5585d8b580a27acf6c67dfe03176ba07821bf572f6cc640132d0c072"
+  },
+  {
+   "id": "utr_balte_folk",
+   "namn": "Folkdräktsbälte",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/utrustning/utr_balte_folk.png",
+   "storlek": [
+    199,
+    187
+   ],
+   "sha256": "b8100ac78c688d9795b38691e71c1c9588f2405523a39c2368659373ea380b40"
+  },
+  {
+   "id": "utr_verktygsbalte",
+   "namn": "Verktygsbälte",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/utrustning/utr_verktygsbalte.png",
+   "storlek": [
+    203,
+    184
+   ],
+   "sha256": "c6addb7f383d8e93a00c4d8240f7e6698c4026e1d389b66d212e4392da284a4e"
+  },
+  {
+   "id": "utr_amulett_alg",
+   "namn": "Älgamulett",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/utrustning/utr_amulett_alg.png",
+   "storlek": [
+    161,
+    203
+   ],
+   "sha256": "3afc36e3041582dfd580cac2a4d24861a73a89a42470205a665abff90aa8f6b4"
+  },
+  {
+   "id": "utr_kors",
+   "namn": "Silverkors",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/utrustning/utr_kors.png",
+   "storlek": [
+    153,
+    205
+   ],
+   "sha256": "539d42ca72cfadd7fdff23103b3f54837d991cf3402f1f3e90e2e27babc3b46a"
+  },
+  {
+   "id": "utr_dalahast",
+   "namn": "Dalahäst",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/utrustning/utr_dalahast.png",
+   "storlek": [
+    167,
+    192
+   ],
+   "sha256": "77feebe9d31cdb08a639545cbee24ff38b2b7b1b45cdb9a87c9701195617180d"
+  },
+  {
+   "id": "utr_signetring",
+   "namn": "Signetring",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/utrustning/utr_signetring.png",
+   "storlek": [
+    189,
+    141
+   ],
+   "sha256": "32dd1d80f6e80603c4b958aa45772943e8b03f80652efa83cacefa269ec2ea85"
+  },
+  {
+   "id": "utr_rubinring",
+   "namn": "Rubinring",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/utrustning/utr_rubinring.png",
+   "storlek": [
+    185,
+    131
+   ],
+   "sha256": "554f17932316f2af9debb8755685faee2dd21e347139507a559b0241162edbf7"
+  },
+  {
+   "id": "utr_orden",
+   "namn": "Orden",
+   "kategori": "ikon",
+   "ark": "utrustning",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/utrustning/utr_orden.png",
+   "storlek": [
+    210,
+    208
+   ],
+   "sha256": "fc75f6fb1681de6129f3ac510ba6c90c665c5ddb504829c6bb0efb0d4fd8845b"
+  },
+  {
+   "id": "hus_rod_farstu",
+   "namn": "Rött hus med farstukvist",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/bostadshus/hus_rod_farstu.png",
+   "storlek": [
+    190,
+    191
+   ],
+   "sha256": "cb240af5b5bde2bf77a940582472995c24d697a412170ec166299472f0b9a193"
+  },
+  {
+   "id": "hus_rod_glasfarstu",
+   "namn": "Rött hus med glasad farstu",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/bostadshus/hus_rod_glasfarstu.png",
+   "storlek": [
+    177,
+    188
+   ],
+   "sha256": "56f99e34d8c64d1704983de62ca03dc9d8aa23667be37df996b9101b757dfb5b"
+  },
+  {
+   "id": "hus_rod_brutet",
+   "namn": "Rött hus med brutet tak",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/bostadshus/hus_rod_brutet.png",
+   "storlek": [
+    171,
+    184
+   ],
+   "sha256": "44afac7dac58abd3c7d097bbf945a5828fa9bdb108248172f8b7c78057d55935"
+  },
+  {
+   "id": "hus_rod_vit_farstu",
+   "namn": "Rött hus med vit farstu",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/bostadshus/hus_rod_vit_farstu.png",
+   "storlek": [
+    182,
+    181
+   ],
+   "sha256": "e01e4a3358fba37135f2d621e579f62b52e5f68d63971c417c2c0499f9c61e96"
+  },
+  {
+   "id": "hus_rod_kupa",
+   "namn": "Rött hus med takkupa",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/bostadshus/hus_rod_kupa.png",
+   "storlek": [
+    181,
+    183
+   ],
+   "sha256": "db165a883ead50f0e9a8ce76f716bafd27471b9123a86a3fb9e3f0c8c514febf"
+  },
+  {
+   "id": "hus_rod_glasveranda",
+   "namn": "Rött hus med glasveranda",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/bostadshus/hus_rod_glasveranda.png",
+   "storlek": [
+    178,
+    191
+   ],
+   "sha256": "5b2ea5da68b50bd83a8702bbbdf8599a25f04838645c53b30c482e250dee6e89"
+  },
+  {
+   "id": "hus_herrgard_gra",
+   "namn": "Vit mangårdsbyggnad, grått tak",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/bostadshus/hus_herrgard_gra.png",
+   "storlek": [
+    191,
+    179
+   ],
+   "sha256": "e3fe248efbe6920b9a4707c03066050f2aaa586738866b8d17884979e4123ae0"
+  },
+  {
+   "id": "hus_herrgard_veranda",
+   "namn": "Vit mangård med veranda",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/bostadshus/hus_herrgard_veranda.png",
+   "storlek": [
+    183,
+    180
+   ],
+   "sha256": "02a80be838293bc345c125c5dd049b7f5101991d79be481e97441510608bcf0a"
+  },
+  {
+   "id": "hus_herrgard_enkel",
+   "namn": "Vit mangård",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/bostadshus/hus_herrgard_enkel.png",
+   "storlek": [
+    177,
+    177
+   ],
+   "sha256": "8d8551c48078607a77fd2f4668ee7dc85ac7e87aaca55332a4ef48d3ac9f8118"
+  },
+  {
+   "id": "hus_herrgard_frontespis",
+   "namn": "Vit mangård med frontespis",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/bostadshus/hus_herrgard_frontespis.png",
+   "storlek": [
+    179,
+    178
+   ],
+   "sha256": "78df6d80fb745cf076ef05f7158b7f53f243ee49cda4397f1e7a60a95c79c15c"
+  },
+  {
+   "id": "hus_herrgard_tegel",
+   "namn": "Vit mangård med tegeltak",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/bostadshus/hus_herrgard_tegel.png",
+   "storlek": [
+    185,
+    175
+   ],
+   "sha256": "08c640a310c347afb5eb700dcae0bff6fd3aea35ff97fd5c1d9d2bf0a3c5e063"
+  },
+  {
+   "id": "hus_herrgard_balkong",
+   "namn": "Vit mangård med balkong",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/bostadshus/hus_herrgard_balkong.png",
+   "storlek": [
+    187,
+    181
+   ],
+   "sha256": "b40d206327d6e5fff9aeb0f94f11bcd2b339c27a651ea3fc69b39c9f22009dc8"
+  },
+  {
+   "id": "villa_gul_veranda",
+   "namn": "Gul villa med glasveranda",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/bostadshus/villa_gul_veranda.png",
+   "storlek": [
+    187,
+    201
+   ],
+   "sha256": "881d75cc18c86982a001f61e4b2cb3d7cea4fa290d488a160ad155d4532d7f2a"
+  },
+  {
+   "id": "villa_gron_torn",
+   "namn": "Grön villa med torn",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/bostadshus/villa_gron_torn.png",
+   "storlek": [
+    179,
+    208
+   ],
+   "sha256": "5fcca84f11652e58b396620292090d20fec4839fb020b4012c53c6033c9b9673"
+  },
+  {
+   "id": "villa_rod_balkong",
+   "namn": "Röd villa med balkong",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/bostadshus/villa_rod_balkong.png",
+   "storlek": [
+    178,
+    194
+   ],
+   "sha256": "63e5c0286e8c49f1d3b9ffc17983bb7a7259e974ebd771c2c364cd0d148a569e"
+  },
+  {
+   "id": "villa_vit_torn",
+   "namn": "Vit villa med torn",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/bostadshus/villa_vit_torn.png",
+   "storlek": [
+    173,
+    222
+   ],
+   "sha256": "41b617b2fe7f8d959193b64404abcd14d07a2d0ffb8fe3316d704ec156df8dee"
+  },
+  {
+   "id": "villa_gul_gront_tak",
+   "namn": "Gul villa, grönt tak",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/bostadshus/villa_gul_gront_tak.png",
+   "storlek": [
+    180,
+    187
+   ],
+   "sha256": "573eec306a07996b8b06beb7bd9de1d8ba8d524c23bed47faffb8a072ce3f0c7"
+  },
+  {
+   "id": "villa_gron_veranda",
+   "namn": "Grön villa med veranda",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/bostadshus/villa_gron_veranda.png",
+   "storlek": [
+    187,
+    194
+   ],
+   "sha256": "90d0cb2cd748512c1b129b752b5767b146371bc383ddd77b48d0cce261497e26"
+  },
+  {
+   "id": "stuga_rod_ved",
+   "namn": "Röd stuga med ved",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/bostadshus/stuga_rod_ved.png",
+   "storlek": [
+    184,
+    156
+   ],
+   "sha256": "35b8ff4dd8bdb15bd6c1d48f0862f427625e92136c4d3f4ab63ee84e1976f253"
+  },
+  {
+   "id": "stuga_rod_farstu",
+   "namn": "Röd stuga med farstu",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/bostadshus/stuga_rod_farstu.png",
+   "storlek": [
+    182,
+    162
+   ],
+   "sha256": "4e7eacc0466b6a46a746ee56c590e7214896e637a5ae5c59ebe2ae8f19a756c6"
+  },
+  {
+   "id": "stuga_timmer_torv",
+   "namn": "Timmerstuga med torvtak",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/bostadshus/stuga_timmer_torv.png",
+   "storlek": [
+    179,
+    162
+   ],
+   "sha256": "891df738fd8013b00de73a810b1d579264f1a3a4a37ab8fc10667fc5b6b4084c"
+  },
+  {
+   "id": "stuga_rod_brygga",
+   "namn": "Röd stuga med trall",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/bostadshus/stuga_rod_brygga.png",
+   "storlek": [
+    174,
+    158
+   ],
+   "sha256": "96423728f10f3bded7517549c84a3f17b833cb75f1d0d577cac51b40f6c2251a"
+  },
+  {
+   "id": "stuga_timmer_torv2",
+   "namn": "Timmerstuga med torvtak 2",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/bostadshus/stuga_timmer_torv2.png",
+   "storlek": [
+    183,
+    162
+   ],
+   "sha256": "47cd07d9fbb2b98791d258cd619093cdb3fade65c61129a8139b85492ef55b79"
+  },
+  {
+   "id": "stuga_rod_vit_farstu",
+   "namn": "Röd stuga med vit farstu",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/bostadshus/stuga_rod_vit_farstu.png",
+   "storlek": [
+    187,
+    155
+   ],
+   "sha256": "9356a0cc643241e591510feb0101da6a4aad80e84aa91d1a3c68aee7a037a966"
+  },
+  {
+   "id": "torp_torvtak",
+   "namn": "Torp med torvtak",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/bostadshus/torp_torvtak.png",
+   "storlek": [
+    188,
+    165
+   ],
+   "sha256": "8dc145fa5ebfd80c2dd6ad40eec3cd75aeca787c6b0783b74e3934808d7a3b06"
+  },
+  {
+   "id": "torp_gra",
+   "namn": "Grått torp",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/bostadshus/torp_gra.png",
+   "storlek": [
+    179,
+    163
+   ],
+   "sha256": "3d0f26eaee46a94868256e9b690d63a2c735e0b085975b543309c0ba83ffd1b9"
+  },
+  {
+   "id": "torp_torv_sten",
+   "namn": "Torp med torvtak på sten",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/bostadshus/torp_torv_sten.png",
+   "storlek": [
+    179,
+    161
+   ],
+   "sha256": "f69d20141ae6a29b67269961e518927f01016c2fcaff7bcf8a56f2c96529eb5c"
+  },
+  {
+   "id": "torp_mossa",
+   "namn": "Torp med mosstak",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/bostadshus/torp_mossa.png",
+   "storlek": [
+    181,
+    156
+   ],
+   "sha256": "7cca52c19b1beb04c94807b1b79abc39344e4cbb935b5fc47a6c0e81caf54ac3"
+  },
+  {
+   "id": "torp_gront_tak",
+   "namn": "Torp med grönt tak",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/bostadshus/torp_gront_tak.png",
+   "storlek": [
+    181,
+    170
+   ],
+   "sha256": "d51055cf60065765c435d54a4f53bbcf6351839b920fae9805024beee75d7e6e"
+  },
+  {
+   "id": "torp_timmer",
+   "namn": "Timmertorp",
+   "kategori": "byggnad",
+   "ark": "bostadshus",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/bostadshus/torp_timmer.png",
+   "storlek": [
+    187,
+    171
+   ],
+   "sha256": "81d7aae697d43ff7f5e01d69d91dee85e96f918091af3f8393fdb93597669c16"
+  },
+  {
+   "id": "res_mjolkkruka",
+   "namn": "Mjölkkruka",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/resurser/res_mjolkkruka.png",
+   "storlek": [
+    136,
+    216
+   ],
+   "sha256": "ffb3709ce75447a882ebd962611306e45cec744f52eaef7862659ed42546f9f0"
+  },
+  {
+   "id": "res_ost",
+   "namn": "Ost",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/resurser/res_ost.png",
+   "storlek": [
+    198,
+    172
+   ],
+   "sha256": "ec737ce2ba94f0bdac724e58eada366c26ff1b8a3eb5ea8ee8c1148da210b86a"
+  },
+  {
+   "id": "res_smor",
+   "namn": "Smör",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/resurser/res_smor.png",
+   "storlek": [
+    210,
+    179
+   ],
+   "sha256": "8b97a320a018ff3ec5774ad8de231e86454bb634e0dc01bb53ad4d752c4e99a2"
+  },
+  {
+   "id": "res_gradde",
+   "namn": "Grädde",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/resurser/res_gradde.png",
+   "storlek": [
+    194,
+    167
+   ],
+   "sha256": "8458a78382a1d9a8bfdd14a3d04f1daa767da90ac3f48166f7faa7c0fe40369a"
+  },
+  {
+   "id": "res_adelost",
+   "namn": "Ädelost",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/resurser/res_adelost.png",
+   "storlek": [
+    180,
+    169
+   ],
+   "sha256": "56670f3050a2d8fd3b3a179e2a94eb99e406ca9bc783fd2643489124eb3a98a6"
+  },
+  {
+   "id": "res_burk",
+   "namn": "Burk",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/resurser/res_burk.png",
+   "storlek": [
+    176,
+    208
+   ],
+   "sha256": "4acd6368ada02185e902f789c3aa14d6796acc2ab1e5d1993aa4d6304cff0437"
+  },
+  {
+   "id": "res_stickat",
+   "namn": "Stickat",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/resurser/res_stickat.png",
+   "storlek": [
+    212,
+    184
+   ],
+   "sha256": "826980c36d0a78208491e2550805560c268fee121d47e559e4e5c1e6152521ae"
+  },
+  {
+   "id": "res_linne",
+   "namn": "Linne",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/resurser/res_linne.png",
+   "storlek": [
+    210,
+    182
+   ],
+   "sha256": "c45d323fd9d69f8f92a4620f1c384cf6c9e42cb9b817c7c34061d3741548e555"
+  },
+  {
+   "id": "res_lader",
+   "namn": "Läder",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/resurser/res_lader.png",
+   "storlek": [
+    212,
+    178
+   ],
+   "sha256": "5878d6b9e8f93be303ae13d6bb99534942fef4c5eaaea9ed3ded7c5cc18e0cf6"
+  },
+  {
+   "id": "res_ull",
+   "namn": "Ull",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/resurser/res_ull.png",
+   "storlek": [
+    207,
+    178
+   ],
+   "sha256": "6a788758ca17e035a7576ab9002cc18e2bc7a30001065a8265e78ab712539d09"
+  },
+  {
+   "id": "res_garn",
+   "namn": "Garn",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/resurser/res_garn.png",
+   "storlek": [
+    180,
+    184
+   ],
+   "sha256": "8dc07d9cff67e1cc89aa1d8aeb4eda2d2a1ebfd63bfe4950c0cc99b015e436e0"
+  },
+  {
+   "id": "res_trad",
+   "namn": "Tråd",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/resurser/res_trad.png",
+   "storlek": [
+    148,
+    190
+   ],
+   "sha256": "2d051dd743c44be8906b71ebb3995422051cbc2bf45dd6398e59ab235319e128"
+  },
+  {
+   "id": "res_dack",
+   "namn": "Däck",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/resurser/res_dack.png",
+   "storlek": [
+    203,
+    203
+   ],
+   "sha256": "45b46cd5cf3ec2332f1f97acd77df1a220cf44e950ceee6f87aba6c6b7b7379e"
+  },
+  {
+   "id": "res_batteri",
+   "namn": "Batteri",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/resurser/res_batteri.png",
+   "storlek": [
+    208,
+    197
+   ],
+   "sha256": "fa65259faf981ef28ef883b2c88a01b39250559680fcc2bc910bcc7ac1914b0a"
+  },
+  {
+   "id": "res_tandstift",
+   "namn": "Tändstift",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/resurser/res_tandstift.png",
+   "storlek": [
+    169,
+    198
+   ],
+   "sha256": "4fce8b2993ae6cafaa9755bb80d24721fa57507969db5576d912753beafabdb6"
+  },
+  {
+   "id": "res_kugghjul",
+   "namn": "Kugghjul",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/resurser/res_kugghjul.png",
+   "storlek": [
+    205,
+    186
+   ],
+   "sha256": "a1d8179a3cdee1f261cbd3223088226519578dc5ef001e61a3122652aa1d7e57"
+  },
+  {
+   "id": "res_rem",
+   "namn": "Rem",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/resurser/res_rem.png",
+   "storlek": [
+    210,
+    175
+   ],
+   "sha256": "be1188c517ef116e12035e4daf27d92a18c326ba2d27e3255fb7a42a309032ba"
+  },
+  {
+   "id": "res_stralkastare",
+   "namn": "Strålkastare",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/resurser/res_stralkastare.png",
+   "storlek": [
+    193,
+    193
+   ],
+   "sha256": "a7c7097721642744633929c89df8f33fca92252ae3fb0764040134f14d90d1a7"
+  },
+  {
+   "id": "res_rodbetor",
+   "namn": "Rödbetor",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/resurser/res_rodbetor.png",
+   "storlek": [
+    211,
+    205
+   ],
+   "sha256": "0c44a39ce80c577e4a8236e2fadc0253cddeeb430ba3efd85603b853aeee5c5e"
+  },
+  {
+   "id": "res_potatis",
+   "namn": "Potatis",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/resurser/res_potatis.png",
+   "storlek": [
+    211,
+    161
+   ],
+   "sha256": "f6a4e66c36dbd05c9da8e516aaedf61253f89e8ece8cdb6a3d6317ea398e730f"
+  },
+  {
+   "id": "res_havre",
+   "namn": "Havre",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/resurser/res_havre.png",
+   "storlek": [
+    198,
+    198
+   ],
+   "sha256": "13b1bf0a9b244528a42d8895fd5efd5666bab77a1b87c461804ab049466e476c"
+  },
+  {
+   "id": "res_applen",
+   "namn": "Äpplen",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/resurser/res_applen.png",
+   "storlek": [
+    209,
+    180
+   ],
+   "sha256": "58cf8646f95a65b4270dcfd57dc370d505a6b3a3916d315d85bf61c9ff8b8748"
+  },
+  {
+   "id": "res_fro_morot",
+   "namn": "Morotsfrön",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/resurser/res_fro_morot.png",
+   "storlek": [
+    193,
+    201
+   ],
+   "sha256": "34b3a420a45e3f505464fd3b8b3f82083cac36045f542e11ae4c145829bedff7"
+  },
+  {
+   "id": "res_fro_blomma",
+   "namn": "Blomfrön",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/resurser/res_fro_blomma.png",
+   "storlek": [
+    192,
+    200
+   ],
+   "sha256": "338eea6a3714eebe177da58050b73526db81822a0840591a68995887bb0e0ba1"
+  },
+  {
+   "id": "res_omojlig_triangel",
+   "namn": "Omöjlig triangel",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/resurser/res_omojlig_triangel.png",
+   "storlek": [
+    185,
+    167
+   ],
+   "sha256": "b26216aa865b31e6d16cfa1cb2ccf50f30a98012563c27b3f819bb848c2d58de"
+  },
+  {
+   "id": "res_timglas",
+   "namn": "Timglas",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/resurser/res_timglas.png",
+   "storlek": [
+    127,
+    191
+   ],
+   "sha256": "64e626fa3af2af3684076027df2ef5b59060be08f64a3eb749ad3f44367b832a"
+  },
+  {
+   "id": "res_trasig_klocka",
+   "namn": "Trasig klocka",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/resurser/res_trasig_klocka.png",
+   "storlek": [
+    186,
+    187
+   ],
+   "sha256": "1e32bcde3f071c753567ab9d893a60241e9008b5d357344a07a89b97efdfe0f2"
+  },
+  {
+   "id": "res_oandlighet",
+   "namn": "Oändlighet",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/resurser/res_oandlighet.png",
+   "storlek": [
+    207,
+    107
+   ],
+   "sha256": "46a5e9a03900cbbb274815aceb1452b1f9e2d28d47b0a55da91bdf468dbcc16e"
+  },
+  {
+   "id": "res_sigill_hast",
+   "namn": "Sigill med häst",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/resurser/res_sigill_hast.png",
+   "storlek": [
+    198,
+    181
+   ],
+   "sha256": "a6bba28280ca09cc2d5eaba941409a3d9c96c0aa0b576f21a52fe37e6dc6de82"
+  },
+  {
+   "id": "res_sigill_timglas",
+   "namn": "Sigill med timglas",
+   "kategori": "ikon",
+   "ark": "resurser",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/resurser/res_sigill_timglas.png",
+   "storlek": [
+    197,
+    186
+   ],
+   "sha256": "878724e818cc184e6a4baf48ab23b2fd54214e47384fda16f99a3d711024a3b0"
+  },
+  {
+   "id": "ruin_valv",
+   "namn": "Ruinvalv",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/sjo_ruiner/ruin_valv.png",
+   "storlek": [
+    174,
+    223
+   ],
+   "sha256": "e895f6f35a1521af0e6e60288082704b6c031346b5b4e797313401892371efd8"
+  },
+  {
+   "id": "ruin_mur",
+   "namn": "Ruinmur",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/sjo_ruiner/ruin_mur.png",
+   "storlek": [
+    156,
+    215
+   ],
+   "sha256": "77b5a3865bcba15aecb34e2b703591ae66f8be2e59c14b30fcd7bc9e4dbcefe4"
+  },
+  {
+   "id": "ruin_valv_tegel",
+   "namn": "Tegelvalv med pelare",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/sjo_ruiner/ruin_valv_tegel.png",
+   "storlek": [
+    172,
+    200
+   ],
+   "sha256": "15f039120ee452adbb620658d36386e64f63bb2fa95c6b4cad6de4a00c5c3bbb"
+  },
+  {
+   "id": "ruin_valv2",
+   "namn": "Ruinvalv 2",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/sjo_ruiner/ruin_valv2.png",
+   "storlek": [
+    158,
+    221
+   ],
+   "sha256": "891616e3a1b421bc5299c7e427817e06e3408cea9f94b139871840ad7f315e55"
+  },
+  {
+   "id": "ruin_pelare_fallen",
+   "namn": "Fallen pelare",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/sjo_ruiner/ruin_pelare_fallen.png",
+   "storlek": [
+    174,
+    170
+   ],
+   "sha256": "8a6c3c6e145b3a1b975fe0c903b84acce31ccf2728be4723577ab21b133f6146"
+  },
+  {
+   "id": "ruin_pelare",
+   "namn": "Bruten pelare",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/sjo_ruiner/ruin_pelare.png",
+   "storlek": [
+    173,
+    204
+   ],
+   "sha256": "8929de2cadf46bc030dda972867919b400aa665451702f224936b0f05dcb253c"
+  },
+  {
+   "id": "sten_block",
+   "namn": "Stenblock",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/sjo_ruiner/sten_block.png",
+   "storlek": [
+    171,
+    149
+   ],
+   "sha256": "ca8b9df1269e79c090922f96ba4306e98ba5bbf9a96916078c21739a1f5d4374"
+  },
+  {
+   "id": "sten_klippor",
+   "namn": "Klippor",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/sjo_ruiner/sten_klippor.png",
+   "storlek": [
+    161,
+    147
+   ],
+   "sha256": "3d7df9e38d842e4c0bf4ae23d79d0f54f9d1e4da958fa2db1095af5bdf0f5d6a"
+  },
+  {
+   "id": "sten_rest",
+   "namn": "Rest sten",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/sjo_ruiner/sten_rest.png",
+   "storlek": [
+    144,
+    201
+   ],
+   "sha256": "a63ebf4c99843510ef37490f787c68b13a1f4d5678365b2acd1c14e014ed2a66"
+  },
+  {
+   "id": "ruin_mur_lag",
+   "namn": "Låg ruinmur",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/sjo_ruiner/ruin_mur_lag.png",
+   "storlek": [
+    175,
+    154
+   ],
+   "sha256": "b648d3edf87e4342ff78b7ac49081b3f9adb9d8a7ad6af3458b1910f0ecbb4a2"
+  },
+  {
+   "id": "ruin_mur_fonster",
+   "namn": "Ruinmur med fönster",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/sjo_ruiner/ruin_mur_fonster.png",
+   "storlek": [
+    172,
+    197
+   ],
+   "sha256": "10b10d83f9ef238ebf798a6c53e3d6139910d950fb3b9b4a861b6eb602668e43"
+  },
+  {
+   "id": "ruin_mur_trappad",
+   "namn": "Trappad ruinmur",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/sjo_ruiner/ruin_mur_trappad.png",
+   "storlek": [
+    177,
+    205
+   ],
+   "sha256": "8313ef0dc95acf5fd6abc4c4a7bd7cb1709820546ee92358decf22807b3b4149"
+  },
+  {
+   "id": "brygga_stege",
+   "namn": "Brygga med stege",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/sjo_ruiner/brygga_stege.png",
+   "storlek": [
+    167,
+    151
+   ],
+   "sha256": "d090fc79e384b766c9a3e96193bff25303349f70271f386cb7509f51fe49741c"
+  },
+  {
+   "id": "brygga",
+   "namn": "Brygga",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/sjo_ruiner/brygga.png",
+   "storlek": [
+    169,
+    150
+   ],
+   "sha256": "f599983e4d13f7375f784b5d998e75dd6b7ec4ed3b9fc591654d9fa888a9d9ce"
+  },
+  {
+   "id": "brygga_lang",
+   "namn": "Lång brygga",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/sjo_ruiner/brygga_lang.png",
+   "storlek": [
+    177,
+    136
+   ],
+   "sha256": "e38e4b1962675fe1a14438955812ad522774dc2694187d4b2e43a09e82820f4d"
+  },
+  {
+   "id": "brygga_kran",
+   "namn": "Brygga med kran",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/sjo_ruiner/brygga_kran.png",
+   "storlek": [
+    166,
+    185
+   ],
+   "sha256": "1bbe29562f5f60ff5897dacbfb88f41939461a2fab8a4a82936a5e08ff2b5fb1"
+  },
+  {
+   "id": "sjobod_oppen",
+   "namn": "Sjöbod, öppen",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/sjo_ruiner/sjobod_oppen.png",
+   "storlek": [
+    181,
+    192
+   ],
+   "sha256": "c0e0bfa516331836ab549bce54e99cd358518c9faa2bc38ab0ab309ebb8806a9"
+  },
+  {
+   "id": "sjobod",
+   "namn": "Sjöbod",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/sjo_ruiner/sjobod.png",
+   "storlek": [
+    182,
+    194
+   ],
+   "sha256": "e4910441cfa741e745f605dbc0b40b640eafc693ef0af8a01280e3dc1de7eabd"
+  },
+  {
+   "id": "kanot",
+   "namn": "Näverkanot",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/sjo_ruiner/kanot.png",
+   "storlek": [
+    169,
+    151
+   ],
+   "sha256": "1a410ccc040d37f57e3a6391ff4210c3463b54f4ac4a25e2cc2e3f4ef590306b"
+  },
+  {
+   "id": "roddbat_aror",
+   "namn": "Roddbåt med åror",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/sjo_ruiner/roddbat_aror.png",
+   "storlek": [
+    173,
+    142
+   ],
+   "sha256": "004003c31bd4aabc9fefdc86b5a755139f1135435156115cd056fa375071a8b1"
+  },
+  {
+   "id": "roddbat_bla",
+   "namn": "Blå roddbåt",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/sjo_ruiner/roddbat_bla.png",
+   "storlek": [
+    170,
+    151
+   ],
+   "sha256": "73df4c260be6275ed6db01f496c1041cef88c2435a09169720f5ca436a2bfad7"
+  },
+  {
+   "id": "roddbat_rod",
+   "namn": "Röd roddbåt",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/sjo_ruiner/roddbat_rod.png",
+   "storlek": [
+    174,
+    140
+   ],
+   "sha256": "526ca8deceda2076f387aaaf13659d68ee8132acec7ba781d65de38914eb2f7f"
+  },
+  {
+   "id": "mjarde",
+   "namn": "Mjärde",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/sjo_ruiner/mjarde.png",
+   "storlek": [
+    172,
+    146
+   ],
+   "sha256": "f9f6d012e461985e3078830dbd8ee624e1f5a4b06ba9e38f8a79e7eff58f02ad"
+  },
+  {
+   "id": "fisktork",
+   "namn": "Fisktork",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/sjo_ruiner/fisktork.png",
+   "storlek": [
+    185,
+    174
+   ],
+   "sha256": "dc5f09e907b4647b8739137df6f44f789c4f6fb2a3af2e404340113c169035d2"
+  },
+  {
+   "id": "vass",
+   "namn": "Vass",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/sjo_ruiner/vass.png",
+   "storlek": [
+    172,
+    186
+   ],
+   "sha256": "71cdb913eb622d391eb20b4c16c4c2000cf2557e90a5825c2e321c84bbc83fb2"
+  },
+  {
+   "id": "kaveldun",
+   "namn": "Kaveldun",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/sjo_ruiner/kaveldun.png",
+   "storlek": [
+    156,
+    180
+   ],
+   "sha256": "97e3555a222f9ee28c0c4a810807228396cff26134fa060135110f6da1c6633f"
+  },
+  {
+   "id": "blomvass",
+   "namn": "Blomvass",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/sjo_ruiner/blomvass.png",
+   "storlek": [
+    134,
+    171
+   ],
+   "sha256": "a106a13589bad75c8d94a7362db44bf4d53569c503fc4d5e4d58ae40eb9823e4"
+  },
+  {
+   "id": "drivved",
+   "namn": "Drivved",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/sjo_ruiner/drivved.png",
+   "storlek": [
+    182,
+    179
+   ],
+   "sha256": "dd03df5133999deec3214b413a5510e806911f8a2801603d309725b2698ff3aa"
+  },
+  {
+   "id": "nackros",
+   "namn": "Näckros",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/sjo_ruiner/nackros.png",
+   "storlek": [
+    163,
+    110
+   ],
+   "sha256": "4432cda8485d629b9db52e751cda932088bea8cb7d84e6184273db6c0de51f6f"
+  },
+  {
+   "id": "kabbleka",
+   "namn": "Kabbleka",
+   "kategori": "rekvisita",
+   "ark": "sjo_ruiner",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/sjo_ruiner/kabbleka.png",
+   "storlek": [
+    165,
+    137
+   ],
+   "sha256": "b4c3ca2a2653a7398def66376ecf6e051529931fee6e87b112f7df087e0b2a3d"
+  },
+  {
+   "id": "lada_brutet_ho",
+   "namn": "Ladugård med brutet tak och hö",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/ladugardar/lada_brutet_ho.png",
+   "storlek": [
+    200,
+    210
+   ],
+   "sha256": "00e75a8c801d7ce57915d9a15874067831af82a12f922d46c6b530225184c469"
+  },
+  {
+   "id": "lada_rod_tegel",
+   "namn": "Röd lada med tegeltak",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/ladugardar/lada_rod_tegel.png",
+   "storlek": [
+    170,
+    186
+   ],
+   "sha256": "72818a9553c2cbd81e37d8caada08b66d38d4f914347929dba67befd38da4740"
+  },
+  {
+   "id": "lada_stor_lanternin",
+   "namn": "Stor ladugård med lanternin",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/ladugardar/lada_stor_lanternin.png",
+   "storlek": [
+    175,
+    233
+   ],
+   "sha256": "3af5ece9828ba378b7470370e0ea3228467f261788c0be11320398a591e98254"
+  },
+  {
+   "id": "lada_ho_tegel",
+   "namn": "Lada med hö",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/ladugardar/lada_ho_tegel.png",
+   "storlek": [
+    181,
+    178
+   ],
+   "sha256": "2d29b9acc7a6fa4914e28e9eb7fcfe621d1208662bc0b84e5c0ef4bb70f0677f"
+  },
+  {
+   "id": "lada_stor_brutet",
+   "namn": "Stor ladugård med brutet tak",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/ladugardar/lada_stor_brutet.png",
+   "storlek": [
+    191,
+    206
+   ],
+   "sha256": "fc46e30e05cb5786710d72594c09745fe64dd6ec3f0720c41e524f2a2a0c3ffc"
+  },
+  {
+   "id": "lada_liten_ho",
+   "namn": "Liten hölada",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/ladugardar/lada_liten_ho.png",
+   "storlek": [
+    164,
+    168
+   ],
+   "sha256": "32371ecd4b7d7f6d087a815fc3317e0f9f5eb925eb661008622cfe33dfdbf1de"
+  },
+  {
+   "id": "skjul_traktor",
+   "namn": "Traktorskjul",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/ladugardar/skjul_traktor.png",
+   "storlek": [
+    195,
+    194
+   ],
+   "sha256": "49a60fd9cfc33a38b137c6ac26bd0d5da9606c1a30afeef1c48e32ff844033e8"
+  },
+  {
+   "id": "garage_gron_port",
+   "namn": "Garage med grön port",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/ladugardar/garage_gron_port.png",
+   "storlek": [
+    174,
+    171
+   ],
+   "sha256": "1fe35cb39355280a65b273cdfeb87335f1da64b7c5a682b9c71aed0864c816c0"
+  },
+  {
+   "id": "skjul_trosk",
+   "namn": "Skjul med tröska",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/ladugardar/skjul_trosk.png",
+   "storlek": [
+    187,
+    190
+   ],
+   "sha256": "0b48bcf99d84721cbc7b87bd7005f83e7b95d0b59466f8d91123bbdeff6281be"
+  },
+  {
+   "id": "garage_gra_port",
+   "namn": "Garage med grå port",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/ladugardar/garage_gra_port.png",
+   "storlek": [
+    179,
+    180
+   ],
+   "sha256": "0ba5a3630055f41347ee850819e9bfced481e05469c10a3032ee41d1fa82fb77"
+  },
+  {
+   "id": "maskinhall_oppen",
+   "namn": "Öppen maskinhall",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/ladugardar/maskinhall_oppen.png",
+   "storlek": [
+    190,
+    181
+   ],
+   "sha256": "d2b6c0ee98acf741883fbc015089d10152dcfc40ef695f7f6ee46d21bc52757b"
+  },
+  {
+   "id": "garage_bil",
+   "namn": "Garage med bil",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/ladugardar/garage_bil.png",
+   "storlek": [
+    167,
+    172
+   ],
+   "sha256": "8f1e90b6fc235c108bb4ccb3674e9e81457081083d174675e831b6360cef1c9a"
+  },
+  {
+   "id": "ladugard_kor",
+   "namn": "Ladugård med kor",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/ladugardar/ladugard_kor.png",
+   "storlek": [
+    200,
+    189
+   ],
+   "sha256": "8277dadd10cf1bfa0d193db7330a6672d84a1a848f285f7db8b13e354822c510"
+  },
+  {
+   "id": "mjolkrum_tank",
+   "namn": "Mjölkrum med tank",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/ladugardar/mjolkrum_tank.png",
+   "storlek": [
+    165,
+    185
+   ],
+   "sha256": "40a12b9daf220c286e8b9a19eacdcfa814c6532a04d25a64f1c0150eabae79c9"
+  },
+  {
+   "id": "ladugard_kor2",
+   "namn": "Ladugård med kor 2",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/ladugardar/ladugard_kor2.png",
+   "storlek": [
+    199,
+    185
+   ],
+   "sha256": "cbb7498097f90a77bb96ef9519401111a0177f8cd5f84da724518af75539d9c6"
+  },
+  {
+   "id": "mjolkbord",
+   "namn": "Mjölkbord",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/ladugardar/mjolkbord.png",
+   "storlek": [
+    177,
+    183
+   ],
+   "sha256": "4421008a76f788458a1e7fe9660eefa8a273072d6eae8f986525167a032861e7"
+  },
+  {
+   "id": "mjolkrum_silo",
+   "namn": "Mjölkrum med silo",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/ladugardar/mjolkrum_silo.png",
+   "storlek": [
+    188,
+    182
+   ],
+   "sha256": "f568734c0977a03083fdfef14b3b6d232cfa76fe94dd7c7e669bfbf02299de2d"
+  },
+  {
+   "id": "krukbod",
+   "namn": "Bod med mjölkkrukor",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/ladugardar/krukbod.png",
+   "storlek": [
+    167,
+    172
+   ],
+   "sha256": "9cd7db60114b4e1d741b34eb86f981f6bab168f4534660bb10babe894eb52bf5"
+  },
+  {
+   "id": "stall_hast",
+   "namn": "Stall med häst",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/ladugardar/stall_hast.png",
+   "storlek": [
+    210,
+    180
+   ],
+   "sha256": "3d7594f39c3e6c520cd81d38c091320c279787df3e4ada711352adef7dffd138"
+  },
+  {
+   "id": "skjul_hast",
+   "namn": "Hästskjul",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/ladugardar/skjul_hast.png",
+   "storlek": [
+    157,
+    148
+   ],
+   "sha256": "e1abcc7c17a4d0478dd613f59da885413bb37e75582471a292490fe46dd5131c"
+  },
+  {
+   "id": "stall_vitt",
+   "namn": "Vitt stall",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/ladugardar/stall_vitt.png",
+   "storlek": [
+    206,
+    186
+   ],
+   "sha256": "3fd16fe56841754a7d13b56e92fa99dd3356d4277d3ba6793c31ca38ec3337eb"
+  },
+  {
+   "id": "svinstia",
+   "namn": "Svinstia",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/ladugardar/svinstia.png",
+   "storlek": [
+    172,
+    150
+   ],
+   "sha256": "ebda6f74c7463f7fb6be35d55c6bbdc14059c4e9a3dd22619b3b3952b4deffdb"
+  },
+  {
+   "id": "farhus",
+   "namn": "Fårhus",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/ladugardar/farhus.png",
+   "storlek": [
+    183,
+    164
+   ],
+   "sha256": "25066277604450b8e16e94be86ab171456ab30489342a6d6e8757400aca23aef"
+  },
+  {
+   "id": "honshus",
+   "namn": "Hönshus",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/ladugardar/honshus.png",
+   "storlek": [
+    168,
+    157
+   ],
+   "sha256": "46a4eb26e6f5cf5ac69c3d590ce4c4653da6972563131eec7b1ff41f64bcc3d5"
+  },
+  {
+   "id": "harbre",
+   "namn": "Härbre",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/ladugardar/harbre.png",
+   "storlek": [
+    178,
+    194
+   ],
+   "sha256": "5daf8d52117fa9b363ed8dc8c0319de79992275d472cb6a40bcc46ad6d76bc3f"
+  },
+  {
+   "id": "silo",
+   "namn": "Silo",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/ladugardar/silo.png",
+   "storlek": [
+    133,
+    196
+   ],
+   "sha256": "8d9993a7c2eda2ff827cfacce0ac3f50e78c687bb726b07a67f058594486842c"
+  },
+  {
+   "id": "hoskjul",
+   "namn": "Höskjul",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/ladugardar/hoskjul.png",
+   "storlek": [
+    190,
+    189
+   ],
+   "sha256": "ca48a462e9ca31e40cec9c806514416d11d59b4f91faa990f2bdd64049190d72"
+  },
+  {
+   "id": "jordkallare",
+   "namn": "Jordkällare",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/ladugardar/jordkallare.png",
+   "storlek": [
+    200,
+    161
+   ],
+   "sha256": "ac718f27f8d14c15f1d0538b0398969408ac0439789feb14ed375194cc1e637e"
+  },
+  {
+   "id": "holada",
+   "namn": "Hölada",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/ladugardar/holada.png",
+   "storlek": [
+    196,
+    175
+   ],
+   "sha256": "dba6acc2ee8fcd9054534278ecb185b37a09da3cd8d1d5b38a3d7cf027309610"
+  },
+  {
+   "id": "torktorn",
+   "namn": "Torktorn",
+   "kategori": "byggnad",
+   "ark": "ladugardar",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/ladugardar/torktorn.png",
+   "storlek": [
+    146,
+    203
+   ],
+   "sha256": "deb59b0db30f5e1460f8e6b44c4225788b2d6a82fbe97a19f180e73ae73a17de"
+  },
+  {
+   "id": "buske_syren",
+   "namn": "Syren",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/buskar_blommor/buske_syren.png",
+   "storlek": [
+    165,
+    172
+   ],
+   "sha256": "c38b39eca13028bbe16f0b60b32157e20f70b24ec980801fc0bde615b489fea8"
+  },
+  {
+   "id": "buske_syren_vit",
+   "namn": "Vit syren",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/buskar_blommor/buske_syren_vit.png",
+   "storlek": [
+    162,
+    166
+   ],
+   "sha256": "a752fd6e3eafa704b51a5297d1236bbccc87d0297a4a2376801164c18a859f45"
+  },
+  {
+   "id": "buske_nypon",
+   "namn": "Nyponros",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/buskar_blommor/buske_nypon.png",
+   "storlek": [
+    163,
+    173
+   ],
+   "sha256": "8b44dfac69a98a3250d84dec0726aa03d0b2328cd8f1e7c6840bc2e44dc6973a"
+  },
+  {
+   "id": "buske_nypon_bar",
+   "namn": "Nypon",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/buskar_blommor/buske_nypon_bar.png",
+   "storlek": [
+    163,
+    180
+   ],
+   "sha256": "fad321bb0f1c3e8383c3f9b4d7a3166baf0d65a9ed8f138f4af3f3c3c9fa661b"
+  },
+  {
+   "id": "buske_svarta_vinbar",
+   "namn": "Svarta vinbär",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/buskar_blommor/buske_svarta_vinbar.png",
+   "storlek": [
+    164,
+    171
+   ],
+   "sha256": "1632d27a05f0ea0de1af532344f40ee35d910fdf59001fea5098ce040f32fda1"
+  },
+  {
+   "id": "buske_roda_vinbar",
+   "namn": "Röda vinbär",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/buskar_blommor/buske_roda_vinbar.png",
+   "storlek": [
+    165,
+    169
+   ],
+   "sha256": "e4af3b39d5f2a750ea45c5c6543852ed7bb7aa028040728fb2dcc5e7fce2f9db"
+  },
+  {
+   "id": "blomma_prastkrage",
+   "namn": "Prästkragar",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/buskar_blommor/blomma_prastkrage.png",
+   "storlek": [
+    161,
+    185
+   ],
+   "sha256": "ca91be3cdee34fe9cc29c5a90d6b917bb53bbd7d3892a202c48a9809cfe2572c"
+  },
+  {
+   "id": "blomma_smorblomma",
+   "namn": "Smörblommor",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/buskar_blommor/blomma_smorblomma.png",
+   "storlek": [
+    151,
+    174
+   ],
+   "sha256": "e05559dd65e5cdfa5ee13fb6fabe339cca4fede6faf4ffbdfdcb478ca8cb231f"
+  },
+  {
+   "id": "blomma_klover",
+   "namn": "Klöver",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/buskar_blommor/blomma_klover.png",
+   "storlek": [
+    156,
+    174
+   ],
+   "sha256": "07b5bdba9436afd69600aca21c8e579149603ea41a344d158a233fb7515088d7"
+  },
+  {
+   "id": "blomma_hundloka",
+   "namn": "Hundloka",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/buskar_blommor/blomma_hundloka.png",
+   "storlek": [
+    153,
+    193
+   ],
+   "sha256": "87dc52f53daee14ed61ad63a01159d2a83ea38a9a81ad5e67e03fe6f21fc34b3"
+  },
+  {
+   "id": "blomma_lupin",
+   "namn": "Lupiner",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/buskar_blommor/blomma_lupin.png",
+   "storlek": [
+    151,
+    216
+   ],
+   "sha256": "cdc7a8b5b68f988755ada23bf644cf73820c676637ff0253cfae52c07922c3f2"
+  },
+  {
+   "id": "blomma_mjolkort",
+   "namn": "Mjölkört",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/buskar_blommor/blomma_mjolkort.png",
+   "storlek": [
+    146,
+    216
+   ],
+   "sha256": "e8aee952dc12ebcbeea3b233bfb72d406f882c31c561ec75fce31154a7618a10"
+  },
+  {
+   "id": "ormbunke",
+   "namn": "Ormbunke",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/buskar_blommor/ormbunke.png",
+   "storlek": [
+    168,
+    174
+   ],
+   "sha256": "74cbe6ad45cf13c201c1648e7b4e552c7ee08f7665434a64ece7d4e4847d0ef0"
+  },
+  {
+   "id": "ormbunke_orn",
+   "namn": "Örnbräken",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/buskar_blommor/ormbunke_orn.png",
+   "storlek": [
+    163,
+    175
+   ],
+   "sha256": "96cfcca27a28b186b40f7dddf04b29ba0a3a97abab3f617bc627636c89554cbf"
+  },
+  {
+   "id": "fraken",
+   "namn": "Fräken",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/buskar_blommor/fraken.png",
+   "storlek": [
+    148,
+    180
+   ],
+   "sha256": "6fe292766bd12a399c21de1a3dd270ec20719cbd3a1a3f52af3e97f9984c9500"
+  },
+  {
+   "id": "grastuva",
+   "namn": "Grästuva",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/buskar_blommor/grastuva.png",
+   "storlek": [
+    154,
+    191
+   ],
+   "sha256": "bc59505d5f01fd102dae23413a7e1d6c70bbb6b23f293918740a25ef319c7716"
+  },
+  {
+   "id": "grastuva_rod",
+   "namn": "Grästuva, röd",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/buskar_blommor/grastuva_rod.png",
+   "storlek": [
+    151,
+    197
+   ],
+   "sha256": "6fefa70107a53398067f07642947ab979783e196427d2e078a4e9ee3610f1a54"
+  },
+  {
+   "id": "grastuva_hog",
+   "namn": "Grästuva, hög",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/buskar_blommor/grastuva_hog.png",
+   "storlek": [
+    153,
+    174
+   ],
+   "sha256": "8b9a4a36b53dac97632397beb494e595f6bfafc01357031d8c43934b22625d15"
+  },
+  {
+   "id": "sten_mossa_stor",
+   "namn": "Mossig sten, stor",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/buskar_blommor/sten_mossa_stor.png",
+   "storlek": [
+    168,
+    169
+   ],
+   "sha256": "70c4ef07f8aa4f1913d87b4773b831be451c800137ea15acb7ce526f52bfe325"
+  },
+  {
+   "id": "sten_mossa_kantig",
+   "namn": "Mossig sten, kantig",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/buskar_blommor/sten_mossa_kantig.png",
+   "storlek": [
+    167,
+    151
+   ],
+   "sha256": "ab1854d4a4468b599364c9bdfe0b303bc00716a76d7ac1d2a7b6c1e2ecfd45c0"
+  },
+  {
+   "id": "sten_mossa_platt",
+   "namn": "Mossig sten, platt",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/buskar_blommor/sten_mossa_platt.png",
+   "storlek": [
+    165,
+    116
+   ],
+   "sha256": "b96580a80cac49fc60628797b584af96e9124dc8d48d2899ab67ffd62c66040a"
+  },
+  {
+   "id": "sten_mossa_par",
+   "namn": "Mossiga stenar",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/buskar_blommor/sten_mossa_par.png",
+   "storlek": [
+    164,
+    121
+   ],
+   "sha256": "f3636883e101e60a3bf9572526fdea0736065dedd53634a8872e0fd6dd9d5913"
+  },
+  {
+   "id": "sten_mossa_lag",
+   "namn": "Låg mossig sten",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/buskar_blommor/sten_mossa_lag.png",
+   "storlek": [
+    167,
+    79
+   ],
+   "sha256": "2bfce1edc68831527cf96e03af0619c808898e777eb3586b14a0b8dd1871687f"
+  },
+  {
+   "id": "sten_mossa_samling",
+   "namn": "Mossiga stenar, samling",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/buskar_blommor/sten_mossa_samling.png",
+   "storlek": [
+    165,
+    102
+   ],
+   "sha256": "095729070c8ffe34076aa7f06bcb994836daccb62695031d88761dc76974b8a3"
+  },
+  {
+   "id": "stubbe_svamp",
+   "namn": "Stubbe med svamp",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/buskar_blommor/stubbe_svamp.png",
+   "storlek": [
+    166,
+    158
+   ],
+   "sha256": "b99a507fd29cb5fc6a25a4f58b83aa289131d524628949e33b5b421411e90b8b"
+  },
+  {
+   "id": "stubbe_bruten",
+   "namn": "Bruten stubbe",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/buskar_blommor/stubbe_bruten.png",
+   "storlek": [
+    166,
+    177
+   ],
+   "sha256": "9926c7ee0b010de515db31d2d745c6d6398c05211d68ecf4476331e87e94f844"
+  },
+  {
+   "id": "bjorkstock",
+   "namn": "Björkstock",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/buskar_blommor/bjorkstock.png",
+   "storlek": [
+    164,
+    140
+   ],
+   "sha256": "d19e93913e5f0e32e4a00d542c6cec0f226dd946630f1bee874b57b2f87bfd84"
+  },
+  {
+   "id": "gren_dod",
+   "namn": "Död gren",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/buskar_blommor/gren_dod.png",
+   "storlek": [
+    160,
+    151
+   ],
+   "sha256": "7777053ee1f1d9260ab37b17770ce70ee4c1810eb6c5465a37d7aa8a6629cb2f"
+  },
+  {
+   "id": "rot",
+   "namn": "Rot",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/buskar_blommor/rot.png",
+   "storlek": [
+    165,
+    149
+   ],
+   "sha256": "7bbdff2baa2fd4b35d73cb2fc715aed9cf838da940abc77d590f9559beca7917"
+  },
+  {
+   "id": "rot_mossa",
+   "namn": "Mossig rot",
+   "kategori": "rekvisita",
+   "ark": "buskar_blommor",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/buskar_blommor/rot_mossa.png",
+   "storlek": [
+    165,
+    139
+   ],
+   "sha256": "f994c9c6dd1bd8bcb44ac728c3a6462c60bb3c1c2a82a763d5968620032218d4"
+  },
+  {
+   "id": "mark_vete",
+   "namn": "Vete",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/mark_vag_vatten/mark_vete.png",
+   "storlek": [
+    244,
+    135
+   ],
+   "sha256": "ae9ebb748b4a485f00ddef5e967984767f77b21e371f0abe30d02c264df5c198"
+  },
+  {
+   "id": "mark_grodor",
+   "namn": "Gröda",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/mark_vag_vatten/mark_grodor.png",
+   "storlek": [
+    243,
+    135
+   ],
+   "sha256": "e59f69f0f401eefd58e9d26a59f3edcdc0162cf883afc39c91fcd56efb855204"
+  },
+  {
+   "id": "mark_potatisland",
+   "namn": "Potatisland",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/mark_vag_vatten/mark_potatisland.png",
+   "storlek": [
+    243,
+    136
+   ],
+   "sha256": "f96d34c79dd8793c769d707cb387c0495e4c2ea7bf2913abafed967a915456ce"
+  },
+  {
+   "id": "mark_raps",
+   "namn": "Raps",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/mark_vag_vatten/mark_raps.png",
+   "storlek": [
+    243,
+    136
+   ],
+   "sha256": "a51c21b5e532d62f770a825b09a1002a332cfc6a14c963412207a5329ea5d3c9"
+  },
+  {
+   "id": "mark_jordgubbsland",
+   "namn": "Jordgubbsland",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/mark_vag_vatten/mark_jordgubbsland.png",
+   "storlek": [
+    244,
+    135
+   ],
+   "sha256": "b4ebd1d6329b1ea80582ee09552168e63f12696efdf48ac66f4c09497e51e3d9"
+  },
+  {
+   "id": "mark_plojd",
+   "namn": "Plöjd åker",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/mark_vag_vatten/mark_plojd.png",
+   "storlek": [
+    244,
+    132
+   ],
+   "sha256": "9db349f3fab275df1a51ba63175311e649c35037e1a0993fce943da1fe1fec57"
+  },
+  {
+   "id": "mark_lera",
+   "namn": "Lera",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/mark_vag_vatten/mark_lera.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "d0114b9f10190d6de3aefdaf26fd5a22b425ba54896116ed4d1551600f17f7c0"
+  },
+  {
+   "id": "mark_lera_polar",
+   "namn": "Lera med pölar",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/mark_vag_vatten/mark_lera_polar.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "480471313011686f8e44cfc278dd36a12e7a82bdfe5335b3e907ce1057d76f1c"
+  },
+  {
+   "id": "mark_lera_vatten",
+   "namn": "Lera med vatten",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/mark_vag_vatten/mark_lera_vatten.png",
+   "storlek": [
+    243,
+    131
+   ],
+   "sha256": "ba6c32c6c8dec888d628c8bc871a8a11b95088a83ce609fee5ad8cff232d447f"
+  },
+  {
+   "id": "mark_lera_polar2",
+   "namn": "Lera med pölar 2",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/mark_vag_vatten/mark_lera_polar2.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "db815a16bd38c51b751f3d61edc3109aa5cbbf5fdf7ea1d3ba853d97d91e804d"
+  },
+  {
+   "id": "mark_mossa",
+   "namn": "Mossa",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/mark_vag_vatten/mark_mossa.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "6ccd7ba728ced6598cec4a52080c910e734019c7800b784553e485a97d168003"
+  },
+  {
+   "id": "mark_gras_pol",
+   "namn": "Gräs med pöl",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/mark_vag_vatten/mark_gras_pol.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "4b336ccdf98a36c8fc5b36ec8c9bc9ba1cb132feb063f6402199a73ad015bdcb"
+  },
+  {
+   "id": "mark_asfalt_sprickor",
+   "namn": "Asfalt med sprickor",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/mark_vag_vatten/mark_asfalt_sprickor.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "e1ab88ff18613fde46d54d0a16b24dc3edc8859409963ddd54c84d1683133672"
+  },
+  {
+   "id": "mark_asfalt_lagad",
+   "namn": "Lagad asfalt",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/mark_vag_vatten/mark_asfalt_lagad.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "39561f9dbb0abe34259326bfad4db90f054ffb1fb51ebd0daf4faa669d5e65e1"
+  },
+  {
+   "id": "mark_asfalt_grus",
+   "namn": "Asfalt och grus",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/mark_vag_vatten/mark_asfalt_grus.png",
+   "storlek": [
+    243,
+    132
+   ],
+   "sha256": "675de4da61b0be65834524d0ef60cc1f2fa4da28b0287774942e9cc9256e4055"
+  },
+  {
+   "id": "mark_asfalt_linje",
+   "namn": "Asfalt med mittlinje",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/mark_vag_vatten/mark_asfalt_linje.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "84990a2933916c06e74ffa8e098f2e35fdad32e1eb3e55a28d98af5b1d0a6358"
+  },
+  {
+   "id": "mark_asfalt_kant",
+   "namn": "Asfaltkant",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/mark_vag_vatten/mark_asfalt_kant.png",
+   "storlek": [
+    243,
+    131
+   ],
+   "sha256": "74113a731581e17fd072a1729e2ad6f66d12a98252adce3c3281c14c0d1e3c60"
+  },
+  {
+   "id": "mark_hjulspar",
+   "namn": "Hjulspår",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/mark_vag_vatten/mark_hjulspar.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "74e29bd6924227eca8c49a6925c8c168c247e70987f413cb3cc965e70c21dac1"
+  },
+  {
+   "id": "mark_kullersten",
+   "namn": "Kullersten",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/mark_vag_vatten/mark_kullersten.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "00f03de112d9cbd95f11cac47e04876f790e72a0a15794e8a0062aa837812680"
+  },
+  {
+   "id": "mark_hallar",
+   "namn": "Hällar",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/mark_vag_vatten/mark_hallar.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "09882266f59dc5cae85478f227879f06e2e58cf7a0df49b6244780bb369a9cb9"
+  },
+  {
+   "id": "mark_gatsten",
+   "namn": "Gatsten",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/mark_vag_vatten/mark_gatsten.png",
+   "storlek": [
+    243,
+    131
+   ],
+   "sha256": "a11c098406963feb9f3073a6794eca8ca8bdec29b1a51de8dee232291ca17c78"
+  },
+  {
+   "id": "mark_plattor",
+   "namn": "Stenplattor",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/mark_vag_vatten/mark_plattor.png",
+   "storlek": [
+    243,
+    131
+   ],
+   "sha256": "91a9e536fe6793eb5731b337acf1840ce3358300cda7b65c40296ca7e02b103a"
+  },
+  {
+   "id": "mark_oregelbundna_plattor",
+   "namn": "Oregelbundna plattor",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/mark_vag_vatten/mark_oregelbundna_plattor.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "8dbc8a8a60cd0b4d628e71ca53d8400c9ca69af6efd260c27dffc79e8e5c3121"
+  },
+  {
+   "id": "mark_stig_sten",
+   "namn": "Stig med stenar",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/mark_vag_vatten/mark_stig_sten.png",
+   "storlek": [
+    244,
+    130
+   ],
+   "sha256": "fd528746da14a1f5f7b6be719031c6f15d2e6d2ad7eb5b10993f872fa0f0ea26"
+  },
+  {
+   "id": "mark_strand_sand",
+   "namn": "Strand, sand",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/mark_vag_vatten/mark_strand_sand.png",
+   "storlek": [
+    243,
+    129
+   ],
+   "sha256": "e50e009acab732828c2d19bfd79516173123fe9403b6068e0cd362ede8e262ea"
+  },
+  {
+   "id": "mark_strand_sten",
+   "namn": "Strand, sten",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/mark_vag_vatten/mark_strand_sten.png",
+   "storlek": [
+    244,
+    131
+   ],
+   "sha256": "73df4a5a0fee818c672953e252c91730b367f134d23c84d059393b357101cb9b"
+  },
+  {
+   "id": "mark_strand_vass",
+   "namn": "Strand, vass",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/mark_vag_vatten/mark_strand_vass.png",
+   "storlek": [
+    243,
+    130
+   ],
+   "sha256": "a107e45b8645c9946c9f5e975efe145a0b207f4aece9c7e8e8c15988c6d9ac22"
+  },
+  {
+   "id": "mark_dike_vatten",
+   "namn": "Dike med vatten",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/mark_vag_vatten/mark_dike_vatten.png",
+   "storlek": [
+    243,
+    130
+   ],
+   "sha256": "72d66ec12578077bf7cc35a5214b065cd85f11617b8325c32e483f9566cd458c"
+  },
+  {
+   "id": "mark_dike_torrt",
+   "namn": "Torrt dike",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/mark_vag_vatten/mark_dike_torrt.png",
+   "storlek": [
+    243,
+    129
+   ],
+   "sha256": "ca442425860b854926dd247f167a9e4d928e4f476bdebb037f372fbc7c6eab4a"
+  },
+  {
+   "id": "mark_gras_stenar",
+   "namn": "Gräs med stenar",
+   "kategori": "markruta",
+   "ark": "mark_vag_vatten",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/mark_vag_vatten/mark_gras_stenar.png",
+   "storlek": [
+    244,
+    130
+   ],
+   "sha256": "3d5293956ace83eb417655fd3f802d0596008c7efcd3c19dbbebb2725c069404"
+  },
+  {
+   "id": "bjork_1",
+   "namn": "Björk 1",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/trad/bjork_1.png",
+   "storlek": [
+    168,
+    246
+   ],
+   "sha256": "0c62d24738cae8072c9c0e62e91ce23881e1d10c0041a4a7ca86937744681054"
+  },
+  {
+   "id": "bjork_2",
+   "namn": "Björk 2",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/trad/bjork_2.png",
+   "storlek": [
+    137,
+    249
+   ],
+   "sha256": "d1b5a44b3e118377f5430f7d418ac86946bcad082f104c084803e27b4a738974"
+  },
+  {
+   "id": "bjork_lutande",
+   "namn": "Lutande björk",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/trad/bjork_lutande.png",
+   "storlek": [
+    169,
+    244
+   ],
+   "sha256": "acec483437486ac73bfe9877ae9bd6ea1db2b23a4b06417ea7b45224e35c1271"
+  },
+  {
+   "id": "bjork_dubbel",
+   "namn": "Dubbel björk",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/trad/bjork_dubbel.png",
+   "storlek": [
+    165,
+    249
+   ],
+   "sha256": "c9eb839e73501c50f20718c5c6ebbd63afb4e89f451a49bdb9f52cdcdf91849e"
+  },
+  {
+   "id": "bjork_hang",
+   "namn": "Hängbjörk",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/trad/bjork_hang.png",
+   "storlek": [
+    170,
+    245
+   ],
+   "sha256": "e730c3cceb589a0d3ee486c5f0f704d55fd7a9d05fb24983950dbef872dda428"
+  },
+  {
+   "id": "bjork_gles",
+   "namn": "Gles björk",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/trad/bjork_gles.png",
+   "storlek": [
+    172,
+    241
+   ],
+   "sha256": "f05e786edcca29a03717d7a29d9c0328855fe40b184369c6c8eb82617e133843"
+  },
+  {
+   "id": "gran_1",
+   "namn": "Gran 1",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/trad/gran_1.png",
+   "storlek": [
+    159,
+    255
+   ],
+   "sha256": "597a03c7dcb2b9380ac0680926cf480cb7df4f5aa8dfdbf3e1029256a38675b6"
+  },
+  {
+   "id": "gran_2",
+   "namn": "Gran 2",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/trad/gran_2.png",
+   "storlek": [
+    173,
+    255
+   ],
+   "sha256": "d5ca581ece7034e741d3fd417f72d9896d4f971e711e386f1db6773f8ce6799b"
+  },
+  {
+   "id": "gran_smal",
+   "namn": "Smal gran",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/trad/gran_smal.png",
+   "storlek": [
+    104,
+    255
+   ],
+   "sha256": "d755bf9753f9c23ab8167482079c34cf065e7e323d7d4e5752b0660de321ed8e"
+  },
+  {
+   "id": "tall_1",
+   "namn": "Tall 1",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/trad/tall_1.png",
+   "storlek": [
+    147,
+    257
+   ],
+   "sha256": "1eabf39153ada1a3a875fc94ebec7e8134838b1e12236d666290b4cb44b22640"
+  },
+  {
+   "id": "tall_bred",
+   "namn": "Bred tall",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/trad/tall_bred.png",
+   "storlek": [
+    182,
+    257
+   ],
+   "sha256": "c69d2a741892f9eca7e534d1d1c076ea7f9f85cac208ac3d61c629ad79747afd"
+  },
+  {
+   "id": "tall_hog",
+   "namn": "Hög tall",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/trad/tall_hog.png",
+   "storlek": [
+    150,
+    250
+   ],
+   "sha256": "afda770458aa28e6a85854c6a9f5163770fb3336501316c2e84daa34b37b5c9d"
+  },
+  {
+   "id": "ek_ihalig",
+   "namn": "Ihålig ek",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/trad/ek_ihalig.png",
+   "storlek": [
+    174,
+    238
+   ],
+   "sha256": "dff041b2e82529fb2ec5256441ec647f6ff1d4ba19c3c20a3b3455c97e9c9748"
+  },
+  {
+   "id": "ek_1",
+   "namn": "Ek",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/trad/ek_1.png",
+   "storlek": [
+    173,
+    222
+   ],
+   "sha256": "e9d4365cbdfb569c399fe1546982a2149a917bb1b4d2eaa8ed12a1fb7bf8d4f5"
+  },
+  {
+   "id": "ek_2",
+   "namn": "Ek 2",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/trad/ek_2.png",
+   "storlek": [
+    172,
+    228
+   ],
+   "sha256": "3baaeb1b436d47d21131a148f1eb87cf021425f6664b9382a60f5126941c974a"
+  },
+  {
+   "id": "lonn_blom",
+   "namn": "Blommande lönn",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/trad/lonn_blom.png",
+   "storlek": [
+    160,
+    242
+   ],
+   "sha256": "e3e09c32a296ff0b58462a38e8982e9dcffc61e340495e7b3865ebc8527b1cd5"
+  },
+  {
+   "id": "kastanj",
+   "namn": "Kastanj",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/trad/kastanj.png",
+   "storlek": [
+    180,
+    248
+   ],
+   "sha256": "3daa678458c3d70e66a966923d14ed6cb8cca1f39ad469428a09f1fc78bf9626"
+  },
+  {
+   "id": "ask",
+   "namn": "Ask",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/trad/ask.png",
+   "storlek": [
+    157,
+    245
+   ],
+   "sha256": "2bf93b5eff1fe312e187bfb62005489ae5b8f849898e8d440b45fbbf4160ad31"
+  },
+  {
+   "id": "ronn_1",
+   "namn": "Rönn",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/trad/ronn_1.png",
+   "storlek": [
+    171,
+    239
+   ],
+   "sha256": "f1dbdd9e18b36370d8d761421fb3946d0e873b4ede3d6c923703d373e2a6d2e4"
+  },
+  {
+   "id": "ronn_2",
+   "namn": "Rönn 2",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/trad/ronn_2.png",
+   "storlek": [
+    165,
+    232
+   ],
+   "sha256": "99d22271864197aa6af097309f3ecd957f5b16be45e3b8ecabfc68ed996db204"
+  },
+  {
+   "id": "ronn_smal",
+   "namn": "Smal rönn",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/trad/ronn_smal.png",
+   "storlek": [
+    154,
+    239
+   ],
+   "sha256": "30289e68d62582b4f5aecee0d97da2c8a14045dc629928efb8b35aee5d2d80a8"
+  },
+  {
+   "id": "apel_blom",
+   "namn": "Blommande äppelträd",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/trad/apel_blom.png",
+   "storlek": [
+    167,
+    207
+   ],
+   "sha256": "d81d58e26fb555ea59f220e40a275a8ad9aab50b1d5c86cd9fba14e7a8a665f3"
+  },
+  {
+   "id": "apel_rod",
+   "namn": "Äppelträd, röda",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/trad/apel_rod.png",
+   "storlek": [
+    170,
+    224
+   ],
+   "sha256": "6e07f389c8f52e2f901d285017114c3cef518832962b46252f54b12acc682ba8"
+  },
+  {
+   "id": "apel_gron",
+   "namn": "Äppelträd, gröna",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/trad/apel_gron.png",
+   "storlek": [
+    164,
+    196
+   ],
+   "sha256": "9553b1a97c41fe121b8ad26a63520202a1a1896389b015acb61c2e651b87fb49"
+  },
+  {
+   "id": "pil_1",
+   "namn": "Pil",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/trad/pil_1.png",
+   "storlek": [
+    172,
+    238
+   ],
+   "sha256": "4d0450567ce6332f6ee837b75dbc51e7ffd839a8c77489b865e9238c3611f0ae"
+  },
+  {
+   "id": "pil_2",
+   "namn": "Pil 2",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/trad/pil_2.png",
+   "storlek": [
+    170,
+    205
+   ],
+   "sha256": "99470a90dc6725cbbd6bf0da479b6502634e4ee8d9eba56321e90f28e4d660e5"
+  },
+  {
+   "id": "asp",
+   "namn": "Asp",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/trad/asp.png",
+   "storlek": [
+    161,
+    247
+   ],
+   "sha256": "e64b49133439d4cbf4cb0c4a0c7a6d530ce5a6b6a425f064e5a6ecdd0daa0a93"
+  },
+  {
+   "id": "al",
+   "namn": "Al",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/trad/al.png",
+   "storlek": [
+    155,
+    246
+   ],
+   "sha256": "662fbfecca2ead62bf3fdafe259081d104c255d209a65cf77720164b788811f9"
+  },
+  {
+   "id": "dod_svamp",
+   "namn": "Dött träd med svamp",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/trad/dod_svamp.png",
+   "storlek": [
+    128,
+    242
+   ],
+   "sha256": "2e95612a19c90fd3928933ecf02b526bf08b815d05b3cae7899945e641692f9d"
+  },
+  {
+   "id": "dod_krokig",
+   "namn": "Dött krokigt träd",
+   "kategori": "rekvisita",
+   "ark": "trad",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/trad/dod_krokig.png",
+   "storlek": [
+    166,
+    239
+   ],
+   "sha256": "96e1c4e23dd04043370de4cf698d1e8320279c2da4fb9ba593c18d688f8def4e"
+  },
+  {
+   "id": "gardesgard",
+   "namn": "Gärdesgård",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/staket_rekvisita/gardesgard.png",
+   "storlek": [
+    150,
+    165
+   ],
+   "sha256": "7a4bbd6c96ffb6d46c21944769dae7ef5f7b34fe6ee8d994fb1f337905451362"
+  },
+  {
+   "id": "gardesgard_kors",
+   "namn": "Gärdesgård, kors",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/staket_rekvisita/gardesgard_kors.png",
+   "storlek": [
+    151,
+    165
+   ],
+   "sha256": "32cea1c1ba7c2248e79aed8cc309f1b8e2de2888c2caa62c2531a52fc6428a0b"
+  },
+  {
+   "id": "gardesgard_horn",
+   "namn": "Gärdesgård, hörn",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/staket_rekvisita/gardesgard_horn.png",
+   "storlek": [
+    175,
+    154
+   ],
+   "sha256": "4e68ab310aa76bf0d033e3ec4dcc95f3782efba59436bd51ac563486ef6fae1d"
+  },
+  {
+   "id": "gardesgard_slut",
+   "namn": "Gärdesgård, slut",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/staket_rekvisita/gardesgard_slut.png",
+   "storlek": [
+    95,
+    145
+   ],
+   "sha256": "aa4d628e90164aee8c550eff30651b800cb7445117503c571c908fc702900726"
+  },
+  {
+   "id": "grind",
+   "namn": "Grind",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/staket_rekvisita/grind.png",
+   "storlek": [
+    167,
+    146
+   ],
+   "sha256": "55bb156d05f567dfbeab9df66ea2f2660da79bf922ba458c94028bda71cb3c26"
+  },
+  {
+   "id": "grind_oppen",
+   "namn": "Öppen grind",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/staket_rekvisita/grind_oppen.png",
+   "storlek": [
+    167,
+    160
+   ],
+   "sha256": "09a05111cdae61218eaae961b11ebc8810e20602874c7a212ff86b2fce18bcfa"
+  },
+  {
+   "id": "stenmur",
+   "namn": "Stenmur",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/staket_rekvisita/stenmur.png",
+   "storlek": [
+    163,
+    134
+   ],
+   "sha256": "cb4cfcfd3bdcc12c46518c1f1a7ab3b1c6014edc8a04c8e8783e7e27f1d87bf0"
+  },
+  {
+   "id": "stenmur_2",
+   "namn": "Stenmur 2",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/staket_rekvisita/stenmur_2.png",
+   "storlek": [
+    165,
+    136
+   ],
+   "sha256": "33d5f3369c098b0b0f26afb9936358ffadc024e92b2cff59c66208f9e5e985ac"
+  },
+  {
+   "id": "stenmur_horn",
+   "namn": "Stenmur, hörn",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/staket_rekvisita/stenmur_horn.png",
+   "storlek": [
+    176,
+    125
+   ],
+   "sha256": "ad136b604513ee843d02a22421665a917cdc5a4eb5bd12445b779d20e50dd4da"
+  },
+  {
+   "id": "stenmur_slut",
+   "namn": "Stenmur, slut",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/staket_rekvisita/stenmur_slut.png",
+   "storlek": [
+    134,
+    124
+   ],
+   "sha256": "84229a033002f062d3e5ebf7c78b1d465addca4cfdc270d203bb8fd3cbdd92fe"
+  },
+  {
+   "id": "stenar_sma",
+   "namn": "Små stenar",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/staket_rekvisita/stenar_sma.png",
+   "storlek": [
+    177,
+    125
+   ],
+   "sha256": "9752f36ab543808d71042985aa544644fee7437f5d3de0615699762033b47053"
+  },
+  {
+   "id": "sten_rest_liten",
+   "namn": "Rest sten med blommor",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/staket_rekvisita/sten_rest_liten.png",
+   "storlek": [
+    169,
+    159
+   ],
+   "sha256": "637536c0f6aa7b2c9ccd5e747d47bc23f9821dd3e9489c40dfa3b0a1abd123e6"
+  },
+  {
+   "id": "lada_tom",
+   "namn": "Låda",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/staket_rekvisita/lada_tom.png",
+   "storlek": [
+    143,
+    130
+   ],
+   "sha256": "6ea5cce08e69f124e094cf62eab94d0d9da06fb7b5496ed107aab0a3a65885b9"
+  },
+  {
+   "id": "lador",
+   "namn": "Lådor",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/staket_rekvisita/lador.png",
+   "storlek": [
+    143,
+    173
+   ],
+   "sha256": "072706d563923f5179ce852d99f13fb3dda63dca18a7b73a23c3aa9313a88ac8"
+  },
+  {
+   "id": "hobal",
+   "namn": "Höbal",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/staket_rekvisita/hobal.png",
+   "storlek": [
+    165,
+    135
+   ],
+   "sha256": "69757d4d7d0580e9b03c336575c4f9e34a32eb801497b953c5edda9a5aa6a69c"
+  },
+  {
+   "id": "hobalar",
+   "namn": "Höbalar",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/staket_rekvisita/hobalar.png",
+   "storlek": [
+    165,
+    156
+   ],
+   "sha256": "42c3c0fd7c549c92e73203e4e230c9869de85af6c98c1bd61a0c43995a9b7cfd"
+  },
+  {
+   "id": "vedtrave_tak",
+   "namn": "Vedtrave med tak",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/staket_rekvisita/vedtrave_tak.png",
+   "storlek": [
+    160,
+    172
+   ],
+   "sha256": "4febe7be6fbd3b8983acf0c3e1ece4b2ecf1c297675647ecf71508ecf4ef1963"
+  },
+  {
+   "id": "vedtrave",
+   "namn": "Vedtrave",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/staket_rekvisita/vedtrave.png",
+   "storlek": [
+    170,
+    145
+   ],
+   "sha256": "b434cb447ba309225062a025e683f952a57aa128812f564400f44acd4d9a7ce6"
+  },
+  {
+   "id": "mjolkpall",
+   "namn": "Mjölkpall",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/staket_rekvisita/mjolkpall.png",
+   "storlek": [
+    152,
+    207
+   ],
+   "sha256": "3d9b1d40bb1b85e20808b4227bbac74a097e9d51c3e74a5e90ed3853e5f780e2"
+  },
+  {
+   "id": "brunn",
+   "namn": "Brunn",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/staket_rekvisita/brunn.png",
+   "storlek": [
+    159,
+    215
+   ],
+   "sha256": "acbab40c0ec79043f0839d3231bb754d2dd1746b2782f5b4ee48e57de1fb89ab"
+  },
+  {
+   "id": "band",
+   "namn": "Bänk",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/staket_rekvisita/band.png",
+   "storlek": [
+    179,
+    159
+   ],
+   "sha256": "de670c099289dc84f7730311e37c033a42381ba71251edf9da7bc8501d543497"
+  },
+  {
+   "id": "skylt_hangande",
+   "namn": "Hängande skylt",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/staket_rekvisita/skylt_hangande.png",
+   "storlek": [
+    130,
+    202
+   ],
+   "sha256": "c970e7c3fde70269620637625e6e4352a0897dba4d66820afd306890fe2d4c90"
+  },
+  {
+   "id": "trag",
+   "namn": "Vattentråg",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/staket_rekvisita/trag.png",
+   "storlek": [
+    175,
+    131
+   ],
+   "sha256": "c16dafac54c6bca7f18974f05b0e42768ae54e0948d7b7a53c0dc276c3c6c41c"
+  },
+  {
+   "id": "tunna",
+   "namn": "Tunna",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/staket_rekvisita/tunna.png",
+   "storlek": [
+    113,
+    158
+   ],
+   "sha256": "813c3c6336f674b361e76d74f20541f17b591d335fa255228661f968f700f584"
+  },
+  {
+   "id": "trumma",
+   "namn": "Trumma",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/staket_rekvisita/trumma.png",
+   "storlek": [
+    168,
+    139
+   ],
+   "sha256": "125e4cefaafaab6a212b499c504e4be8a73b98bb5173c04ce704cebd7f96f0f4"
+  },
+  {
+   "id": "spang",
+   "namn": "Spång",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/staket_rekvisita/spang.png",
+   "storlek": [
+    167,
+    131
+   ],
+   "sha256": "93b1be876667dc64d173418684c174c33c715578891d1cdc6812aaeea449d1cc"
+  },
+  {
+   "id": "bro",
+   "namn": "Bro med räcke",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/staket_rekvisita/bro.png",
+   "storlek": [
+    174,
+    151
+   ],
+   "sha256": "db679ed24e6c1813edcb332f8650fe755f4860aee74e3c618d79777378b6e93f"
+  },
+  {
+   "id": "kantstolpe",
+   "namn": "Kantstolpe",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/staket_rekvisita/kantstolpe.png",
+   "storlek": [
+    70,
+    166
+   ],
+   "sha256": "3fedfa9c37f4f7fa974bce42e2967d7ef68a4a47e68ce193d7a7b73b76738d38"
+  },
+  {
+   "id": "grindstolpe",
+   "namn": "Grindstolpe",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/staket_rekvisita/grindstolpe.png",
+   "storlek": [
+    118,
+    186
+   ],
+   "sha256": "e221b5e8b7ce070e4531f186f32f44bf60979724abac36b030c46819db15c8c1"
+  },
+  {
+   "id": "trappa_sten",
+   "namn": "Stentrappa",
+   "kategori": "rekvisita",
+   "ark": "staket_rekvisita",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/staket_rekvisita/trappa_sten.png",
+   "storlek": [
+    169,
+    150
+   ],
+   "sha256": "87d68a5d4b70fe7e4599268bbe45fc85e1b34e511259805435f35e305bd5ded0"
+  },
+  {
+   "id": "mark_gras_1",
+   "namn": "Gräs 1",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 0,
+   "kolumn": 0,
+   "fil": "SKURNA/mark_gras_grus/mark_gras_1.png",
+   "storlek": [
+    248,
+    127
+   ],
+   "sha256": "34b7392e3662ad8716687747524e699bd1ec60cb690d7facae504ecc8961766f"
+  },
+  {
+   "id": "mark_gras_2",
+   "namn": "Gräs 2",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 0,
+   "kolumn": 1,
+   "fil": "SKURNA/mark_gras_grus/mark_gras_2.png",
+   "storlek": [
+    249,
+    123
+   ],
+   "sha256": "3863882964f97413e38f363ea17bd12762cdf46cf7fbb342dc13db9f2b45f253"
+  },
+  {
+   "id": "mark_gras_3",
+   "namn": "Gräs 3",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 0,
+   "kolumn": 2,
+   "fil": "SKURNA/mark_gras_grus/mark_gras_3.png",
+   "storlek": [
+    249,
+    123
+   ],
+   "sha256": "a581bf29ec547d80e17d52bbabbc902498ca954bc12dbb5c2e67545a5bd36814"
+  },
+  {
+   "id": "mark_gras_slitet",
+   "namn": "Slitet gräs",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 0,
+   "kolumn": 3,
+   "fil": "SKURNA/mark_gras_grus/mark_gras_slitet.png",
+   "storlek": [
+    248,
+    124
+   ],
+   "sha256": "25014b4ba4bee6fb65073c29af89c058f3399cc19861b11653b5e5dc7101fa7a"
+  },
+  {
+   "id": "mark_gras_glest",
+   "namn": "Glest gräs",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 0,
+   "kolumn": 4,
+   "fil": "SKURNA/mark_gras_grus/mark_gras_glest.png",
+   "storlek": [
+    248,
+    124
+   ],
+   "sha256": "0784b9ec8c2d0a54a101f788f2a71b79b762e9abe5194804fb0b3d2c8a9a4efc"
+  },
+  {
+   "id": "mark_gras_blommor",
+   "namn": "Gräs med blommor",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 0,
+   "kolumn": 5,
+   "fil": "SKURNA/mark_gras_grus/mark_gras_blommor.png",
+   "storlek": [
+    249,
+    124
+   ],
+   "sha256": "2c7f87502c0a2389fd0033df2920c04089c3118a356b9eca0f207ac8856ab898"
+  },
+  {
+   "id": "mark_ang_1",
+   "namn": "Äng 1",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 1,
+   "kolumn": 0,
+   "fil": "SKURNA/mark_gras_grus/mark_ang_1.png",
+   "storlek": [
+    249,
+    127
+   ],
+   "sha256": "6df0f8da2afde0996d558fbce218af3186cd487bbf52dedbdb6b3cb60238fa03"
+  },
+  {
+   "id": "mark_ang_klover",
+   "namn": "Äng med klöver",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 1,
+   "kolumn": 1,
+   "fil": "SKURNA/mark_gras_grus/mark_ang_klover.png",
+   "storlek": [
+    248,
+    125
+   ],
+   "sha256": "b8002da4597e6ac105b6fa96308ca2c3f706390186461b9b8283c112e64efaa2"
+  },
+  {
+   "id": "mark_ang_2",
+   "namn": "Äng 2",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 1,
+   "kolumn": 2,
+   "fil": "SKURNA/mark_gras_grus/mark_ang_2.png",
+   "storlek": [
+    250,
+    131
+   ],
+   "sha256": "9351f574494fc6568d813dc33fb70669bc22ba1c6b916ddb56d6ecb0a2142da3"
+  },
+  {
+   "id": "mark_ang_ljung",
+   "namn": "Äng med ljung",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 1,
+   "kolumn": 3,
+   "fil": "SKURNA/mark_gras_grus/mark_ang_ljung.png",
+   "storlek": [
+    248,
+    123
+   ],
+   "sha256": "6effe1d825f5fc563871d0c146f167272b97c22eab08485cb80b0f6f5355cf9a"
+  },
+  {
+   "id": "mark_gras_jord",
+   "namn": "Gräs och jord",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 1,
+   "kolumn": 4,
+   "fil": "SKURNA/mark_gras_grus/mark_gras_jord.png",
+   "storlek": [
+    248,
+    122
+   ],
+   "sha256": "107edaa28048891c93ca70efee9969ad9bda472b41c2fb26a77fbf3c8fc7743c"
+  },
+  {
+   "id": "mark_gras_jord2",
+   "namn": "Gräs och jord 2",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 1,
+   "kolumn": 5,
+   "fil": "SKURNA/mark_gras_grus/mark_gras_jord2.png",
+   "storlek": [
+    249,
+    123
+   ],
+   "sha256": "47cb11f3f28cd27b144f58ac96cd32b1942a40cf71c984e2f52ab9dbf6678c59"
+  },
+  {
+   "id": "mark_grus_1",
+   "namn": "Grus 1",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 2,
+   "kolumn": 0,
+   "fil": "SKURNA/mark_gras_grus/mark_grus_1.png",
+   "storlek": [
+    248,
+    119
+   ],
+   "sha256": "8ca11c6c950e9d0f2b6ec3a565220e11fd69cea14809c7ce770853f89556a85b"
+  },
+  {
+   "id": "mark_grus_2",
+   "namn": "Grus 2",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 2,
+   "kolumn": 1,
+   "fil": "SKURNA/mark_gras_grus/mark_grus_2.png",
+   "storlek": [
+    247,
+    119
+   ],
+   "sha256": "9db319278cf24020d683b086c124ded45e5907b7f6d759345e7a95a08be4d1f7"
+  },
+  {
+   "id": "mark_grus_3",
+   "namn": "Grus 3",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 2,
+   "kolumn": 2,
+   "fil": "SKURNA/mark_gras_grus/mark_grus_3.png",
+   "storlek": [
+    247,
+    119
+   ],
+   "sha256": "06276f44bf49c1f756cbba29597f2f95a80d274c892ab489a61af6d0fd33239d"
+  },
+  {
+   "id": "mark_grus_gras",
+   "namn": "Grus med gräs",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 2,
+   "kolumn": 3,
+   "fil": "SKURNA/mark_gras_grus/mark_grus_gras.png",
+   "storlek": [
+    248,
+    120
+   ],
+   "sha256": "2d782d93912d471aea6096a824deda66c490d225fe6bb78ebb570bc5239a70b8"
+  },
+  {
+   "id": "mark_grus_gras2",
+   "namn": "Grus med gräs 2",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 2,
+   "kolumn": 4,
+   "fil": "SKURNA/mark_gras_grus/mark_grus_gras2.png",
+   "storlek": [
+    247,
+    119
+   ],
+   "sha256": "e51f9e2e8306a915e11e3ff870e4f683f727884e12e97d5ab21ba92c074d9239"
+  },
+  {
+   "id": "mark_grus_jord",
+   "namn": "Grus och jord",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 2,
+   "kolumn": 5,
+   "fil": "SKURNA/mark_gras_grus/mark_grus_jord.png",
+   "storlek": [
+    248,
+    119
+   ],
+   "sha256": "2b943bc99cf67831de4cd5dff44ec683ad0eb26053f8716f94138d107f97d217"
+  },
+  {
+   "id": "mark_jord_1",
+   "namn": "Jord 1",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 3,
+   "kolumn": 0,
+   "fil": "SKURNA/mark_gras_grus/mark_jord_1.png",
+   "storlek": [
+    247,
+    120
+   ],
+   "sha256": "5431f6e8d335f62bdd5916e9e312cdc07e64be8c98987813b58f3b74af17243d"
+  },
+  {
+   "id": "mark_jord_2",
+   "namn": "Jord 2",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 3,
+   "kolumn": 1,
+   "fil": "SKURNA/mark_gras_grus/mark_jord_2.png",
+   "storlek": [
+    247,
+    120
+   ],
+   "sha256": "cb0471d2e14e9c32c6edbaddd3ce692e12183a74e6a8917efb795fd36d73ad0f"
+  },
+  {
+   "id": "mark_jord_3",
+   "namn": "Jord 3",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 3,
+   "kolumn": 2,
+   "fil": "SKURNA/mark_gras_grus/mark_jord_3.png",
+   "storlek": [
+    248,
+    120
+   ],
+   "sha256": "24390efb4f398a1cc2b25dcd9603e1189a41ac51390c29449eb78d197d3dcf79"
+  },
+  {
+   "id": "mark_fara_1",
+   "namn": "Fåror 1",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 3,
+   "kolumn": 3,
+   "fil": "SKURNA/mark_gras_grus/mark_fara_1.png",
+   "storlek": [
+    248,
+    120
+   ],
+   "sha256": "48656e70545259fa4da4b615329f982b1e3b7be6c2bc3e1db985ab2aa4c0dfc3"
+  },
+  {
+   "id": "mark_fara_2",
+   "namn": "Fåror 2",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 3,
+   "kolumn": 4,
+   "fil": "SKURNA/mark_gras_grus/mark_fara_2.png",
+   "storlek": [
+    248,
+    120
+   ],
+   "sha256": "959750d2170045eedab11f6272d7b7cbb08c893a0b1c73bc62be40482c366e07"
+  },
+  {
+   "id": "mark_fara_gras",
+   "namn": "Fåror med gräs",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 3,
+   "kolumn": 5,
+   "fil": "SKURNA/mark_gras_grus/mark_fara_gras.png",
+   "storlek": [
+    248,
+    120
+   ],
+   "sha256": "ea02887a714bae8b781adc5eb0e8ebe5a47efb43c710e89ef508ae9620131dad"
+  },
+  {
+   "id": "mark_overgang_1",
+   "namn": "Gräs mot grus 1",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 4,
+   "kolumn": 0,
+   "fil": "SKURNA/mark_gras_grus/mark_overgang_1.png",
+   "storlek": [
+    247,
+    122
+   ],
+   "sha256": "410f5842e58d56282f30ed803a397c5c26d9130ec4d3f7cf44cd3e3ad748f032"
+  },
+  {
+   "id": "mark_overgang_2",
+   "namn": "Gräs mot grus 2",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 4,
+   "kolumn": 1,
+   "fil": "SKURNA/mark_gras_grus/mark_overgang_2.png",
+   "storlek": [
+    247,
+    123
+   ],
+   "sha256": "1226bcd75e562372a7a1d79a5cb3b78900906e77829b994dabe16bc678eb169b"
+  },
+  {
+   "id": "mark_overgang_3",
+   "namn": "Gräs mot grus 3",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 4,
+   "kolumn": 2,
+   "fil": "SKURNA/mark_gras_grus/mark_overgang_3.png",
+   "storlek": [
+    248,
+    120
+   ],
+   "sha256": "c7887e6c87f5a8eb0b80e3ff357a7e2f688db196e00bb6d55f249808d895272a"
+  },
+  {
+   "id": "mark_overgang_4",
+   "namn": "Gräs mot grus 4",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 4,
+   "kolumn": 3,
+   "fil": "SKURNA/mark_gras_grus/mark_overgang_4.png",
+   "storlek": [
+    248,
+    121
+   ],
+   "sha256": "0a0af08ad8cb02139ada9089d305988ae30c48ceb0b778d36d8ef012e651b405"
+  },
+  {
+   "id": "mark_overgang_5",
+   "namn": "Gräs mot grus 5",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 4,
+   "kolumn": 4,
+   "fil": "SKURNA/mark_gras_grus/mark_overgang_5.png",
+   "storlek": [
+    247,
+    120
+   ],
+   "sha256": "cac0e6b76ec5bccb88eca8c715d573a99809f9f861c29f39424f48c6d8c6027f"
+  },
+  {
+   "id": "mark_overgang_6",
+   "namn": "Gräs mot grus 6",
+   "kategori": "markruta",
+   "ark": "mark_gras_grus",
+   "rad": 4,
+   "kolumn": 5,
+   "fil": "SKURNA/mark_gras_grus/mark_overgang_6.png",
+   "storlek": [
+    247,
+    119
+   ],
+   "sha256": "a87a3b42948e6806c15babfec248814e32ac20b82741a2dd3252a97ce256799f"
+  }
+ ],
+ "ark": [
+  {
+   "fil": "ARK/by_byggnader.png",
+   "sha256": "2a9a2b376447affc3a39e09bf9499a7d9b78b92d4bd01deefb4203b812556d98",
+   "kategori": "byggnad",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/tradgard.png",
+   "sha256": "4eb04203a110148d083b64b9473f11ed8d97d4135f5cbe134ae166cefc7e81dd",
+   "kategori": "rekvisita",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/redskap.png",
+   "sha256": "cbc475b64ae871f7eba3f5a4e0193da558920af4a71c924cd4f0dd87803dff18",
+   "kategori": "rekvisita",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/vapen.png",
+   "sha256": "2ff925c49e401d23283b658682b952bc54ff7f8ed788714ce745d2821ac66dc7",
+   "kategori": "ikon",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/husdelar.png",
+   "sha256": "0bb08643ee53aa06127ae35472674904a3ecb117ec1335057d6453a8f2df8105",
+   "kategori": "husdel",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/utrustning.png",
+   "sha256": "6db478bb375e9993bd485f4296c34cf191f17f19704fc54efc05903f1bec1cfb",
+   "kategori": "ikon",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/bostadshus.png",
+   "sha256": "882ba9a5f84c681766a5b58b00cf794f6259b0ed6120b30117ed52c2e904e7cd",
+   "kategori": "byggnad",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/resurser.png",
+   "sha256": "4ff132332d4e01ae042e18ea381a4ff707c8c736da32498bd3ebb774ef05666b",
+   "kategori": "ikon",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/sjo_ruiner.png",
+   "sha256": "2f4583b29fa32f30602c8bbc1ddfbd8c1c6510484bc292dedcfc4aa899a17fd7",
+   "kategori": "rekvisita",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/ladugardar.png",
+   "sha256": "cec47adeaf33e6ae1a3f76b7524088d4d2b023ef07451e4dc20bfa91fbf7bcce",
+   "kategori": "byggnad",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/buskar_blommor.png",
+   "sha256": "fb61e46f0dc3a2e01090140095d70354cca07c9d9a6e0322069331dcb1aa869b",
+   "kategori": "rekvisita",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/mark_vag_vatten.png",
+   "sha256": "3153cce26c3cd076179221255595685d8b9877021f6cb00383306961399a9c17",
+   "kategori": "markruta",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/trad.png",
+   "sha256": "d68e8c5f617a34b42cf53de1b77af4d8061565c23a5be945cc794b9d97e88737",
+   "kategori": "rekvisita",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/staket_rekvisita.png",
+   "sha256": "2c2fbde05657a918e984f046ce137335d97f02a6fa9fe9aea8ce7503bc383698",
+   "kategori": "rekvisita",
+   "rader": 5,
+   "kolumner": 6
+  },
+  {
+   "fil": "ARK/mark_gras_grus.png",
+   "sha256": "68816ff6abc23519a73035f2adeca4d1ea73408e80cf452a5110c306b6c8ef3c",
+   "kategori": "markruta",
+   "rader": 5,
+   "kolumner": 6
+  }
+ ],
+ "referenser": [
+  {
+   "fil": "ARK/ref_utrustningsskarm.png",
+   "sha256": "23e3bf20bd360bc307d59b40192cd05ac96df5e1d13210b1a24f61bdbf816d7a",
+   "namn": "Utrustningsskärmen (stilreferens för menyerna)"
+  },
+  {
+   "fil": "ARK/ref_kylskap.png",
+   "sha256": "d56904400b406bf4b7e453f7054e6ef6fe68f66d566fdb7de4ac509f049e7efa",
+   "namn": "Kylskåp (stilreferens)",
+   "bakgrund": "svart",
+   "frilagd": {
+    "fil": "SKURNA/referenser/ref_kylskap.png",
+    "storlek": [
+     686,
+     1144
+    ],
+    "sha256": "0c1381b3d0672b80bcd3cb9fe223d907c7969beb253d8dd5830073a34ed3fd0c"
+   }
+  },
+  {
+   "fil": "ARK/ref_glasogon.png",
+   "sha256": "0769626e338f41a3331fb373c493c1515c08f418fec1f68968c32c59d7568448",
+   "namn": "Mekaniska glasögon (stilreferens)",
+   "bakgrund": "svart",
+   "frilagd": {
+    "fil": "SKURNA/referenser/ref_glasogon.png",
+    "storlek": [
+     1191,
+     893
+    ],
+    "sha256": "2771c34414561d5b9a4a4892876763554e61b47c348a29c5d2412feb9b431096"
+   }
+  },
+  {
+   "fil": "ARK/ref_medalj_mjolk.png",
+   "sha256": "db3014d803bc9008ed0ba1df121d4e7ade4cf6f7ab80d5d768632bc0a902fe41",
+   "namn": "Medalj med mjölkpaket (stilreferens)",
+   "bakgrund": "svart",
+   "frilagd": {
+    "fil": "SKURNA/referenser/ref_medalj_mjolk.png",
+    "storlek": [
+     1151,
+     1203
+    ],
+    "sha256": "4a637e036b52dc0fcf0e3aea1b82244f1ae34bbb038cebcb8356a8e59889913e"
+   }
+  },
+  {
+   "fil": "ARK/ref_hobal.png",
+   "sha256": "d55f6272ddf1ecb13cdd6d55fbff9403401b2ce8afe1dcf5d86546991baa0a3a",
+   "namn": "Höbal (stilreferens)",
+   "bakgrund": "svart",
+   "frilagd": {
+    "fil": "SKURNA/referenser/ref_hobal.png",
+    "storlek": [
+     1191,
+     924
+    ],
+    "sha256": "50eb65ff15b41926d188f9fcf8c23613a4decfbc9b2e8f5f69bc89f6d6b5a620"
+   }
+  },
+  {
+   "fil": "ARK/ref_grind.png",
+   "sha256": "c43d86cafd9c6cce2742edec1b80239502242cf845cf989ebd878716cc93e6eb",
+   "namn": "Grind (stilreferens)",
+   "bakgrund": "svart",
+   "frilagd": {
+    "fil": "SKURNA/referenser/ref_grind.png",
+    "storlek": [
+     965,
+     835
+    ],
+    "sha256": "ab973f971553778219e3eb37cefefd1f30cfa96ec506a6019ea3ba2b76dd6178"
+   }
+  },
+  {
+   "fil": "ARK/ref_clio.png",
+   "sha256": "982077ad04d023efa74a6fe0da5c95bf57473a85160c8191b0513f9654f30437",
+   "namn": "Clio (stilreferens)",
+   "bakgrund": "svart",
+   "frilagd": {
+    "fil": "SKURNA/referenser/ref_clio.png",
+    "storlek": [
+     869,
+     506
+    ],
+    "sha256": "db44bf59844323deeda6d70a2a92bac067835ab71c9c5f86aca04ddc766bf414"
+   }
+  }
+ ]
+}
